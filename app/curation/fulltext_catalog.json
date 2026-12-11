@@ -1,0 +1,1379 @@
+{
+  "schema": 1,
+  "total_docs": 196,
+  "docs": {
+    "2012_Stepanovic_TI_SAR_Calibration_UCB_EECS-2012-225": {
+      "doc_id": "2012_Stepanovic_TI_SAR_Calibration_UCB_EECS-2012-225",
+      "one_line_cn": "研究时间交织SAR ADC的校准技术，解决通道失配与非线性误差问题",
+      "subtopic": "TI-SAR ADC Calibration",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2012"
+    },
+    "2017_Yida_Duan_Ultra_High_Speed_TI_ADC_UCB_EECS-2017-10": {
+      "doc_id": "2017_Yida_Duan_Ultra_High_Speed_TI_ADC_UCB_EECS-2017-10",
+      "one_line_cn": "探讨超高速时间交织模数转换器（TI-ADC）的设计技术与架构实现",
+      "subtopic": "Ultra-High-Speed TI-ADC",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2017"
+    },
+    "2022_Keertana_Settaluri_AutoCkt_ML_ASIC_UCB_EECS-2022-27": {
+      "doc_id": "2022_Keertana_Settaluri_AutoCkt_ML_ASIC_UCB_EECS-2022-27",
+      "one_line_cn": "利用机器学习加速ASIC与模拟电路设计的自动化开发流程",
+      "subtopic": "ML for ASIC Design",
+      "track": "aic_ml_eda_automation",
+      "year_guess": "2022"
+    },
+    "2022_Kourosh_Hakhamaneshi_Pretraining_Agents_BagNet_UCB_EECS-2022-35": {
+      "doc_id": "2022_Kourosh_Hakhamaneshi_Pretraining_Agents_BagNet_UCB_EECS-2022-35",
+      "one_line_cn": "研究用于设计优化与控制的预训练智能体，赋能模拟电路自动化设计",
+      "subtopic": "Pre-training Agents / BagNet",
+      "track": "aic_ml_eda_automation",
+      "year_guess": "2022"
+    },
+    "2023_Ayan_Biswas_160Gbps_Wireline_TX_BAG3_UCB_EECS-2023-213": {
+      "doc_id": "2023_Ayan_Biswas_160Gbps_Wireline_TX_BAG3_UCB_EECS-2023-213",
+      "one_line_cn": "使用BAG3开源框架实现160Gbps高速线缆SerDes发射机的自动化设计与生成",
+      "subtopic": "High-Speed Wireline TX / BAG3",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2023"
+    },
+    "2023_Zhongkai_Wang_SerDes_Clock_BAG_UCB_EECS-2023-36": {
+      "doc_id": "2023_Zhongkai_Wang_SerDes_Clock_BAG_UCB_EECS-2023-36",
+      "one_line_cn": "研究SerDes时钟生成与分配电路的模拟电路自动化生成器设计",
+      "subtopic": "SerDes Clock Generation / BAG",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2023"
+    },
+    "2025_Zhaokai_Liu_Automated_Data_Converters_UCB_EECS-2025-21": {
+      "doc_id": "2025_Zhaokai_Liu_Automated_Data_Converters_UCB_EECS-2025-21",
+      "one_line_cn": "研究数据转换器的自动化与工艺可移植生成技术",
+      "subtopic": "Automated Data Converters",
+      "track": "aic_ml_eda_automation",
+      "year_guess": "2025"
+    },
+    "Analog_Behavioral_Modeling_with_the_Verilog-A_Language_Dan_FitzPatrick_I": {
+      "doc_id": "Analog_Behavioral_Modeling_with_the_Verilog-A_Language_Dan_FitzPatrick_I",
+      "one_line_cn": "介绍使用Verilog-A语言进行模拟行为建模与系统级仿真方法",
+      "subtopic": "Verilog-A Behavioral Modeling",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2003"
+    },
+    "Digitally-assisted_analog_and_analog-assisted_digital_IC_design_Jiang_Xi": {
+      "doc_id": "Digitally-assisted_analog_and_analog-assisted_digital_IC_design_Jiang_Xi",
+      "one_line_cn": "探讨数字辅助模拟与模拟辅助数字IC设计的体系、折中与实现技术",
+      "subtopic": "Digitally-assisted Analog IC Design",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2015"
+    },
+    "Henzler_-_2010_-_Time-to-digital_converters": {
+      "doc_id": "Henzler_-_2010_-_Time-to-digital_converters",
+      "one_line_cn": "系统性介绍时间数字转换器（TDC）的设计原理、结构与微电子实现",
+      "subtopic": "Time-to-Digital Converters",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2010"
+    },
+    "Liu_Wenbo": {
+      "doc_id": "Liu_Wenbo",
+      "one_line_cn": "研究基于数字校准技术的低功耗高性能SAR ADC设计与非线性消除",
+      "subtopic": "Low-Power SAR ADC Calibration",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2010"
+    },
+    "Systematic_Design_of_Analog_CMOS_Circuits_Using_Pre-Computed_Lookup_Tabl": {
+      "doc_id": "Systematic_Design_of_Analog_CMOS_Circuits_Using_Pre-Computed_Lookup_Tabl",
+      "one_line_cn": "阐述基于预计算查找表和gm/ID比值的纳米CMOS模拟CMOS电路系统化设计方法",
+      "subtopic": "gm/ID Sizing and Modeling",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2020"
+    },
+    "ade_matlab_integration_1": {
+      "doc_id": "ade_matlab_integration_1",
+      "one_line_cn": "Cadence Virtuoso ADE与MATLAB集成快速采用指南及数据交互方法",
+      "subtopic": "ADE-MATLAB Integration",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2019"
+    },
+    "eetop_cn_ADC_Verification_1": {
+      "doc_id": "eetop_cn_ADC_Verification_1",
+      "one_line_cn": "Cadence ADC验证快速采用指南，涵盖ENOB、动态比较器与电容失配分析",
+      "subtopic": "ADC Verification Manual",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2023"
+    },
+    "thesis_manar-augmented": {
+      "doc_id": "thesis_manar-augmented",
+      "one_line_cn": "研究时间交织模数转换器中时钟偏斜（Timing Skew）的后台校准技术",
+      "subtopic": "TI-ADC Timing Skew Calibration",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2010"
+    },
+    "01A_10-Bit_2-GSs_Voltage_Time-Pipelined_Hybrid_ADC_with_One-Hot_Backgrou": {
+      "doc_id": "01A_10-Bit_2-GSs_Voltage_Time-Pipelined_Hybrid_ADC_with_One-Hot_Backgrou",
+      "one_line_cn": "提出10位2 GS/s电压-时间流水线混合ADC及单热点后台校准技术",
+      "subtopic": "Voltage-Time Pipelined Hybrid ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2025"
+    },
+    "02_Manur_Bailey_2025_FinFET_ADC_Cureus": {
+      "doc_id": "02_Manur_Bailey_2025_FinFET_ADC_Cureus",
+      "one_line_cn": "探讨基于FinFET工艺的高速模数转换器设计与性能分析方法",
+      "subtopic": "FinFET ADC Design",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2025"
+    },
+    "03_Gil_Park_Abraham_Kim_2025_Built-Off_Self-Calibration_IEICE": {
+      "doc_id": "03_Gil_Park_Abraham_Kim_2025_Built-Off_Self-Calibration_IEICE",
+      "one_line_cn": "提出一种基于转移特性偏移的ADC板级片外自校准方法以改善线性度",
+      "subtopic": "ADC Self-Calibration Scheme",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2025"
+    },
+    "08_Chatterjee_Mohseni_Sen_2023_Bioelectronic_Sensor_Nodes_arXiv": {
+      "doc_id": "08_Chatterjee_Mohseni_Sen_2023_Bioelectronic_Sensor_Nodes_arXiv",
+      "one_line_cn": "综述用于体域网的生物电子传感器节点的能量高效感知与计算架构",
+      "subtopic": "Bioelectronic Sensor Nodes",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2023"
+    },
+    "14_Yadav_Kim_Alashi_Choi_2020_Current-To-Time_Converter_Electronics": {
+      "doc_id": "14_Yadav_Kim_Alashi_Choi_2020_Current-To-Time_Converter_Electronics",
+      "one_line_cn": "设计高灵敏度、线性且鲁棒的车载应用电流-时间转换器电路",
+      "subtopic": "Current-to-Time Converter",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2020"
+    },
+    "15_Yadav_Kim_Alashi_Choi_2020_Voltage-To-Time_Converter_Electronics": {
+      "doc_id": "15_Yadav_Kim_Alashi_Choi_2020_Voltage-To-Time_Converter_Electronics",
+      "one_line_cn": "设计具备高转换增益的电压-时间转换器以用于可靠的车载自动驾驶系统",
+      "subtopic": "Voltage-to-Time Converter",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2020"
+    },
+    "2011_A_1_7mW_11b_1_x2013_1_x2013_1_MASH_x0394_x03A3_time-to-digital_conv": {
+      "doc_id": "2011_A_1_7mW_11b_1_x2013_1_x2013_1_MASH_x0394_x03A3_time-to-digital_conv",
+      "one_line_cn": "实现1.7mW 11位1-1-1 MASH ΔΣ时间数字转换器（TDC）的设计",
+      "subtopic": "MASH ΔΣ TDC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2011"
+    },
+    "2012_A_Time-Domain_High-Order_MASH_ADC_Using": {
+      "doc_id": "2012_A_Time-Domain_High-Order_MASH_ADC_Using",
+      "one_line_cn": "提出使用压控选通环形振荡器和时间域MASH的高阶时间域ADC架构",
+      "subtopic": "Time-Domain MASH ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2012"
+    },
+    "2014_10G_ADC_embed_eq_zhiantabasy_jssc": {
+      "doc_id": "2014_10G_ADC_embed_eq_zhiantabasy_jssc",
+      "one_line_cn": "设计含嵌入式FFE/DFE均衡器的6位10 GS/s TI-SAR ADC接收机前端",
+      "subtopic": "TI-SAR ADC with Embedded Equalization",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2014"
+    },
+    "2014_22_6_A_2_2G_7b_27_4mW_time-based_folding-flash_ADC_with_resistively": {
+      "doc_id": "2014_22_6_A_2_2G_7b_27_4mW_time-based_folding-flash_ADC_with_resistively",
+      "one_line_cn": "实现具有电阻平均电压时间放大器的2.2 GS/s 7位时间基折叠闪烁ADC",
+      "subtopic": "Time-Based Folding-Flash ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2014"
+    },
+    "2015_A_0_073-mm10-GS_6-bit_time-domain_folding_ADC_in_65-nm_CMOS_with_in": {
+      "doc_id": "2015_A_0_073-mm10-GS_6-bit_time-domain_folding_ADC_in_65-nm_CMOS_with_in",
+      "one_line_cn": "采用65纳米CMOS工艺实现的10-GS/s 6位时间域折叠ADC，具有固有的动态元件匹配和VTC技术",
+      "subtopic": "time_domain_folding_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2015"
+    },
+    "2015_A_89fJ-FOM_6-bit_3_4G_flash_ADC_with_4x_time-domain_interpolation": {
+      "doc_id": "2015_A_89fJ-FOM_6-bit_3_4G_flash_ADC_with_4x_time-domain_interpolation",
+      "one_line_cn": "采用65纳米CMOS工艺实现的3.4 GS/s 6位Flash ADC，运用了4倍时间域内插技术以减少比较器数量",
+      "subtopic": "time_domain_flash_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2015"
+    },
+    "2016_5-bit_5-G_Noninterleaved_Time-Based_ADC_in_65-nm_CMOS_for_Radio-Ast": {
+      "doc_id": "2016_5-bit_5-G_Noninterleaved_Time-Based_ADC_in_65-nm_CMOS_for_Radio-Ast",
+      "one_line_cn": "面向射电天文应用的5位5-GS/s非交织时间域ADC，采用动态差分VTC和折叠式TDC",
+      "subtopic": "noninterleaved_time_based_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2016"
+    },
+    "2016_A_12-bit_3_4_M_Two-Step_Cyclic_Time-Domain": {
+      "doc_id": "2016_A_12-bit_3_4_M_Two-Step_Cyclic_Time-Domain",
+      "one_line_cn": "基于0.18微米CMOS工艺的12位3.4 MS/s两步循环式时间域ADC，仅需线性增益校准",
+      "subtopic": "two_step_cyclic_tadc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2016"
+    },
+    "2017_A_73dB_SNDR_20M_1_28mW_SAR-TDC_Using_Hybrid_Two-Step_Quantization": {
+      "doc_id": "2017_A_73dB_SNDR_20M_1_28mW_SAR-TDC_Using_Hybrid_Two-Step_Quantization",
+      "one_line_cn": "采用混合两步量化技术的73dB SNDR 20 MS/s 1.28mW SAR-TDC转换器",
+      "subtopic": "sar_tdc_hybrid_quantization",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2017"
+    },
+    "2017_A_7_8-mW_5-b_5-GS_Dual-Edges-Triggered_Time-Based_Flash_ADC": {
+      "doc_id": "2017_A_7_8-mW_5-b_5-GS_Dual-Edges-Triggered_Time-Based_Flash_ADC",
+      "one_line_cn": "采用双边沿触发的时间域Flash ADC，在65纳米CMOS下实现5-b 5-GS/s及低功耗",
+      "subtopic": "dual_edge_triggered_flash_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2017"
+    },
+    "2017_Channel_Adaptive_ADC_and_TDC_for_28_G_PAM-4_Digital_receiver": {
+      "doc_id": "2017_Channel_Adaptive_ADC_and_TDC_for_28_G_PAM-4_Digital_receiver",
+      "one_line_cn": "面向28 Gb/s PAM-4数字接收机的通道自适应ADC与SAR TDC架构",
+      "subtopic": "channel_adaptive_adc_tdc",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2017"
+    },
+    "2018_A_100-M_5-bit_Nyquist-Rate_Reconfigurable_Time-Domain_ADC": {
+      "doc_id": "2018_A_100-M_5-bit_Nyquist-Rate_Reconfigurable_Time-Domain_ADC",
+      "one_line_cn": "支持100-MS/s至5-GS/s连续变采样率的可重构时间域ADC架构及其多模配置",
+      "subtopic": "reconfigurable_time_domain_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2018"
+    },
+    "2018_A_2_3-MW_950-MHz_8-Bit_Fully-Time-Based_Subranging_ADC_Using_Highly": {
+      "doc_id": "2018_A_2_3-MW_950-MHz_8-Bit_Fully-Time-Based_Subranging_ADC_Using_Highly",
+      "one_line_cn": "采用高线性动态VTC的2.3 mW 950 MHz 8位全时间域子测距ADC",
+      "subtopic": "fully_time_based_subranging_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2018"
+    },
+    "2018_A_900-MHz_3_5-mW_8-bit_Pipelined_Subranging_ADC_Combining_Flash_ADC": {
+      "doc_id": "2018_A_900-MHz_3_5-mW_8-bit_Pipelined_Subranging_ADC_Combining_Flash_ADC",
+      "one_line_cn": "结合Flash ADC与游标TDC的900 MHz 3.5 mW 8位流水线子测距ADC",
+      "subtopic": "pipelined_subranging_adc_tdc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2018"
+    },
+    "2018_A_High-Speed_2-bit_Cycle_SAR_ADC_With_Time-Domain_Quantization": {
+      "doc_id": "2018_A_High-Speed_2-bit_Cycle_SAR_ADC_With_Time-Domain_Quantization",
+      "one_line_cn": "采用时间域量化的的高速2位/周期SAR ADC，利用复制动态比较器生成时间基准",
+      "subtopic": "high_speed_sar_time_domain_quantization",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2018"
+    },
+    "2019_3_5_A_0_6V_13b_20MS_Two-Step_TDC-Assisted_SAR_ADC_with_PVT_Tracking": {
+      "doc_id": "2019_3_5_A_0_6V_13b_20MS_Two-Step_TDC-Assisted_SAR_ADC_with_PVT_Tracking",
+      "one_line_cn": "具有PVT跟踪和速度增强技术的0.6V 13位20 MS/s两步TDC辅助SAR ADC",
+      "subtopic": "tdc_assisted_sar_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2019"
+    },
+    "2019_A_2-way_7_3-bit_10_G_Time-based_Folding_ADC_with_Passive_Pulse-Shri": {
+      "doc_id": "2019_A_2-way_7_3-bit_10_G_Time-based_Folding_ADC_with_Passive_Pulse-Shri",
+      "one_line_cn": "采用无源脉冲收缩单元的双通道7.3位10 GS/s时间域折叠ADC",
+      "subtopic": "time_based_folding_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2019"
+    },
+    "2019_A_280M_12b_SAR-Assisted_Hybrid_ADC_with_Time_Domain_Sub-Range_Quant": {
+      "doc_id": "2019_A_280M_12b_SAR-Assisted_Hybrid_ADC_with_Time_Domain_Sub-Range_Quant",
+      "one_line_cn": "采用时间域子量化器的280 MS/s 12位SAR辅助混合ADC架构",
+      "subtopic": "sar_assisted_hybrid_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2019"
+    },
+    "2019_A_4-G_39_9-dB_SNDR_11_7-mW_Hybrid_Voltage_x2013_Time_Two-Step_ADC_W": {
+      "doc_id": "2019_A_4-G_39_9-dB_SNDR_11_7-mW_Hybrid_Voltage_x2013_Time_Two-Step_ADC_W",
+      "one_line_cn": "采用前馈环形振荡器TDC的4 GS/s 39.9 dB SNDR混合电压-时间两步ADC",
+      "subtopic": "hybrid_voltage_time_two_step_adc",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2019"
+    },
+    "2019_A_Low_Voltage_and_Low_Power_10-bit_Non-Binary_2bCycle_Time_and_Volt": {
+      "doc_id": "2019_A_Low_Voltage_and_Low_Power_10-bit_Non-Binary_2bCycle_Time_and_Volt",
+      "one_line_cn": "低电压低功耗10位非二进制2位/周期时间与电压基底SAR ADC设计",
+      "subtopic": "time_voltage_based_sar_adc",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2019"
+    },
+    "2022_Be_900MSps_Programmable_TI_SAR_On_Chip_Calibration_AAM": {
+      "doc_id": "2022_Be_900MSps_Programmable_TI_SAR_On_Chip_Calibration_AAM",
+      "one_line_cn": "具有全可编程交织因子和片上可扩展后台校准的900 MS/s SAR型时间交织ADC",
+      "subtopic": "programmable_ti_sar_calibration",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2022"
+    },
+    "2026_Guichemerre_Interleaving_Mismatch_Spectra_arXiv_v2": {
+      "doc_id": "2026_Guichemerre_Interleaving_Mismatch_Spectra_arXiv_v2",
+      "one_line_cn": "推导交织ADC中失配对输出频谱影响的精确紧凑表达式及成品率导向规范推导",
+      "subtopic": "ti_adc_mismatch_spectra",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "2026_Sahoo_Manganaro_Timing_Skew_Correlation_arXiv_v1": {
+      "doc_id": "2026_Sahoo_Manganaro_Timing_Skew_Correlation_arXiv_v1",
+      "one_line_cn": "基于通道间相关的无输入信号导数时钟交织ADC后台时钟偏斜估计技术",
+      "subtopic": "ti_adc_timing_skew_estimation",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "2026_Yu_Li_5GSps_PipelineSAR_Background_Offset": {
+      "doc_id": "2026_Yu_Li_5GSps_PipelineSAR_Background_Offset",
+      "one_line_cn": "10位5 GS/s无源T/H辅助时间交织流水线SAR ADC及其预量化与后台失调校准",
+      "subtopic": "ti_pipelined_sar_adc",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "2026_Yuan_Chinese_TIADC_Pearson_Timing_Calibration": {
+      "doc_id": "2026_Yuan_Chinese_TIADC_Pearson_Timing_Calibration",
+      "one_line_cn": "基于皮尔逊相关系数的纯数字后台校准算法用于校准TI ADC中的通道间时钟偏差",
+      "subtopic": "ti_adc_pearson_timing_calibration",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "A_0_0067-mm2_12-bit_20-MS-s_SAR_ADC_Using_Digital_Place-and-Route_Tools_": {
+      "doc_id": "A_0_0067-mm2_12-bit_20-MS-s_SAR_ADC_Using_Digital_Place-and-Route_Tools_",
+      "one_line_cn": "采用40纳米CMOS数字布局布线工具实现的0.0067平方毫米12位20 MS/s SAR ADC",
+      "subtopic": "digital_apr_sar_adc",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2022"
+    },
+    "A_0_007_mm2_0_6_V_6_MS-s_Low-Power_Double_Rail-to-Rail_SAR_ADC_in_65-nm_": {
+      "doc_id": "A_0_007_mm2_0_6_V_6_MS-s_Low-Power_Double_Rail-to-Rail_SAR_ADC_in_65-nm_",
+      "one_line_cn": "65纳米CMOS下实现的0.007平方毫米0.6V 6 MS/s双轨到轨输入范围低功耗SAR ADC",
+      "subtopic": "double_rail_to_rail_sar_adc",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2021"
+    },
+    "A_0_5_V_10_b_3_MS-s_2-Then-1b-Cycle_SAR_ADC_With_Digital-Based_Time-Doma": {
+      "doc_id": "A_0_5_V_10_b_3_MS-s_2-Then-1b-Cycle_SAR_ADC_With_Digital-Based_Time-Doma",
+      "one_line_cn": "采用数字时间基准和双模比较器的0.5V 10位3 MS/s 2-then-1b周期异步SAR ADC",
+      "subtopic": "two_then_one_cycle_sar_adc",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2020"
+    },
+    "A_0_5_V_8-12_Bit_300_KSPS_SAR_ADC_With_Adaptive_Conversion_Time_Detectio": {
+      "doc_id": "A_0_5_V_8-12_Bit_300_KSPS_SAR_ADC_With_Adaptive_Conversion_Time_Detectio",
+      "one_line_cn": "具有自适应转换时间检测与控制的高PVT免疫力0.5V 8-12位300 KSPS SAR ADC",
+      "subtopic": "adaptive_conversion_time_sar_adc",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2020"
+    },
+    "A_0_6-V_13-bit_20-MS-s_Two-Step_TDC-Assisted_SAR_ADC_With_PVT_Tracking_a": {
+      "doc_id": "A_0_6-V_13-bit_20-MS-s_Two-Step_TDC-Assisted_SAR_ADC_With_PVT_Tracking_a",
+      "one_line_cn": "提出一种0.6V 13bit 20MS/s两步法TDC辅助SAR ADC，采用内部跟踪实现PVT鲁棒性并提升速度。",
+      "subtopic": "SAR-TDC ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_0_6-V_4-MS-s_Asynchronous_SAR_ADC_With_2-Bit_Conversion-Cycle_Time-Dom": {
+      "doc_id": "A_0_6-V_4-MS-s_Asynchronous_SAR_ADC_With_2-Bit_Conversion-Cycle_Time-Dom",
+      "one_line_cn": "实现一种0.6V 4MS/s 2bit/周期异步SAR ADC，采用基于VCO的比较器以抑制输入参考噪声。",
+      "subtopic": "Asynchronous SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2021"
+    },
+    "A_1-V_6-b_50-MSamples_s_current-interpolating_CMOS_ADC": {
+      "doc_id": "A_1-V_6-b_50-MSamples_s_current-interpolating_CMOS_ADC",
+      "one_line_cn": "设计一款1V 6bit 50MS/s电流内插CMOS ADC，在无需自举技术下实现低电压单电池供电。",
+      "subtopic": "Low-voltage CMOS ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2001"
+    },
+    "A_10-GS-s_8-bit_2850--m2_Two-Step_Time-Domain_ADC_With_Speed_and_Efficie": {
+      "doc_id": "A_10-GS-s_8-bit_2850--m2_Two-Step_Time-Domain_ADC_With_Speed_and_Efficie",
+      "one_line_cn": "介绍一款10GS/s 8bit两步法时间域ADC，采用延迟跟踪Pipelined-SAR TDC提升速度与能效。",
+      "subtopic": "Time-Domain ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_10GS-s_7b_Time-Interleaved_Time-Domain_ADC_with_Speed-Enhanced_Bootstr": {
+      "doc_id": "A_10GS-s_7b_Time-Interleaved_Time-Domain_ADC_with_Speed-Enhanced_Bootstr",
+      "one_line_cn": "提出一种10GS/s 7bit时间交织时间域ADC，采用速度增强型自举开关与三锁存比较器。",
+      "subtopic": "Time-Interleaved Time-Domain ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2024"
+    },
+    "A_12-bit_1-GS-s_Single-Channel_Pipelined_ADC_With_Open-Loop_Floating_Inv": {
+      "doc_id": "A_12-bit_1-GS-s_Single-Channel_Pipelined_ADC_With_Open-Loop_Floating_Inv",
+      "one_line_cn": "实现一款12bit 1S/s单通道Pipelined ADC，采用开环浮动反相器放大器与残差相关积分时间补偿。",
+      "subtopic": "Pipelined ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2023"
+    },
+    "A_12-bit_45-MS_s_3-mW_Redundant_Successive-Approximation-Register_Analog": {
+      "doc_id": "A_12-bit_45-MS_s_3-mW_Redundant_Successive-Approximation-Register_Analog",
+      "one_line_cn": "提出一种12bit 45MS/s冗余SAR ADC，结合次radix-2架构与基于扰动的数字校准技术。",
+      "subtopic": "Redundant SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2011"
+    },
+    "A_12-bit_50-MS_s_3_3-mW_SAR_ADC_with_background_digital_calibration": {
+      "doc_id": "A_12-bit_50-MS_s_3_3-mW_SAR_ADC_with_background_digital_calibration",
+      "one_line_cn": "介绍一款12bit 50MS/s SAR ADC，采用基于逐位相关的背景数字校准修正电容失配。",
+      "subtopic": "SAR ADC Calibration",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2013"
+    },
+    "A_13b_2GS-s_Time-Domain_Pipelined_ADC_with_Split-CDAC_Ping-Pong_Residue_": {
+      "doc_id": "A_13b_2GS-s_Time-Domain_Pipelined_ADC_with_Split-CDAC_Ping-Pong_Residue_",
+      "one_line_cn": "设计一款13bit 2GS/s时间域流水线ADC，采用split-CDAC乒乓残差传输与PVT鲁棒自跟踪时间放大器。",
+      "subtopic": "Time-Domain Pipelined ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2024"
+    },
+    "A_1_3mW_8-bit_Two-step_Time-to-Digital_Converter": {
+      "doc_id": "A_1_3mW_8-bit_Two-step_Time-to-Digital_Converter",
+      "one_line_cn": "提出一种1.3mW 8bit两步法TDC，结合SAR与Vernier结构以兼顾低功耗、高分辨率和宽动态范围。",
+      "subtopic": "Time-to-Digital Converter",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2020"
+    },
+    "A_28-nm_CMOS_12-Bit_250-MS-s_Voltage-Current-Time_Domain_3-Stage_Pipelin": {
+      "doc_id": "A_28-nm_CMOS_12-Bit_250-MS-s_Voltage-Current-Time_Domain_3-Stage_Pipelin",
+      "one_line_cn": "介绍一种28nm 12bit 250MS/s电压-电流-时间三域三级流水线ADC，实现开环电流-时间流水线。",
+      "subtopic": "Voltage-Current-Time Domain ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2022"
+    },
+    "A_28nm_PVT_Inner-Tracking_Time-Domain_Compute-InMemory_Macro_Featuring_S": {
+      "doc_id": "A_28nm_PVT_Inner-Tracking_Time-Domain_Compute-InMemory_Macro_Featuring_S",
+      "one_line_cn": "实现一种28nm PVT内跟踪时间域存内计算宏，支持可扩展全局定时器和可重构流水线级联。",
+      "subtopic": "Time-Domain Compute-In-Memory",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2024"
+    },
+    "A_320-MHz_NS_TD-ADC-Assisted_C-DT_Hybrid_Pipelined_ADC_With_Single_OTA_S": {
+      "doc_id": "A_320-MHz_NS_TD-ADC-Assisted_C-DT_Hybrid_Pipelined_ADC_With_Single_OTA_S",
+      "one_line_cn": "提出一种320MHz噪声整形时间域ADC辅助的连续/离散时间混合流水线ADC，采用单OTA二阶RAF。",
+      "subtopic": "NS TD-ADC Hybrid Pipelined ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_3_4_mW_64_5_dB_SNDR_800MS-s_Pipelined-SAR-TDC_ADC_with_Parallel_Amplif": {
+      "doc_id": "A_3_4_mW_64_5_dB_SNDR_800MS-s_Pipelined-SAR-TDC_ADC_with_Parallel_Amplif",
+      "one_line_cn": "设计一款3.4mW 64.5dB SNDR 800MS/s 12bit Pipelined-SAR/TDC ADC，采用并行放大与量化技术。",
+      "subtopic": "Pipelined-SAR-TDC ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2024"
+    },
+    "A_4-GS-s_6-Bit_Single-Channel_TDC-Assisted_Hybrid_ADC_Featuring_Power_Su": {
+      "doc_id": "A_4-GS-s_6-Bit_Single-Channel_TDC-Assisted_Hybrid_ADC_Featuring_Power_Su",
+      "one_line_cn": "介绍一款4GS/s 6bit单通道TDC辅助混合ADC，通过电流源归一化实现对电源电压变化的自适应。",
+      "subtopic": "TDC-Assisted Hybrid ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2022"
+    },
+    "A_400-MS-s_12-bit_Voltage-Time_Hybrid_ADC_with_a_Ping-Pong_SAR_TDC_for_S": {
+      "doc_id": "A_400-MS-s_12-bit_Voltage-Time_Hybrid_ADC_with_a_Ping-Pong_SAR_TDC_for_S",
+      "one_line_cn": "提出一种400MS/s 12bit电压-时间混合流水线ADC，采用乒乓SAR TDC与共模VTC提升速度与线性度。",
+      "subtopic": "Voltage-Time Hybrid ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_6-bit_2_15-GS-s_1_05-mW_Flash-Assisted_Time-Domain_ADC_with_0_8-V_supp": {
+      "doc_id": "A_6-bit_2_15-GS-s_1_05-mW_Flash-Assisted_Time-Domain_ADC_with_0_8-V_supp",
+      "one_line_cn": "实现一款6bit 2.15GS/s 1.05mW闪存辅助时间域ADC，采用被动内插TDC与增益可调VTC。",
+      "subtopic": "Flash-Assisted Time-Domain ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_65_5-dB_SNDR_100-MS-s_Pipelined-SAR_ADC_With_Nested_Negative-C_and_Dyn": {
+      "doc_id": "A_65_5-dB_SNDR_100-MS-s_Pipelined-SAR_ADC_With_Nested_Negative-C_and_Dyn",
+      "one_line_cn": "介绍一款65.5dB SNDR 100MS/s Pipelined-SAR ADC，采用嵌套负电容与动态自动归零残差放大器。",
+      "subtopic": "Pipelined-SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2024"
+    },
+    "A_9-bit_1_2GS-s_Gain-Programmable_Stochastic_Time-to-Digital_Converter_w": {
+      "doc_id": "A_9-bit_1_2GS-s_Gain-Programmable_Stochastic_Time-to-Digital_Converter_w",
+      "one_line_cn": "提出一种9bit 1.2GS/s增益可编程随机TDC，通过多仲裁器组并行拓扑实现亚皮秒分辨率。",
+      "subtopic": "Stochastic TDC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2022"
+    },
+    "A_Comprehensive_Review_of_Time-to-Digital_Converters_Architectures-_Appl": {
+      "doc_id": "A_Comprehensive_Review_of_Time-to-Digital_Converters_Architectures-_Appl",
+      "one_line_cn": "全面综述时间数字转换器（TDC）的架构、应用与最新发展趋势，并提出四种应用感知FoM。",
+      "subtopic": "TDC Review",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_Hybrid_Voltage-Time_Domain_Pipelined_ADC_With_Reference-Embedded_Time-": {
+      "doc_id": "A_Hybrid_Voltage-Time_Domain_Pipelined_ADC_With_Reference-Embedded_Time-",
+      "one_line_cn": "提出一种混合电压-时间域流水线ADC，采用参考嵌入式时间域残差与插值TDC实现高能效。",
+      "subtopic": "Voltage-Time Domain Pipelined ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2022"
+    },
+    "A_Low-Spur_Fractional-N_PLL_Based_on_a_Time-Mode_Arithmetic_Unit": {
+      "doc_id": "A_Low-Spur_Fractional-N_PLL_Based_on_a_Time-Mode_Arithmetic_Unit",
+      "one_line_cn": "介绍一种基于时间模式算术单元的低杂散小数N分频PLL，实现低抖动与PVT鲁棒性。",
+      "subtopic": "Fractional-N PLL",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2022"
+    },
+    "A_Millimeter-Scale_Single_Charged_Particle_Dosimeter_for_Cancer_Radiothe": {
+      "doc_id": "A_Millimeter-Scale_Single_Charged_Particle_Dosimeter_for_Cancer_Radiothe",
+      "one_line_cn": "实现一种毫米级单带电粒子辐射剂量计，测量脉冲宽度以避免使用高功耗ADC。",
+      "subtopic": "Particle Dosimeter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2022"
+    },
+    "A_Novel_12-Bit_0_6-mW_Two-Step_Coarse-Fine_Time-to-Digital_Converter": {
+      "doc_id": "A_Novel_12-Bit_0_6-mW_Two-Step_Coarse-Fine_Time-to-Digital_Converter",
+      "one_line_cn": "提出一种新型12bit 0.6mW两步粗细结合TDC，采用放松振荡器峰值计数器与SAR ADC。",
+      "subtopic": "Two-Step TDC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_Novel_550-fs_Time-Resolution_7_5-bit_Stochastic_Time-to-Digital_Conver": {
+      "doc_id": "A_Novel_550-fs_Time-Resolution_7_5-bit_Stochastic_Time-to-Digital_Conver",
+      "one_line_cn": "设计一种基于两个仲裁器组的新型550fs分辨率7.5bit随机TDC，通过全局时间偏移改善线性度。",
+      "subtopic": "Stochastic TDC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_Novel_FPGA-Based_Delay-Line_Implementation_and_Interpolation_Method_Us": {
+      "doc_id": "A_Novel_FPGA-Based_Delay-Line_Implementation_and_Interpolation_Method_Us",
+      "one_line_cn": "基于 FPGA 的高精度 TDC 延迟线实现与插值方法研究",
+      "subtopic": "FPGA TDC 延迟线与插值方法",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_PVT-Insensitive_Capacitance-to-Digital_Converter_Using_Ring-Based_Time": {
+      "doc_id": "A_PVT-Insensitive_Capacitance-to-Digital_Converter_Using_Ring-Based_Time",
+      "one_line_cn": "提出一种基于环形时间数字转换器的抗 PVT 变化电容数字转换器",
+      "subtopic": "RTDC 电容数字转换器抗 PVT",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_Pattern_Extraction_Based_Background_Calibration_Technique_for_SAR_ADCs": {
+      "doc_id": "A_Pattern_Extraction_Based_Background_Calibration_Technique_for_SAR_ADCs",
+      "one_line_cn": "提出一种基于图案提取的 SAR ADC 后台数字校准技术以提高收敛速度",
+      "subtopic": "SAR ADC 后台校准与图案提取",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2020"
+    },
+    "A_Programmable_Delay-Controlling_Technique_for_PVT_Enhancement_of_Asynch": {
+      "doc_id": "A_Programmable_Delay-Controlling_Technique_for_PVT_Enhancement_of_Asynch",
+      "one_line_cn": "提出一种异步 SAR ADC 的可编程延迟控制技术以增强低压 PVT 鲁棒性",
+      "subtopic": "异步 SAR ADC 可编程延迟与 PVT 增强",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2023"
+    },
+    "A_Reconfigurable_Voltage-Time_Hybrid_ADC_With_Quantization_Threshold_Shi": {
+      "doc_id": "A_Reconfigurable_Voltage-Time_Hybrid_ADC_With_Quantization_Threshold_Shi",
+      "one_line_cn": "提出一种支持量化阈值平移与共模跟踪的可配置电压时间混合 ADC",
+      "subtopic": "可配置电压时间混合 ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "A_Review_on_the_Key_Optimization_Techniques_of_SAR_ADC_Design": {
+      "doc_id": "A_Review_on_the_Key_Optimization_Techniques_of_SAR_ADC_Design",
+      "one_line_cn": "综述高速度与低功耗 SAR ADC 设计的关键优化技术与架构发展",
+      "subtopic": "SAR ADC 设计关键优化技术综述",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2022"
+    },
+    "A_Single-Channel_1-GS-s_62_2-dB_Sndr_Hybrid_Voltage-Time_Pipelined_ADC_w": {
+      "doc_id": "A_Single-Channel_1-GS-s_62_2-dB_Sndr_Hybrid_Voltage-Time_Pipelined_ADC_w",
+      "one_line_cn": "实现单通道 1 GS/s 62.2-dB SNDR 的电压时间混合流水线 ADC",
+      "subtopic": "单通道混合电压时间流水线 ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2023"
+    },
+    "A_Single-Channel_12-b_2-GS-s_PVT-Robust_Pipelined_ADC_With_Sturdy_Ring_A": {
+      "doc_id": "A_Single-Channel_12-b_2-GS-s_PVT-Robust_Pipelined_ADC_With_Sturdy_Ring_A",
+      "one_line_cn": "采用坚固型环形放大器与时间域量化器的单通道 12 位 2 GS/s 流水线 ADC",
+      "subtopic": "坚固型环形放大器流水线 ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2023"
+    },
+    "A_Time-Based_CMOS_Readout_Circuit_for_Amperometric_Biosensors": {
+      "doc_id": "A_Time-Based_CMOS_Readout_Circuit_for_Amperometric_Biosensors",
+      "one_line_cn": "提出一种用于安培生物传感器的基于时间的 CMOS 读出电路与电流模 SAR 转换",
+      "subtopic": "时间域生物传感器读出电路",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2023"
+    },
+    "A_self-calibrating_15_bit_CMOS_A_D_converter": {
+      "doc_id": "A_self-calibrating_15_bit_CMOS_A_D_converter",
+      "one_line_cn": "提出一种采用二进制加权电容和电阻串的 15 位自校准 CMOS ADC",
+      "subtopic": "CMOS ADC 自校准技术先驱",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "1984"
+    },
+    "An_8-Bit_10-GS-s_16-_Interpolation-Based_Time-Domain_ADC_With_-1_5-ps_Un": {
+      "doc_id": "An_8-Bit_10-GS-s_16-_Interpolation-Based_Time-Domain_ADC_With_-1_5-ps_Un",
+      "one_line_cn": "实现 8 位 10 GS/s 16× 时间插值时间域 ADC，具有极低未校准量化步长",
+      "subtopic": "高速时间域插值 ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "An_8-bit_5-GS-s_Single-Channel_Hybrid_ADC_With_a_--4_Transmission_Line_B": {
+      "doc_id": "An_8-bit_5-GS-s_Single-Channel_Hybrid_ADC_With_a_--4_Transmission_Line_B",
+      "one_line_cn": "提出基于四分之一波长传输线时间量化器的 8 位 5 GS/s 单通道混合 ADC",
+      "subtopic": "传输线时间量化器混合 ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "An_Intrinsically_PVT_Robust_10-bit_2_6-GS-s_Dynamic_Pipelined_ADC_With_D": {
+      "doc_id": "An_Intrinsically_PVT_Robust_10-bit_2_6-GS-s_Dynamic_Pipelined_ADC_With_D",
+      "one_line_cn": "提出双路径时间辅助余量生成方案的本质抗 PVT 10位 2.6-GS/s 动态流水线 ADC",
+      "subtopic": "时间辅助余量流水线 ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2023"
+    },
+    "An_Ultra-Low-Power_Time-Domain_Level-Crossing_ADC_With_Adaptive_Sampling": {
+      "doc_id": "An_Ultra-Low-Power_Time-Domain_Level-Crossing_ADC_With_Adaptive_Sampling",
+      "one_line_cn": "提出一种具有自适应采样率的超低功耗时间域电平交叉 ADC",
+      "subtopic": "时间域电平交叉 ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "An_equalization-based_adaptive_digital_background_calibration_technique_": {
+      "doc_id": "An_equalization-based_adaptive_digital_background_calibration_technique_",
+      "one_line_cn": "提出基于均衡的自适应数字后台校准技术用于逐次逼近 ADC 误差校正",
+      "subtopic": "SAR ADC 均衡自适应后台校准",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2010"
+    },
+    "Design_of_a_Multichannel-_14-bit-_3-MS-s_Hybrid_ADC_Based_on_SAR-TDC_Two": {
+      "doc_id": "Design_of_a_Multichannel-_14-bit-_3-MS-s_Hybrid_ADC_Based_on_SAR-TDC_Two",
+      "one_line_cn": "为暗物质粒子探测设计多通道 14 位 3 MS/s SAR-TDC 两阶段混合 ADC",
+      "subtopic": "多通道 SAR-TDC 混合 ADC 探测器读出",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "ECE474_704_lab_manual2016F": {
+      "doc_id": "ECE474_704_lab_manual2016F",
+      "one_line_cn": "德州农大 VLSI 电路设计实验讲义，涵盖 Cadence 仿真与模拟模块版图设计",
+      "subtopic": "VLSI 模拟集成电路实验与 Cadence 基础",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2016"
+    },
+    "FDAIMC_A_Fully-Differential_Analog_In-Memory-Computing_for_MAC_in_MRAM_w": {
+      "doc_id": "FDAIMC_A_Fully-Differential_Analog_In-Memory-Computing_for_MAC_in_MRAM_w",
+      "one_line_cn": "提出一种 MRAM 全差分模拟内存计算宏及其工艺电压变化下的精度校准技术",
+      "subtopic": "MRAM 模拟内存计算与校准",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2023"
+    },
+    "Li_washington_0250O_17330": {
+      "doc_id": "Li_washington_0250O_17330",
+      "one_line_cn": "提出 PCAST：专为 SAR-ADC 实现开发的基于 SKILL 语言的实用电容阵列综合器",
+      "subtopic": "SAR 电容阵列自动化综合与 SKILL 脚本",
+      "track": "aic_ml_eda_automation",
+      "year_guess": "2017"
+    },
+    "Miniaturized_High_Precision_Time_Interval_Measurement_Technology_Based_o": {
+      "doc_id": "Miniaturized_High_Precision_Time_Interval_Measurement_Technology_Based_o",
+      "one_line_cn": "基于 FPGA 的微型化高精度时间间隔测量系统与温度自动校准技术",
+      "subtopic": "FPGA 时间间隔测量与温度校准",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "Monolithic_Integration_of_Time-Domain_CMOS_Circuits_with_Capillary_Micro": {
+      "doc_id": "Monolithic_Integration_of_Time-Domain_CMOS_Circuits_with_Capillary_Micro",
+      "one_line_cn": "实现时间域 CMOS 电路与毛细管微流控单片集成用于心血管生物标志物检测",
+      "subtopic": "时间域 CMOS 生物传感器单片集成",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2023"
+    },
+    "Recent_Advances_and_Trends_in_Voltage-Time_Domain_Hybrid_ADCs": {
+      "doc_id": "Recent_Advances_and_Trends_in_Voltage-Time_Domain_Hybrid_ADCs",
+      "one_line_cn": "综述电压时间域混合 ADC 的近期进展、基本原理、性能突破与未来趋势",
+      "subtopic": "电压时间域混合 ADC 综述",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2023"
+    },
+    "Self-calibration_technique_for_A_D_converters": {
+      "doc_id": "Self-calibration_technique_for_A_D_converters",
+      "one_line_cn": "模数转换器自校准技术的早期经典理论与矩阵重构分析",
+      "subtopic": "ADC 自校准理论与矩阵重构",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "1990"
+    },
+    "Time-Based_Sensor_Readout_Circuit_With_Dual-Frequency_Pulse-_Harmonic_Mo": {
+      "doc_id": "Time-Based_Sensor_Readout_Circuit_With_Dual-Frequency_Pulse-_Harmonic_Mo",
+      "one_line_cn": "提出结合双频脉冲谐波调制无线发射器的时间基传感器读出电路",
+      "subtopic": "时间基传感器读出与无线发射",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2023"
+    },
+    "Time-based_Sensing_with_Linear_Current-to-Time_Conversion_for_Multi-leve": {
+      "doc_id": "Time-based_Sensing_with_Linear_Current-to-Time_Conversion_for_Multi-leve",
+      "one_line_cn": "提出用于多级 RRAM 的具有线性电流时间转换的时间基传感方案",
+      "subtopic": "RRAM 线性电流时间转换时间基传感",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2023"
+    },
+    "Voltage-Domain_vs_Time-Domain_Trade-offs_in_High-Speed_Applications": {
+      "doc_id": "Voltage-Domain_vs_Time-Domain_Trade-offs_in_High-Speed_Applications",
+      "one_line_cn": "综述高速ADC中电压域与时间域架构的演进、优缺点及核心设计权衡。",
+      "subtopic": "高速ADC架构综述与电压时间域对比",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2024"
+    },
+    "Voltage-Time_Hybrid_Domain_ADC_with_PVT_Tracking_for_High-Frame-Rate_CMO": {
+      "doc_id": "Voltage-Time_Hybrid_Domain_ADC_with_PVT_Tracking_for_High-Frame-Rate_CMO",
+      "one_line_cn": "提出一种面向CMOS图像传感器的具有PVT追踪能力的电压-时间混合域ADC。",
+      "subtopic": "高帧率CIS图像传感器读出电路混合域ADC设计",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2024"
+    },
+    "entry_quiz": {
+      "doc_id": "entry_quiz",
+      "one_line_cn": "Stanford EE214B课程入学测验，涵盖级联放大器、大差分对分析与电流镜偏置。",
+      "subtopic": "EE214B模数混合与模拟集成电路设计基础测验",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_10_fb_3": {
+      "doc_id": "ho_10_fb_3",
+      "one_line_cn": "斯坦福EE214B讲义第10部分：带共源共栅输入级的反馈电路设计与工作点分析。",
+      "subtopic": "反馈电路稳定性、共源共栅输入级及零极点补偿",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_11_fb_4": {
+      "doc_id": "ho_11_fb_4",
+      "one_line_cn": "斯坦福EE214B讲义第11部分：多阶反馈系统中的根轨迹分析与系统稳定性。",
+      "subtopic": "高阶反馈系统的根轨迹与动态稳定性分析",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_12_fb_5": {
+      "doc_id": "ho_12_fb_5",
+      "one_line_cn": "斯坦福EE214B讲义第12部分：采用局部串并联反馈的宽带放大器设计方法。",
+      "subtopic": "宽带放大器设计与局部串并联反馈网络",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_13_fb_6": {
+      "doc_id": "ho_13_fb_6",
+      "one_line_cn": "斯坦福EE214B讲义第13部分：模拟放大器中的米勒补偿、阿胡亚补偿及前馈补偿技术。",
+      "subtopic": "多级运算放大器的频率补偿技术与米勒/阿胡亚补偿",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_14_low_freq_distortion_analysis": {
+      "doc_id": "ho_14_low_freq_distortion_analysis",
+      "one_line_cn": "斯坦福EE214B讲义第14部分：基于泰勒级数的低频无记忆非线性畸变分析。",
+      "subtopic": "无记忆非线性系统与低频失真泰勒级数分析",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_15_hi_freq_distortion_analysis": {
+      "doc_id": "ho_15_hi_freq_distortion_analysis",
+      "one_line_cn": "斯坦福EE214B讲义第15部分：包含反应元件高频特性的伏尔特级数非线性失真分析。",
+      "subtopic": "高频弱非线性与伏尔特级数失真分析方法",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_16_device_matching": {
+      "doc_id": "ho_16_device_matching",
+      "one_line_cn": "斯坦福EE214B讲义第16部分：纳米CMOS与双极型器件的版图失配与Pelgrom定律。",
+      "subtopic": "纳米工艺器件随机与系统失配及Pelgrom模型",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_1_info": {
+      "doc_id": "ho_1_info",
+      "one_line_cn": "斯坦福大学EE214B高级模拟集成电路设计课程大纲、教材与时间安排。",
+      "subtopic": "EE214B高级模拟集成电路设计课程概览与大纲",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_2_introduction": {
+      "doc_id": "ho_2_introduction",
+      "one_line_cn": "斯坦福EE214B讲义第2部分：模拟与混合信号集成电路设计导论及核心SNR、噪声与失真概述。",
+      "subtopic": "模拟与混合信号IC设计导论及噪声失真基础",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_3_BJT": {
+      "doc_id": "ho_3_BJT",
+      "one_line_cn": "斯坦福EE214B讲义第3部分：双极结型晶体管（BJT）物理基础、pn结特性与历史回顾。",
+      "subtopic": "BJT物理机制与pn结输运特性基础",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_4_elementary_amp": {
+      "doc_id": "ho_4_elementary_amp",
+      "one_line_cn": "斯坦福EE214B讲义第4部分：MOS与BJT的基础单管放大器级（共源/射、共栅/基、共漏/集）。",
+      "subtopic": "基础单管放大器构型与跨导/缓冲器基本性质",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_5_mos_mod": {
+      "doc_id": "ho_5_mos_mod",
+      "one_line_cn": "斯坦福EE214B讲义第5部分：MOSFET平方律模型回顾、弱反型及短沟道效应分析。",
+      "subtopic": "MOSFET大信号建模、平方律与短沟道效应",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_6_gmid": {
+      "doc_id": "ho_6_gmid",
+      "one_line_cn": "斯坦福EE214B讲义第6部分：基于gm/ID查表法的系统化模拟集成电路设计方法论。",
+      "subtopic": "gm/ID查表法与系统化模拟前端器件定尺寸设计",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_7_elec_noise": {
+      "doc_id": "ho_7_elec_noise",
+      "one_line_cn": "斯坦福EE214B讲义第7部分：电阻、MOSFET与BJT中的电子噪声理论及电路总积分噪声分析。",
+      "subtopic": "电子噪声源（热噪声/闪烁噪声）与电路噪声分析",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_8_fb_1": {
+      "doc_id": "ho_8_fb_1",
+      "one_line_cn": "斯坦福EE214B讲义第8部分：分立反馈电路、CMOS集成反馈放大器与OTA特性。",
+      "subtopic": "集成反馈放大器与运算跨导放大器拓扑及特性",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "ho_9_fb_2": {
+      "doc_id": "ho_9_fb_2",
+      "one_line_cn": "斯坦福EE214B讲义第9部分：面向高速光网络的跨阻放大器（TIA）设计与噪声指标推导。",
+      "subtopic": "高速光纤接收机跨阻放大器（TIA）设计与噪声限值",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2012"
+    },
+    "50-GBaud-_VCSEL-Based_Co-Packaged_Optical_Links_An_Overview_of_Circuits_": {
+      "doc_id": "50-GBaud-_VCSEL-Based_Co-Packaged_Optical_Links_An_Overview_of_Circuits_",
+      "one_line_cn": "综述基于VCSEL的共封装光学链路电路与系统，涵盖CTLE、TIA前端匹配及多阶FFE。",
+      "subtopic": "VCSEL共封装光学收发机链路与均衡电路综述",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_0_0012mm2_2_4mW_7-bit_3_5GS-s_Single-Channel_Time-Domain_ADC_with_Fold": {
+      "doc_id": "A_0_0012mm2_2_4mW_7-bit_3_5GS-s_Single-Channel_Time-Domain_ADC_with_Fold",
+      "one_line_cn": "在16nm FinFET下实现采用折叠、时间放大器及同构粗细TDC的7-bit 3.5GS/s时间域ADC。",
+      "subtopic": "超高速单通道时间域ADC与时间放大器设计",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "A_0_08mm2-_2Vpp-Input-Range-_95dB-SNDR-_178_5dB-FOMs_Noise-Shaping_SAR_A": {
+      "doc_id": "A_0_08mm2-_2Vpp-Input-Range-_95dB-SNDR-_178_5dB-FOMs_Noise-Shaping_SAR_A",
+      "one_line_cn": "提出一种采用环路内串并联放大与电容堆叠缓冲器的闭环神经接口噪声整形SAR-ADC。",
+      "subtopic": "神经接口高动态范围噪声整形SAR-ADC设计",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_0_4_pJ_bit_NRZ_Voltage_Mode_VCSEL_Driver_for_up_to_224_Gbit_s_SWDM_Lin": {
+      "doc_id": "A_0_4_pJ_bit_NRZ_Voltage_Mode_VCSEL_Driver_for_up_to_224_Gbit_s_SWDM_Lin",
+      "one_line_cn": "实现首个真正支持高达224 Gbit/s短波分复用链路的高能效电压型VCSEL驱动器。",
+      "subtopic": "高速光互连电压模VCSEL驱动器设计",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2022"
+    },
+    "A_0_65V_13b_50MS-s_Pipelined-SAR_ADC_with_Cyclic_Dynamic_Amplifier_and_B": {
+      "doc_id": "A_0_65V_13b_50MS-s_Pipelined-SAR_ADC_with_Cyclic_Dynamic_Amplifier_and_B",
+      "one_line_cn": "在28nm工艺下提出一种采用循环动态放大器与贝叶斯校准的低压13-bit 50MS/s流水线逐次逼近ADC。",
+      "subtopic": "低压流水线SAR-ADC与动态放大器校准",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_0_6V_976nW_93_5dB-SNDR_Charge-Pump_ADC_with_183_6dB-FoMs_Using_Passive": {
+      "doc_id": "A_0_6V_976nW_93_5dB-SNDR_Charge-Pump_ADC_with_183_6dB-FoMs_Using_Passive",
+      "one_line_cn": "采用无源基准自举与噪声整形辅助电荷平衡校准的0.6V 976nW 93.5dB SNDR电荷泵SAR ADC",
+      "subtopic": "SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_0_71-pJ-bit_64-Gb-s_PAM-4_CDR_Using_a_Charge-Calculated-Linear_Phase_D": {
+      "doc_id": "A_0_71-pJ-bit_64-Gb-s_PAM-4_CDR_Using_a_Charge-Calculated-Linear_Phase_D",
+      "one_line_cn": "采用电荷计算线性鉴相器并在28nm CMOS下实现的64Gb/s PAM-4 CDR",
+      "subtopic": "CDR",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_10-bit_20-GS-s_4-Channel_Time-Interleaved_DAC_Employing_Hybrid-Segment": {
+      "doc_id": "A_10-bit_20-GS-s_4-Channel_Time-Interleaved_DAC_Employing_Hybrid-Segment",
+      "one_line_cn": "采用混合分段与单级模拟多路复用器的10位20GS/s四通道时间交织DAC",
+      "subtopic": "DAC",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_100-Gb-s_Burst-Mode_Optical_Receiver_With_9-Tap_Pipelined_FFE_and_Ampl": {
+      "doc_id": "A_100-Gb-s_Burst-Mode_Optical_Receiver_With_9-Tap_Pipelined_FFE_and_Ampl",
+      "one_line_cn": "具有9抽头流水线前馈均衡及幅度/相位自适应的100Gb/s突发模式光接收机",
+      "subtopic": "Optical Receiver",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_105_8-dB_DR_Continuous-Time_Delta-Sigma_Modulator_with_SH-free_Quantiz": {
+      "doc_id": "A_105_8-dB_DR_Continuous-Time_Delta-Sigma_Modulator_with_SH-free_Quantiz",
+      "one_line_cn": "具有无采样保持量化器与PVT自适应负R的105.8dB DR连续时间三角积分调制器",
+      "subtopic": "CTDSM",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "A_108_9dB-DR-_2-2_MASH_ADC_Featuring_a_Nested_Gainboosting_FIA_with_Gm_E": {
+      "doc_id": "A_108_9dB-DR-_2-2_MASH_ADC_Featuring_a_Nested_Gainboosting_FIA_with_Gm_E",
+      "one_line_cn": "采用阶梯电荷共享Gm增强嵌套增益提升FIA的108.9dB DR 2-2 MASH ADC",
+      "subtopic": "MASH ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "A_10MHz_All-1_2V-NMOS_Battery-Input_Single-Mode_Hybrid_Buck-Boost_Conver": {
+      "doc_id": "A_10MHz_All-1_2V-NMOS_Battery-Input_Single-Mode_Hybrid_Buck-Boost_Conver",
+      "one_line_cn": "采用65nm CMOS实现、具有快速瞬态响应的10MHz全1.2V NMOS单模混合Buck-Boost转换器",
+      "subtopic": "Buck-Boost Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_120A_48-60V_to_0_8-1V_Full_Bridge_Converter_with_Hybrid_Current_Double": {
+      "doc_id": "A_120A_48-60V_to_0_8-1V_Full_Bridge_Converter_with_Hybrid_Current_Double",
+      "one_line_cn": "采用混合电流倍增器整流器、实现重载效率提升的120A全桥转换器",
+      "subtopic": "DC-DC Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_13-b_320-MS-s_Noise-Successive-Attenuated_SAR_ADC_with_R-C-Traded-Off_": {
+      "doc_id": "A_13-b_320-MS-s_Noise-Successive-Attenuated_SAR_ADC_with_R-C-Traded-Off_",
+      "one_line_cn": "具有R-C折中参考缓冲器与噪声逐次衰减的13位320MS/s SAR ADC",
+      "subtopic": "SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_14b_1GS-s_Single-Channel_Pipelined-SAR_ADC_with_a_4-bit-cycle_Sub-Quan": {
+      "doc_id": "A_14b_1GS-s_Single-Channel_Pipelined-SAR_ADC_with_a_4-bit-cycle_Sub-Quan",
+      "one_line_cn": "具有4位/周期子量化器与可重构密勒环形放大器的14位1GS/s单通道流水线SAR ADC",
+      "subtopic": "Pipelined-SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_150-Msps_77-dB_SNDR_SAR_ADC_in_28-nm_CMOS": {
+      "doc_id": "A_150-Msps_77-dB_SNDR_SAR_ADC_in_28-nm_CMOS",
+      "one_line_cn": "采用粗细结合架构与双缓冲参考源的28nm 150Msps 77dB SNDR SAR ADC",
+      "subtopic": "SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_157-Gb-s-mm_1_55-pJ-bit_Correlated_PAM4_Transceiver_with_Immunity_to_C": {
+      "doc_id": "A_157-Gb-s-mm_1_55-pJ-bit_Correlated_PAM4_Transceiver_with_Immunity_to_C",
+      "one_line_cn": "抗串扰与共模噪声的28nm 157Gb/s/mm 1.55pJ/bit关联PAM4收发器",
+      "subtopic": "Transceiver",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_16nm_2_2pJ-b_High_Efficiency_Pulse-Position_Modulated_Resonance_Transc": {
+      "doc_id": "A_16nm_2_2pJ-b_High_Efficiency_Pulse-Position_Modulated_Resonance_Transc",
+      "one_line_cn": "采用谐振驱动与DMPPM的16nm高能效脉冲位置调制体域网收发器",
+      "subtopic": "Transceiver",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_175-dB_FoMS_12-bit_400-MS-s_Pipeline-SAR_ADC_With_an_Optimized_Detect-": {
+      "doc_id": "A_175-dB_FoMS_12-bit_400-MS-s_Pipeline-SAR_ADC_With_an_Optimized_Detect-",
+      "one_line_cn": "具有优化检测跳过技术与加权平均相关电平移动的12位400MS/s Pipeline-SAR ADC",
+      "subtopic": "Pipeline-SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_1_16GHz_-160_4dBFS-Hz-NSD_multi-bit_Continuous-Time_Delta-Sigma_ADC_Ac": {
+      "doc_id": "A_1_16GHz_-160_4dBFS-Hz-NSD_multi-bit_Continuous-Time_Delta-Sigma_ADC_Ac",
+      "one_line_cn": "采用双归零然后开路DAC架构的1.16GHz多位连续时间三角积分ADC",
+      "subtopic": "CTDSM",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "A_1_92um_Pitch_Current-Controlled_Oscillator_ADC_Array_Featuring_Charge-": {
+      "doc_id": "A_1_92um_Pitch_Current-Controlled_Oscillator_ADC_Array_Featuring_Charge-",
+      "one_line_cn": "采用电荷注入式两级转换、实现1.92微米间距的内存计算CCO ADC阵列",
+      "subtopic": "CCO ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "A_24V-to-1V_Double_Step-Down_Converter_Using_Differentiated_Inductor-Cur": {
+      "doc_id": "A_24V-to-1V_Double_Step-Down_Converter_Using_Differentiated_Inductor-Cur",
+      "one_line_cn": "采用差分电感电流与稳定共模电平控制的24V转1V双降压转换器",
+      "subtopic": "Step-Down Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_256_GHz_8-8_2-D_Beamforming_Transceiver_in_40_nm_CMOS": {
+      "doc_id": "A_256_GHz_8-8_2-D_Beamforming_Transceiver_in_40_nm_CMOS",
+      "one_line_cn": "采用40nm CMOS实现的256GHz 8x8二维波束成形收发器芯片",
+      "subtopic": "Beamforming Transceiver",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_256_Gb-s_5_4_Vppd_non-Distributed_Stacked_Driver_with_Dual_Current_Inj": {
+      "doc_id": "A_256_Gb-s_5_4_Vppd_non-Distributed_Stacked_Driver_with_Dual_Current_Inj",
+      "one_line_cn": "采用双电流注入摆幅增强技术的256Gb/s TFLN光调制器非分布式堆叠驱动器",
+      "subtopic": "Optical Driver",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_25mW_2_2GS-s_12b_Pipelined_ADC_with_Polarity-Based_Integrated_MDAC_and": {
+      "doc_id": "A_25mW_2_2GS-s_12b_Pipelined_ADC_with_Polarity-Based_Integrated_MDAC_and",
+      "one_line_cn": "采用极性集成MDAC与跨导比率剩余放大器的25mW 2.2GS/s 12位流水线ADC",
+      "subtopic": "Pipelined ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_26_4-to-56-Gb-s_0_38-pJ-bit_PAM-4_Reference-less_CDR_Using_Frequency-O": {
+      "doc_id": "A_26_4-to-56-Gb-s_0_38-pJ-bit_PAM-4_Reference-less_CDR_Using_Frequency-O",
+      "one_line_cn": "采用图样比例频率偏移量化方案的26.4至56 Gb/s无参考PAM-4 CDR",
+      "subtopic": "CDR",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_28-nm_Optical_Flow_Estimation_Accelerator_with_Redundancy_Speculation-": {
+      "doc_id": "A_28-nm_Optical_Flow_Estimation_Accelerator_with_Redundancy_Speculation-",
+      "one_line_cn": "具有冗余推测与位宽感知压缩的28nm光流估计硬件加速器",
+      "subtopic": "Hardware Accelerator",
+      "track": "aic_ml_eda_automation",
+      "year_guess": "2026"
+    },
+    "A_28nm_11_2-to-20-GHz_PLL-based_16-Phase_Clock_Generator_with_High-Order": {
+      "doc_id": "A_28nm_11_2-to-20-GHz_PLL-based_16-Phase_Clock_Generator_with_High-Order",
+      "one_line_cn": "采用高阶模环形振荡器、实现超低抖动的28nm 11.2-20GHz 16相时钟发生器",
+      "subtopic": "Clock Generator",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_3-4_2V-to-Sub-1V_Dual-Phase-Multi-Path-NLDO_Sigma_Converter_Achieving_": {
+      "doc_id": "A_3-4_2V-to-Sub-1V_Dual-Phase-Multi-Path-NLDO_Sigma_Converter_Achieving_",
+      "one_line_cn": "结合双相多路径混合转换器与NMOS LDO的高功率密度Sigma转换器",
+      "subtopic": "Sigma Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_32-Gb-s_0_89-pJ-b_Ground-Referenced_PAM-4-NRZ_Transceiver_with_Unidire": {
+      "doc_id": "A_32-Gb-s_0_89-pJ-b_Ground-Referenced_PAM-4-NRZ_Transceiver_with_Unidire",
+      "one_line_cn": "采用单向电流求和与双重采样、实现单端地参考信令的32Gb/s收发器",
+      "subtopic": "Transceiver",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_3_6mW_5MS-s_100dB-SNDR_2-Step_SAR_ADC_with_Continuous-Time_Second-Stag": {
+      "doc_id": "A_3_6mW_5MS-s_100dB-SNDR_2-Step_SAR_ADC_with_Continuous-Time_Second-Stag",
+      "one_line_cn": "提出一种采用连续时间第二级和跟踪平均技术的3.6mW 5MS/s 100dB-SNDR两步式SAR ADC",
+      "subtopic": "2-step SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "A_4x4_MIMO_Equalizer_for_Polarization_Crosstalk_Cancellation_in_160_Gb-s": {
+      "doc_id": "A_4x4_MIMO_Equalizer_for_Polarization_Crosstalk_Cancellation_in_160_Gb-s",
+      "one_line_cn": "实现用于160 Gb/s相干光接收机的16nm CMOS 4x4 MIMO均衡器，用于偏振串扰消除",
+      "subtopic": "Optical Coherent Receiver Equalizer",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_500kHz_600V_Capacitive_Isolated_SiC_Converter_with_Switching-On_Transi": {
+      "doc_id": "A_500kHz_600V_Capacitive_Isolated_SiC_Converter_with_Switching-On_Transi",
+      "one_line_cn": "设计一种带开关导通跃变检测的500kHz 600V容性隔离SiC功率转换器，实现快速短路保护",
+      "subtopic": "SiC Power Converter and Gate Driver",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_56_Gb-s-wire-_0_75_pJ-b_Transceiver_for_Die-to-Die_Interface_Using_Sim": {
+      "doc_id": "A_56_Gb-s-wire-_0_75_pJ-b_Transceiver_for_Die-to-Die_Interface_Using_Sim",
+      "one_line_cn": "基于16nm CMOS实现56 Gb/s/wire、0.75 pJ/b的全双工同向双向信令Die-to-Die收发器",
+      "subtopic": "Die-to-Die Transceiver",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_63_9-aF_17_6-bit_Adaptive-Load_and_Configurable_Zoom_Capacitance-to-Di": {
+      "doc_id": "A_63_9-aF_17_6-bit_Adaptive-Load_and_Configurable_Zoom_Capacitance-to-Di",
+      "one_line_cn": "提出一种具有43.3 pF范围和63.9 aF分辨率的自适应负载与可配置缩放电容数字转换器",
+      "subtopic": "Capacitance-to-Digital Converter",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "A_6V-to-1V_ReSC-Hybrid_Two-Stage_Merged_Buck_Converter_with_an_Ultra-Sma": {
+      "doc_id": "A_6V-to-1V_ReSC-Hybrid_Two-Stage_Merged_Buck_Converter_with_an_Ultra-Sma",
+      "one_line_cn": "提出一种用于垂直供电的高效6V转1V混合两级合并降压转换器，具有超小电感",
+      "subtopic": "Hybrid Buck Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_93-_Peak_Efficiency_Buck_Converter_Enabling_Operation_with_Variable_Em": {
+      "doc_id": "A_93-_Peak_Efficiency_Buck_Converter_Enabling_Operation_with_Variable_Em",
+      "one_line_cn": "提出一种93%峰值效率、支持可变绣制纱线电感的降压转换器，适用于电池供电的纺织品系统",
+      "subtopic": "Textile DC-DC Buck Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_94_1-_Peak_Efficiency_Coupled-Inductor_Boost_Converter_with_Small_Indu": {
+      "doc_id": "A_94_1-_Peak_Efficiency_Coupled-Inductor_Boost_Converter_with_Small_Indu",
+      "one_line_cn": "提出一种94.1%峰值效率的耦合电感升压转换器，具有小电感电流纹波和快速瞬态响应",
+      "subtopic": "Coupled-Inductor Boost Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_97_1--Efficient_Single-Mode_Fine-Multilevel_Buck-Boost_-SMFL-BB-_Conve": {
+      "doc_id": "A_97_1--Efficient_Single-Mode_Fine-Multilevel_Buck-Boost_-SMFL-BB-_Conve",
+      "one_line_cn": "提出一种单模精细多电平升降压转换器，为无闪烁移动OLED显示屏实现亚8mV纹波",
+      "subtopic": "Buck-Boost Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_99_5dB-SNR_Self-Timed_Highly-Flexible_Capacitance-to-Digital_Converter": {
+      "doc_id": "A_99_5dB-SNR_Self-Timed_Highly-Flexible_Capacitance-to-Digital_Converter",
+      "one_line_cn": "提出首款基于浮动逆变器放大器的自定时高灵活性电容数字转换器，具有快速缩放技术",
+      "subtopic": "Capacitance-to-Digital Converter",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "A_Buck-Based_SIBO_Converter_with_5mV_Load-Independent_Vop_Ripple_and_Enh": {
+      "doc_id": "A_Buck-Based_SIBO_Converter_with_5mV_Load-Independent_Vop_Ripple_and_Enh",
+      "one_line_cn": "提出一种基于降压的单电感双输出转换器，具有5mV负载无关正输出纹波和增强的负输出抑制",
+      "subtopic": "SIBO DC-DC Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_DTC-Based_Digital_PLL_Achieving_-64_5dBc_Fractional_Spur_and_80fs_Jitt": {
+      "doc_id": "A_DTC-Based_Digital_PLL_Achieving_-64_5dBc_Fractional_Spur_and_80fs_Jitt",
+      "one_line_cn": "提出采用双轨概率密度整形ΔΣ调制器和抖动阈值TDC的DTC数字锁相环，实现超低抖动与杂散",
+      "subtopic": "Digital PLL and DTC",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "A_RF_Sub-Sampling_ADC_with_Hierarchical_Sharing_Interleaver_Achieving_-3": {
+      "doc_id": "A_RF_Sub-Sampling_ADC_with_Hierarchical_Sharing_Interleaver_Achieving_-3",
+      "one_line_cn": "提出采用分层共享交织器的RF亚采样ADC，实现高达40GHz Ka波段输入的卓越杂散与噪声性能",
+      "subtopic": "RF Sub-Sampling ADC",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "A_Single-Channel_12GS-s_7b_Time-Domain_ADC_Incorporating_Self-Adaptive_T": {
+      "doc_id": "A_Single-Channel_12GS-s_7b_Time-Domain_ADC_Incorporating_Self-Adaptive_T",
+      "one_line_cn": "提出采用自适应时间放大器的单通道12 GS/s 7b时间域ADC，在28nm CMOS中实现超高ERBW",
+      "subtopic": "Time-Domain ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "A_Timing-Skew-Free_12-bit_4-GS-s_Pipelined_TI-SAR_ADC_with_a_T-H-Based_T": {
+      "doc_id": "A_Timing-Skew-Free_12-bit_4-GS-s_Pipelined_TI-SAR_ADC_with_a_T-H-Based_T",
+      "one_line_cn": "提出一种无定时倾斜的12位4-GS/s流水线时间交织SAR ADC，采用基于T/H的TI MDAC与联合后台校准",
+      "subtopic": "Pipelined TI-SAR ADC",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "An_11bit-_140fs_resolution-_and_683fs_INL_Zero-Slope_Digital-to-Time_Con": {
+      "doc_id": "An_11bit-_140fs_resolution-_and_683fs_INL_Zero-Slope_Digital-to-Time_Con",
+      "one_line_cn": "提出一种11位140fs分辨率零斜率数字时间转换器，显著改善分数频综中的线性度",
+      "subtopic": "Zero-Slope DTC",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "An_18-23GHz_0_016mm2_External-Clock-Less_Phase-to-Voltage_Converter_Base": {
+      "doc_id": "An_18-23GHz_0_016mm2_External-Clock-Less_Phase-to-Voltage_Converter_Base",
+      "one_line_cn": "提出一种基于相位压缩与线性化偏移的无外部时钟18-23GHz相压转换器，实现低非线性度",
+      "subtopic": "Phase-to-Voltage Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "An_80_1dB-SNDR_1_5MHz-BW_3rd-Order_Noise_Shaping_SAR_ADC_with_Idle-free_": {
+      "doc_id": "An_80_1dB-SNDR_1_5MHz-BW_3rd-Order_Noise_Shaping_SAR_ADC_with_Idle-free_",
+      "one_line_cn": "提出一种采用无空闲残余处理与环路滤波器分解方法的80.1dB-SNDR 1.5MHz-BW三阶噪声整形SAR ADC",
+      "subtopic": "Noise Shaping SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "An_85_1dB-SNDR_1MHz-BW_Noise-Shaping_SAR_ADC_with_kT-C_Noise-Shaping_and": {
+      "doc_id": "An_85_1dB-SNDR_1MHz-BW_Noise-Shaping_SAR_ADC_with_kT-C_Noise-Shaping_and",
+      "one_line_cn": "提出一种带kT/C噪声整形与96fF采样电容的85.1dB-SNDR噪声整形SAR ADC",
+      "subtopic": "Noise Shaping SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "An_Analog-to-Cipher_Converter-_ACC": {
+      "doc_id": "An_Analog-to-Cipher_Converter-_ACC",
+      "one_line_cn": "提出一种位于模拟数字边界的模密转换器（ACC），通过流密码直接将模拟信号转为密文以防侧信道攻击",
+      "subtopic": "Analog-to-Cipher Converter",
+      "track": "gmid_analog_sizing_and_modeling",
+      "year_guess": "2026"
+    },
+    "An_Output-Rail-Scalable_Hybrid_Buck_Converter_with_Globally_Adaptive_Fre": {
+      "doc_id": "An_Output-Rail-Scalable_Hybrid_Buck_Converter_with_Globally_Adaptive_Fre",
+      "one_line_cn": "提出一种具有全局自适应频率控制的可输出轨扩展混合降压转换器，实现高效率与高功率密度",
+      "subtopic": "Hybrid Buck Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "An_Output_Power_Extendable_5-to-8V-Input_0_8-to-1_2V-Output_SC-Parallel_": {
+      "doc_id": "An_Output_Power_Extendable_5-to-8V-Input_0_8-to-1_2V-Output_SC-Parallel_",
+      "one_line_cn": "提出一种输出功率可扩展的5-8V输入0.8-1.2V输出SC并行连续可扩展转换比转换器用于垂直供电",
+      "subtopic": "Switched-Capacitor Converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "Circuits_for_Optical_Subsystems_Communications_and_Beyond": {
+      "doc_id": "Circuits_for_Optical_Subsystems_Communications_and_Beyond",
+      "one_line_cn": "探讨光子学、VCSEL、硅光集成及新兴光通信应用的电路与集成技术短期课程速览",
+      "subtopic": "Optical Subsystems Short Course",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "F2_Electrical_and_Optical_Links_Towards_400G_Connectivity": {
+      "doc_id": "F2_Electrical_and_Optical_Links_Towards_400G_Connectivity",
+      "one_line_cn": "聚焦400G+连接的高带宽密度电与光链路最新发展、数据中心插拔光学与器件技术论坛",
+      "subtopic": "400G+ Electrical and Optical Links Forum",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2026"
+    },
+    "F5_Analog_for_AI_and_AI_for_Analog_What_the_AnalogRF_People_Can_Do_and_L": {
+      "doc_id": "F5_Analog_for_AI_and_AI_for_Analog_What_the_AnalogRF_People_Can_Do_and_L",
+      "one_line_cn": "探讨人工智能时代模拟与射频电路如何赋能AI基础设施以及AI如何变革模拟IC设计与自动化的专题论坛",
+      "subtopic": "Analog for AI Forum",
+      "track": "aic_ml_eda_automation",
+      "year_guess": "2026"
+    },
+    "F6_Calibration_and_Dynamic_Matching_Techniques_for_High-Performance_Data": {
+      "doc_id": "F6_Calibration_and_Dynamic_Matching_Techniques_for_High-Performance_Data",
+      "one_line_cn": "探讨高性能数据转换器中校准与动态匹配技术的最新进展。",
+      "subtopic": "Calibration and dynamic matching techniques",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2025"
+    },
+    "Q3-SIMO_A_93_4-_Quad-Level_Quad-Mode_Single-Inductor_Quad-Output_Buck-Bo": {
+      "doc_id": "Q3-SIMO_A_93_4-_Quad-Level_Quad-Mode_Single-Inductor_Quad-Output_Buck-Bo",
+      "one_line_cn": "提出一种高效率四电平四模式单电感四输出降压-升压转换器。",
+      "subtopic": "SIMO buck-boost converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2025"
+    },
+    "STELLA_A_16nm_Spatio-Temporal_Elastic_Low-Latency_CGRA_for_Multi-Stage_P": {
+      "doc_id": "STELLA_A_16nm_Spatio-Temporal_Elastic_Low-Latency_CGRA_for_Multi-Stage_P",
+      "one_line_cn": "展示一种面向非矩阵机器学习核的16nm时空弹性低延迟粗粒度可重构阵列。",
+      "subtopic": "CGRA accelerator",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2025"
+    },
+    "Stackable_and_Scalable_Distributed_48-60V_Intermediate_Bus_Converter_wit": {
+      "doc_id": "Stackable_and_Scalable_Distributed_48-60V_Intermediate_Bus_Converter_wit",
+      "one_line_cn": "提出一种用于AI计算的可堆叠可扩展分布式48-60V中间母线转换器。",
+      "subtopic": "Intermediate bus converter",
+      "track": "high_speed_wireline_optical_power",
+      "year_guess": "2025"
+    },
+    "ASSCC2025_S19_1_Zhao_ZhangMinglei_400MSps_12b_MultiBit_SAR": {
+      "doc_id": "ASSCC2025_S19_1_Zhao_ZhangMinglei_400MSps_12b_MultiBit_SAR",
+      "one_line_cn": "提出一种单通道12位400MS/s异步多位逐次逼近寄存器ADC。",
+      "subtopic": "Multi-bit SAR ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2025"
+    },
+    "ASSCC2025_S19_3_Huang_Sin_800MSps_12b_Pipelined_SAR_TDC": {
+      "doc_id": "ASSCC2025_S19_3_Huang_Sin_800MSps_12b_Pipelined_SAR_TDC",
+      "one_line_cn": "展示一种800MS/s 12位采用并行放大与量化的流水线SAR/TDC ADC。",
+      "subtopic": "Pipelined-SAR/TDC ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2025"
+    },
+    "ASSCC2025_S19_4_Zhang_SunNan_500MHz_Programmable_ADC_Array": {
+      "doc_id": "ASSCC2025_S19_4_Zhang_SunNan_500MHz_Programmable_ADC_Array",
+      "one_line_cn": "提出一种覆盖2-500MHz带宽与多模式的异构可编程ADC阵列。",
+      "subtopic": "Programmable ADC array",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2025"
+    },
+    "ASSCC2025_S19_5_Jin_Choo_78dB_Pipelined_SAR_Stacked_SF": {
+      "doc_id": "ASSCC2025_S19_5_Jin_Choo_78dB_Pipelined_SAR_Stacked_SF",
+      "one_line_cn": "提出一种采用噪声抑制堆叠动态源跟随放大器的流水线SAR ADC。",
+      "subtopic": "Pipelined-SAR ADC with stacked SF",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2025"
+    },
+    "ASSCC2026_S04_1_Li_Sin_400MHz_BW_CT_Pipelined_ADC": {
+      "doc_id": "ASSCC2026_S04_1_Li_Sin_400MHz_BW_CT_Pipelined_ADC",
+      "one_line_cn": "提出一种采用混合无源-有源DAC图像滤波的400MHz带宽连续时间流水线ADC。",
+      "subtopic": "Continuous-time pipelined ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "ASSCC2026_S04_4_Yang_Tsinghua_4GSps_12b_PingPong_Pipelined_ADC": {
+      "doc_id": "ASSCC2026_S04_4_Yang_Tsinghua_4GSps_12b_PingPong_Pipelined_ADC",
+      "one_line_cn": "展示一种采用乒乓无源余量传输与反相器基放大器的12位4GS/s流水线ADC。",
+      "subtopic": "Pipelined ADC with PRT",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "ASSCC2026_S16_2_Zhang_Sin_2p8GSps_12b_Deadzone_RingAmp_Pipelined_ADC": {
+      "doc_id": "ASSCC2026_S16_2_Zhang_Sin_2p8GSps_12b_Deadzone_RingAmp_Pipelined_ADC",
+      "one_line_cn": "提出一种采用开关死区环形放大器的2.8GS/s 12位流水线ADC。",
+      "subtopic": "Ring amplifier pipelined ADC",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "ASSCC2026_S30_2_Hu_ZhangMinglei_4GSps_Trend_Timing_Skew_Calibration": {
+      "doc_id": "ASSCC2026_S30_2_Hu_ZhangMinglei_4GSps_Trend_Timing_Skew_Calibration",
+      "one_line_cn": "提出一种具有趋势基时偏后台校准的4GS/s两步数字斜坡ADC。",
+      "subtopic": "Digital slope ADC and skew calibration",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "ASSCC2026_S30_3_Kwon_Chae_1p25GSps_Slice_ADC_Hybrid_CI_TDC": {
+      "doc_id": "ASSCC2026_S30_3_Kwon_Chae_1p25GSps_Slice_ADC_Hybrid_CI_TDC",
+      "one_line_cn": "展示一种采用混合CI-TDC结构的7位1.25GS/s高能效切片ADC。",
+      "subtopic": "Hybrid CI-TDC slice ADC",
+      "track": "time_domain_and_hybrid_zml",
+      "year_guess": "2026"
+    },
+    "ASSCC2026_S33_1_Wang_SunNan_100p6dB_Pipelined_SAR_InputTracked_kTC": {
+      "doc_id": "ASSCC2026_S33_1_Wang_SunNan_100p6dB_Pipelined_SAR_InputTracked_kTC",
+      "one_line_cn": "提出一种具有输入跟踪kT/C噪声消除的100.6dB流水线SAR ADC。",
+      "subtopic": "Pipelined-SAR ADC with kT/C cancellation",
+      "track": "high_speed_sar_and_pipeline_blocks",
+      "year_guess": "2026"
+    },
+    "2013_Razavi_Design_Considerations_for_Interleaved_ADCs_JSSC": {
+      "doc_id": "2013_Razavi_Design_Considerations_for_Interleaved_ADCs_JSSC",
+      "one_line_cn": "分析交织ADC的设计考虑、通道失配机理及后台时偏校准技术。",
+      "subtopic": "Interleaved ADC design considerations",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2013"
+    },
+    "2024_Gu_1p2GSps_Derivative_Skew_Calibration": {
+      "doc_id": "2024_Gu_1p2GSps_Derivative_Skew_Calibration",
+      "one_line_cn": "提出一种基于导数的低成本后台时偏校准技术用于1.2GS/s时间交织SAR ADC。",
+      "subtopic": "Derivative-based timing skew calibration",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2024"
+    },
+    "2025_Gu_Timing_Skew_Calibration_Review_OJSSCS": {
+      "doc_id": "2025_Gu_Timing_Skew_Calibration_Review_OJSSCS",
+      "one_line_cn": "综述时间交织ADC中的时偏校准技术进展与方法分类。",
+      "subtopic": "Timing-skew calibration review",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2025"
+    },
+    "2025_Liu_3p5GSps_11bit_SAR_Original_Prototype": {
+      "doc_id": "2025_Liu_3p5GSps_11bit_SAR_Original_Prototype",
+      "one_line_cn": "系统分析并实现一种3.5GS/s 11位时间交织SAR ADC原型与设计框架。",
+      "subtopic": "Time-interleaved SAR ADC design",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2025"
+    },
+    "2025_Pu_Windowed_Autocorrelation_Skew": {
+      "doc_id": "2025_Pu_Windowed_Autocorrelation_Skew",
+      "one_line_cn": "提出一种基于加窗自相关算法的快速收敛时间交织ADC时偏校准技术。",
+      "subtopic": "Windowed autocorrelation skew calibration",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2025"
+    },
+    "2026_Linnhoff_18way_12bit_6GSps_SAR": {
+      "doc_id": "2026_Linnhoff_18way_12bit_6GSps_SAR",
+      "one_line_cn": "展示一种采用片上失配校正的18通道12位6GS/s时间交织SAR ADC系统。",
+      "subtopic": "18-way time-interleaved SAR ADC",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "2026_Mabilangan_RPR_MAD_Onchip_Calibration": {
+      "doc_id": "2026_Mabilangan_RPR_MAD_Onchip_Calibration",
+      "one_line_cn": "提出一种基于相对素数旋转与MAD平均的单步时间交织ADC时偏校准技术。",
+      "subtopic": "RPR-based timing-skew calibration",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    },
+    "2026_Ye_FIR_Matrix_Digital_Skew_FPGA": {
+      "doc_id": "2026_Ye_FIR_Matrix_Digital_Skew_FPGA",
+      "one_line_cn": "提出一种通过矩阵二进制分解的高效数字时偏校准技术用于时间交织ADC。",
+      "subtopic": "Digital time-skew calibration via matrix decomposition",
+      "track": "ti_adc_core_and_calibration",
+      "year_guess": "2026"
+    }
+  },
+  "note": "公开版只含全文目录（doc_id、赛道、一句话说明），不含全文。"
+}

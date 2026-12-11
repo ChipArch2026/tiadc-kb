@@ -1,0 +1,11 @@
+知识卡片、导航页、综合卡与数据表（vault/、export/、metadata/ 中由本项目编写的内容）
+采用 Creative Commons Attribution 4.0 International（CC BY 4.0）许可：
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+使用时请注明来源：芯构 tiadc-kb（https://github.com/ChipArch2026/tiadc-kb）。
+
+说明：
+1. 本项目不分发任何论文全文或论文原图。卡片中引用的论文题名、作者、指标与少量原文短句，
+   版权归原作者及出版方所有，仅用于评述与检索定位。
+2. 整机性能数值为对已发表论文的事实摘录，请以原论文为准。
+3. code（app/、scripts/）采用 MIT 许可证，见 LICENSE。

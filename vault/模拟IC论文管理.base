@@ -1,0 +1,200 @@
+filters:
+  and:
+    - '!file.inFolder("_templates")'
+    - or:
+        - 'type == "paper"'
+        - 'type == "paper-extension"'
+properties:
+  file.name:
+    displayName: 论文卡
+  note.paper_id:
+    displayName: 编号
+  note.venue_group:
+    displayName: 会议/期刊大类
+  note.venue:
+    displayName: 具体出处
+  note.year:
+    displayName: 年份
+  note.arch_family:
+    displayName: 架构家族
+  note.signal_domain:
+    displayName: 信号域
+  note.primary_category:
+    displayName: 核心电路/问题分类
+  note.calib_mode:
+    displayName: 校准模式
+  note.research_group:
+    displayName: 代表课题组
+  note.channels:
+    displayName: 通道数
+  note.fs_gss:
+    displayName: 采样率(GS/s)
+  note.resolution_bits:
+    displayName: 标称位数
+  note.process:
+    displayName: 工艺
+  note.sndr_db:
+    displayName: SNDR(dB)
+  note.sfdr_db:
+    displayName: SFDR(dB)
+  note.power_mw:
+    displayName: 功耗(mW)
+  note.status:
+    displayName: 核验状态
+views:
+  - type: table
+    name: 按架构家族分组
+    groupBy:
+      property: note.arch_family
+      direction: ASC
+    order:
+      - file.name
+      - note.paper_id
+      - note.venue_group
+      - note.year
+      - note.primary_category
+      - note.calib_mode
+      - note.fs_gss
+      - note.resolution_bits
+      - note.sndr_db
+      - note.power_mw
+      - note.research_group
+  - type: table
+    name: 按会议与期刊分组
+    groupBy:
+      property: note.venue_group
+      direction: ASC
+    order:
+      - file.name
+      - note.paper_id
+      - note.venue
+      - note.year
+      - note.arch_family
+      - note.fs_gss
+      - note.resolution_bits
+      - note.sndr_db
+      - note.power_mw
+      - note.research_group
+  - type: table
+    name: A-SSCC与CICC专集
+    filters:
+      or:
+        - 'venue_group == "A-SSCC"'
+        - 'venue_group == "CICC"'
+    groupBy:
+      property: note.venue_group
+      direction: ASC
+    order:
+      - file.name
+      - note.paper_id
+      - note.venue
+      - note.year
+      - note.arch_family
+      - note.primary_category
+      - note.fs_gss
+      - note.resolution_bits
+      - note.sndr_db
+      - note.power_mw
+      - note.research_group
+  - type: table
+    name: 时间域与混合域专集
+    filters:
+      or:
+        - 'signal_domain == "time"'
+        - 'signal_domain == "voltage_time"'
+    groupBy:
+      property: note.research_group
+      direction: ASC
+    order:
+      - file.name
+      - note.paper_id
+      - note.venue
+      - note.year
+      - note.signal_domain
+      - note.arch_family
+      - note.primary_category
+      - note.fs_gss
+      - note.resolution_bits
+      - note.sndr_db
+      - note.power_mw
+  - type: table
+    name: 按代表课题组分组
+    groupBy:
+      property: note.research_group
+      direction: ASC
+    order:
+      - file.name
+      - note.paper_id
+      - note.venue_group
+      - note.year
+      - note.arch_family
+      - note.primary_category
+      - note.fs_gss
+      - note.sndr_db
+      - note.power_mw
+  - type: table
+    name: 按核心电路与误差问题
+    groupBy:
+      property: note.primary_category
+      direction: ASC
+    order:
+      - file.name
+      - note.paper_id
+      - note.arch_family
+      - note.calib_mode
+      - note.venue_group
+      - note.year
+      - note.fs_gss
+      - note.sndr_db
+  - type: table
+    name: 按校准模式分组
+    groupBy:
+      property: note.calib_mode
+      direction: ASC
+    order:
+      - file.name
+      - note.paper_id
+      - note.arch_family
+      - note.primary_category
+      - note.venue_group
+      - note.year
+      - note.fs_gss
+      - note.sndr_db
+  - type: table
+    name: 超高速专区(≥10 GS/s)
+    filters:
+      and:
+        - 'fs_gss >= 10'
+    order:
+      - file.name
+      - note.paper_id
+      - note.venue_group
+      - note.year
+      - note.arch_family
+      - note.channels
+      - note.fs_gss
+      - note.resolution_bits
+      - note.sndr_db
+      - note.sfdr_db
+      - note.power_mw
+      - note.process
+  - type: table
+    name: 论文总表(全字段)
+    order:
+      - file.name
+      - note.paper_id
+      - note.venue_group
+      - note.venue
+      - note.year
+      - note.arch_family
+      - note.primary_category
+      - note.calib_mode
+      - note.research_group
+      - note.channels
+      - note.fs_gss
+      - note.resolution_bits
+      - note.process
+      - note.sndr_db
+      - note.sfdr_db
+      - note.power_mw
+      - note.status

@@ -1,0 +1,97 @@
+filters:
+  and:
+    - 'file.inFolder("04-电路结构卡/结构卡片")'
+properties:
+  file.name:
+    displayName: 电路结构卡
+  note.structure_id:
+    displayName: 结构编号
+  note.category:
+    displayName: 核心电路模块(10类受控)
+  note.arch_family:
+    displayName: 所属架构家族
+  note.signal_domain:
+    displayName: 信号域
+  note.calib_mode:
+    displayName: 校准方式
+  note.venue_group:
+    displayName: 来源会议/期刊
+  note.research_group:
+    displayName: 代表课题组
+  note.topology_note:
+    displayName: 具体拓扑特征说明
+  note.status:
+    displayName: 核验状态
+views:
+  - type: table
+    name: 按10大电路模块分组
+    groupBy:
+      property: note.category
+      direction: ASC
+    order:
+      - file.name
+      - note.structure_id
+      - note.arch_family
+      - note.signal_domain
+      - note.calib_mode
+      - note.topology_note
+      - note.research_group
+  - type: table
+    name: 按架构家族分组
+    groupBy:
+      property: note.arch_family
+      direction: ASC
+    order:
+      - file.name
+      - note.structure_id
+      - note.category
+      - note.signal_domain
+      - note.calib_mode
+      - note.topology_note
+  - type: table
+    name: 按信号域(电压/时间/混合)
+    groupBy:
+      property: note.signal_domain
+      direction: ASC
+    order:
+      - file.name
+      - note.structure_id
+      - note.category
+      - note.arch_family
+      - note.topology_note
+  - type: table
+    name: 按校准模式分组
+    groupBy:
+      property: note.calib_mode
+      direction: ASC
+    order:
+      - file.name
+      - note.structure_id
+      - note.category
+      - note.arch_family
+      - note.topology_note
+  - type: table
+    name: 按课题组分组
+    groupBy:
+      property: note.research_group
+      direction: ASC
+    order:
+      - file.name
+      - note.structure_id
+      - note.category
+      - note.arch_family
+      - note.venue_group
+      - note.topology_note
+  - type: table
+    name: 结构卡总表
+    order:
+      - file.name
+      - note.structure_id
+      - note.category
+      - note.arch_family
+      - note.signal_domain
+      - note.calib_mode
+      - note.venue_group
+      - note.research_group
+      - note.topology_note
+      - note.status

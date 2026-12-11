@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "description": "领域入口仅组织候选关键词，不证明该领域覆盖完整；一篇论文可以属于多个领域。",
+  "source_navigation": "01-导航/01-按研究问题找创新.md",
+  "domains": [
+    {
+      "id": "ti_sar",
+      "group": "architecture",
+      "name": "TI-SAR ADC",
+      "search_terms": "TI SAR time interleav",
+      "summary": "交织 SAR 子 ADC 与前端组织。"
+    },
+    {
+      "id": "ti_pipeline",
+      "group": "architecture",
+      "name": "TI-Pipeline ADC",
+      "search_terms": "time interleav pipeline ADC",
+      "summary": "流水 ADC 子通道、级间结构与整机交织。"
+    },
+    {
+      "id": "ti_pipeline_sar",
+      "group": "architecture",
+      "name": "TI-Pipeline-SAR ADC",
+      "search_terms": "time interleav pipeline SAR",
+      "summary": "流水 SAR 及混合结构；需区分电压域和时域。"
+    },
+    {
+      "id": "sampling_architecture",
+      "group": "circuit",
+      "name": "Sampling Architecture",
+      "search_terms": "sampling front end switch",
+      "summary": "输入采样、层级 T/H 与负载组织。"
+    },
+    {
+      "id": "offset_mismatch",
+      "group": "error",
+      "name": "Offset Mismatch",
+      "search_terms": "offset mismatch calibration",
+      "summary": "通道失调及其检测、补偿与边界。"
+    },
+    {
+      "id": "gain_mismatch",
+      "group": "error",
+      "name": "Gain Mismatch",
+      "search_terms": "gain mismatch calibration",
+      "summary": "通道增益失配及校正。"
+    },
+    {
+      "id": "timing_skew",
+      "group": "error",
+      "name": "Timing Skew",
+      "search_terms": "timing skew calibration",
+      "summary": "采样时间失配、参考通道及其估计。"
+    },
+    {
+      "id": "bandwidth_mismatch",
+      "group": "error",
+      "name": "Bandwidth Mismatch",
+      "search_terms": "bandwidth mismatch calibration",
+      "summary": "频率相关响应失配与均衡。"
+    },
+    {
+      "id": "foreground_calibration",
+      "group": "method",
+      "name": "Foreground Calibration",
+      "search_terms": "foreground calibration",
+      "summary": "训练或启动期间的前台标定。"
+    },
+    {
+      "id": "background_calibration",
+      "group": "method",
+      "name": "Background Calibration",
+      "search_terms": "background calibration",
+      "summary": "运行期间的后台估计、补偿及边界。"
+    },
+    {
+      "id": "clock_generation",
+      "group": "circuit",
+      "name": "Clock Generation",
+      "search_terms": "clock generation skew",
+      "summary": "时钟生成、相位分配与时偏修正。"
+    },
+    {
+      "id": "residue_amplifier",
+      "group": "circuit",
+      "name": "Residue Amplifier",
+      "search_terms": "residue amplifier ringamp",
+      "summary": "级间残差生成、放大、建立与 PVT。"
+    },
+    {
+      "id": "comparator",
+      "group": "circuit",
+      "name": "Comparator",
+      "search_terms": "comparator offset",
+      "summary": "比较器结构、失调与高速逐次量化。"
+    },
+    {
+      "id": "cdac",
+      "group": "circuit",
+      "name": "CDAC",
+      "search_terms": "CDAC capacitor DAC",
+      "summary": "电容 DAC、切换与参考网络。"
+    },
+    {
+      "id": "performance",
+      "group": "evaluation",
+      "name": "Performance Evaluation",
+      "search_terms": "ADC SNDR SFDR ENOB sampling",
+      "summary": "采样率、通道定义、测试条件与证据状态。"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "description": "Curated link from existing paper cards to the existing bibliography; no source cards edited. Exact-title matches are identity candidates tied to the original card and catalog title; DOI review status is unchanged.",
+  "links": [
+    {
+      "card_id": "TI019",
+      "card_relpath": "03-论文卡/04-时间域与电压时间混合/A-SSCC 2026 Zhang V2T-IS 6.4GSps ADC.md",
+      "card_sha256": "baed5a8588b4bf9b19ac7f2e559cc9b0c2333462fb46568149869d55b015ed10",
+      "paper_id": "TI019",
+      "bibliography_title": "A 6.4GS/s 10b Pipeline ADC Featuring V2T-Integration-Sampling-Based Ahead Quantization and Frequency-Insensitive Time Skew Calibration",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI002",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/CICC 2026 Cao 单采样四路MDAC与后台位权校准.md",
+      "card_sha256": "2707b73c969a0177c49f31b2473dbb77bf8b7f8fb8b1ac62104f7622a518e2af",
+      "paper_id": "TI002",
+      "bibliography_title": "A Timing-Skew-Free 12-bit 4-GS-s Pipelined TI-SAR ADC with a T-H-Based TI MDAC and a Combined Bit-Weight and Offset Background Calibration",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI003",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/CICC 2026 Liu 张明磊 12GSps 层级共享欠采样ADC.md",
+      "card_sha256": "0ea2a9b30cd149cc6dc9630213f933bfce4ed0d7d543f25d3cf07f3f99767c31",
+      "paper_id": "TI003",
+      "bibliography_title": "A RF Sub-Sampling ADC with Hierarchical Sharing Interleaver Achieving >34.5/41dB SNDR/SFDR for Up to 40GHz Ka-Band Inputs",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI021",
+      "card_relpath": "03-论文卡/04-时间域与电压时间混合/ISSCC 2025 24.3 Gated-CCRO TI-ADC.md",
+      "card_sha256": "e006bed4a6bdb7e795fbf7cccd47ac2976aeaefccbb5d27811d2b09c24df5dac",
+      "paper_id": "TI021",
+      "bibliography_title": "24.3 A PVT-Robust 2× Interleaved 2.2GS/s ADC with Gated-CCRO-Based Quantizer Shared Across Channels and Steps Achieving >4.5GHz ERBW",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI007",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/ISSCC 2025 24.5 澳大组 72GSps TI-ADC.md",
+      "card_sha256": "75a4546dd6daa083a2a875278eee7503a023a6c98e863940dd89dab959f66f0b",
+      "paper_id": "TI007",
+      "bibliography_title": "A 72-GS/s 9b Time-Interleaved Pipeline-SAR ADC Achieving 55.3/49.3-dB SFDR at 20-GHz/Nyquist Inputs in 16-nm FinFET",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI008",
+      "card_relpath": "03-论文卡/03-TI-Pipeline/ISSCC 2025 24.7 双通道流水 ADC.md",
+      "card_sha256": "e0c07362b2ca43f3afbee051d1c6d0912d258863bf216584a983ded5e1584454",
+      "paper_id": "TI008",
+      "bibliography_title": "An 8b 10GS/s 2-Channel Time-Interleaved Pipelined ADC with Concurrent Residue Transfer and Quantization, and Automatic Buffer Power Gating",
+      "basis": "manual_context_ISSCC2025_24.7_author_two_channel_10GSps"
+    },
+    {
+      "card_id": "TI017",
+      "card_relpath": "03-论文卡/03-TI-Pipeline/ISSCC 2026 11.7 Two-Way Pipeline ADC with RF VGA.md",
+      "card_sha256": "31259f780781cf8b963d68cf75b9e371aaf91a7d5e5ffde1e9799e61328361f9",
+      "paper_id": "TI017",
+      "bibliography_title": "11.7 A 12b 12GS/s Two-Way Interleaved Pipeline ADC with Integrated Broadband RF VGA in 5nm",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI070",
+      "card_relpath": "03-论文卡/01-TI-SAR/JSSC 2010 Chu 40GSps SiGe TI-ADC.md",
+      "card_sha256": "9770dc78f50dd3fab528bde69086e0b536fcd2f324661a6721e131b6f11df6cc",
+      "paper_id": "TI070",
+      "bibliography_title": "A 40 Gs/s Time Interleaved ADC Using SiGe BiCMOS Technology",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI066",
+      "card_relpath": "03-论文卡/01-TI-SAR/JSSC 2011 El-Chammas 12GSps Flash TI-ADC.md",
+      "card_sha256": "3594247836776f53ec485ca1a977ee8ca71060d16375f3aef0847712e36527d3",
+      "paper_id": "TI066",
+      "bibliography_title": "A 12-GS/s 81-mW 5-bit Time-Interleaved Flash ADC With Background Timing Skew Calibration",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI063",
+      "card_relpath": "03-论文卡/03-TI-Pipeline/JSSC 2012 Chen 3GSps Pipeline TI-ADC.md",
+      "card_sha256": "4a49476cd45b61686329e057f0023326b123ed3ebee25591ea695704ab5333c1",
+      "paper_id": "TI063",
+      "bibliography_title": "A 12-Bit 3 GS/s Pipeline ADC With 0.4 mm² and 500 mW in 40 nm Digital CMOS",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI061",
+      "card_relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2013 Danesh 1GSps Counter TI-ADC.md",
+      "card_sha256": "3e3acd698374fd4c8d4b84a5de8ac199dac72663e5f7e3930a286da50fdbf802",
+      "paper_id": "TI061",
+      "bibliography_title": "A Reconfigurable 1 GSps to 250 MSps, 7-bit to 9-bit Highly Time-Interleaved Counter ADC with Low Power Comparator Design",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI057",
+      "card_relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2014 Chen 20GSps Embedded TDC TI-ADC.md",
+      "card_sha256": "291e04e925dd281cd3c7b0f4b43002629625da8aa8bfa4ce55c9069c13fc7d99",
+      "paper_id": "TI057",
+      "bibliography_title": "A 69.5 mW 20 GS/s 6b Time-Interleaved ADC With Embedded Time-to-Digital Calibration in 32 nm CMOS SOI",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI054",
+      "card_relpath": "03-论文卡/03-TI-Pipeline/JSSC 2014 El-Chammas 1.6GSps 2x2 Hierarchical Pipeline TI-ADC.md",
+      "card_sha256": "b3961f06283a83c50a2c2817c0f7c0d47dd3e7123fc96b793e8c95014fe3bc9f",
+      "paper_id": "TI054",
+      "bibliography_title": "A 12 Bit 1.6 GS/s BiCMOS 2×2 Hierarchical Time-Interleaved Pipeline ADC",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI058",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2014 Wei 4GSps Pipeline TI-ADC.md",
+      "card_sha256": "7d0ffc2f8b6b3f7feb56ee2daff4733ae03199f0f0b861beede6e8e6615654b5",
+      "paper_id": "TI058",
+      "bibliography_title": "An 8 Bit 4 GS/s 120 mW CMOS ADC",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI012",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2019 Sun 56GSps 宽带前端与频响校准.md",
+      "card_sha256": "82df47cb1a334fb2ccddca9176ffedcc598aedfdc0a8c750981f54d392163082",
+      "paper_id": "TI012",
+      "bibliography_title": "A 56-GS/s 8-bit Time-Interleaved ADC With ENOB and BW Enhancement Techniques in 28-nm CMOS",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI041",
+      "card_relpath": "03-论文卡/05-单通道关键模块/JSSC 2019 Zandieh 128GSps SiGe Flash TI-ADC.md",
+      "card_sha256": "fdeca9b8810214040ff34433f331f396d815b58bfe76b0bfe97485f7510d6e3d",
+      "paper_id": "TI041",
+      "bibliography_title": "Design of a 55-nm SiGe BiCMOS 5-bit Time-Interleaved Flash ADC for 64-Gbd 16-QAM Fiberoptics Applications",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI039",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2019 Zhou 1GSps HPF时偏与随机参考采样.md",
+      "card_sha256": "4914b098a47c2ef677a1f667a7a0ac4a88d5725540770042eb9e1307aa7abcda",
+      "paper_id": "TI039",
+      "bibliography_title": "A 12-b 1-GS/s 31.5-mW Time-Interleaved SAR ADC With Analog HPF-Assisted Skew Calibration and Randomly Sampling Reference ADC",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI036",
+      "card_relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2020 Baert 8路VCRO ADC校准.md",
+      "card_sha256": "47c69c5b685e31e84ab5823c20db51e68e9e108ce7a4e25ac3c84a74253f3fa4",
+      "paper_id": "TI036",
+      "bibliography_title": "A 5-GS/s 7.2-ENOB Time-Interleaved VCO-Based ADC Achieving 30.5 fJ/cs",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI035",
+      "card_relpath": "03-论文卡/01-TI-SAR/JSSC 2020 Guo 7与8路拆分TI-SAR时偏校准.md",
+      "card_sha256": "a64f14685e40326af0ca142a3702dfbcd50b73fe5f9f9d237c4e1292434a21cd",
+      "paper_id": "TI035",
+      "bibliography_title": "A 1.6-GS/s 12.2-mW Seven-/Eight-Way Split Time-Interleaved SAR ADC Achieving 54.2-dB SNDR With Digital Background Timing Mismatch Calibration",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI011",
+      "card_relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2020 Zhang 10GSps 时间域ADC.md",
+      "card_sha256": "14f78c11c49fa18ac1178b6239f1449b8051a1721c404a52612acaad0ce79ae7",
+      "paper_id": "TI011",
+      "bibliography_title": "An 8-Bit 10-GS/s 16× Interpolation-Based Time-Domain ADC With <1.5-ps Uncalibrated Quantization Steps",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI032",
+      "card_relpath": "03-论文卡/03-TI-Pipeline/JSSC 2021 Hershberg Ringamp Pipeline SDR监测.md",
+      "card_sha256": "174738ba8fc463b7f8c06d435b642899ae0fff94a6f35be081b81acc2634e6a8",
+      "paper_id": "TI032",
+      "bibliography_title": "A 4-GS/s 10-ENOB 75-mW Ringamp ADC in 16-nm CMOS With Background Monitoring of Distortion",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI030",
+      "card_relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2022 Oh 两步Flash与共享采样.md",
+      "card_sha256": "ee6e48b430af12454595dd8fc3083407e4e4e865c57815f5e25ffcb775cacbca",
+      "paper_id": "TI030",
+      "bibliography_title": "A 7-Bit Two-Step Flash ADC With Sample-and-Hold Sharing Technique",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI010",
+      "card_relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2023 Zhao 张明磊 双路时间量化SAR.md",
+      "card_sha256": "e9b7e2b561ceea690244c52fea999bb51aaab7e219549d0270d1320477b70b86",
+      "paper_id": "TI010",
+      "bibliography_title": "A 52.5-dB 2× Time-Interleaved 2.8-GS/s SAR ADC With 5-bit/Cycle Time-Domain Quantization and a Compact Signal DAC",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI026",
+      "card_relpath": "03-论文卡/03-TI-Pipeline/JSSC 2024 Mittal CT Pipeline TI SubADC-DAC.md",
+      "card_sha256": "5b249962e9387bf84c7c6f06a393d2bcb280457cf42846de6c4c52b3cfd165b2",
+      "paper_id": "TI026",
+      "bibliography_title": "A 6.4-GS/s 1-GHz BW Continuous-Time Pipelined ADC With Time-Interleaved Sub-ADC-DAC Achieving 61.7-dB SNDR in 16-nm FinFET",
+      "basis": "explicit_card_paper_id"
+    },
+    {
+      "card_id": "TI007-EXT",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2025 72GSps 论文扩展版与校准条件.md",
+      "card_sha256": "728f390381c53fa390e97f5602f1b6ad6f656b90773742736f2bfd4a49a6bf03",
+      "paper_id": "TI007",
+      "bibliography_title": "A 72-GS/s 9b Time-Interleaved Pipeline-SAR ADC Achieving 55.3/49.3-dB SFDR at 20-GHz/Nyquist Inputs in 16-nm FinFET",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI005",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2025 Heel 12点8GSps 欠采样前端.md",
+      "card_sha256": "d5ca63455156b23ac557fafeb5c8edf6880907226b94da0be30d61a818cca3ed",
+      "paper_id": "TI005",
+      "bibliography_title": "A 12.8-GS/s Time-Interleaved Sub-Sampling ADC Front End With 38-GHz Input Bandwidth and >39-dB SNDR for 1–32 GHz in 22-nm FDSOI",
+      "basis": "unique_exact_title_in_card"
+    },
+    {
+      "card_id": "TI029",
+      "card_relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2023 Zhu 38GSps 自举开关和流水SAR.md",
+      "card_sha256": "82eefbc6568adb925703f98b77ce984d8407fcee02855edee72c3c52dec8322f",
+      "paper_id": "TI029",
+      "bibliography_title": "A 38-GS/s 7-bit Pipelined-SAR ADC With Speed-Enhanced Bootstrapped Switch and Output Level Shifting Technique in 22-nm FinFET",
+      "basis": "unique_exact_title_in_card"
+    }
+  ]
+}

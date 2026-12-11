@@ -1,0 +1,5845 @@
+{
+  "schema": 1,
+  "total_classified": 215,
+  "cards": {
+    "TI019": {
+      "card_id": "TI019",
+      "paper_id": "TI019",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/A-SSCC 2026 Zhang V2T-IS 6.4GSps ADC.md",
+      "venue": "A-SSCC",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "S023": {
+      "card_id": "S023",
+      "paper_id": "S023",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/A-SSCC 2015 Liu 澳大组 3点4GSps 6b 四倍时间域插值Flash ADC.md",
+      "venue": "IEEE A-SSCC 2015",
+      "venue_group": "A-SSCC",
+      "arch_family": "single_channel_building_block",
+      "signal_domain": "voltage_time",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "offset_mismatch",
+        "foreground_calibration",
+        "comparator",
+        "performance"
+      ]
+    },
+    "S031": {
+      "card_id": "S031",
+      "paper_id": "S031",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/A-SSCC 2025 Huang 澳大冼世荣组 800MSps 12b 并行放大与量化流水线SAR-TDC.md",
+      "venue": "IEEE A-SSCC 2025",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "foreground_calibration",
+        "background_calibration",
+        "clock_generation",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S033": {
+      "card_id": "S033",
+      "paper_id": "S033",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/A-SSCC 2025 Jin 78点2dB-SNDR 堆叠动态源跟随器降噪流水线SAR.md",
+      "venue": "IEEE A-SSCC 2025",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "residue_amplifier",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S032": {
+      "card_id": "S032",
+      "paper_id": "S032",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/A-SSCC 2025 Zhang 孙楠组 2至500MHz带宽异构可编程交织与过采样ADC阵列.md",
+      "venue": "IEEE A-SSCC 2025",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch",
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline",
+        "sampling_architecture",
+        "offset_mismatch",
+        "gain_mismatch",
+        "timing_skew",
+        "foreground_calibration",
+        "background_calibration",
+        "clock_generation",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S030": {
+      "card_id": "S030",
+      "paper_id": "S030",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/A-SSCC 2025 Zhao 张明磊 400MSps 12b 数字斜率模拟单比特特性异步多位SAR.md",
+      "venue": "IEEE A-SSCC 2025",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S024": {
+      "card_id": "S024",
+      "paper_id": "S024",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/A-SSCC 2026 Hu 张明磊 4GSps 四路交织趋势时偏后台校准两步数字斜率ADC.md",
+      "venue": "IEEE A-SSCC 2026",
+      "venue_group": "A-SSCC",
+      "arch_family": "time_domain_adc",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "timing_skew",
+        "background_calibration",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S027": {
+      "card_id": "S027",
+      "paper_id": "S027",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/A-SSCC 2026 Kwon 1点25GSps 7b 混合CI-TDC高面积效率交织子通道Slice ADC.md",
+      "venue": "IEEE A-SSCC 2026",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "gain_mismatch",
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline",
+        "sampling_architecture",
+        "foreground_calibration",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S028": {
+      "card_id": "S028",
+      "paper_id": "S028",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/A-SSCC 2026 Li 澳大冼世荣组 400MHz带宽3点2GSps后端四路TI-SAR连续时间流水线ADC.md",
+      "venue": "IEEE A-SSCC 2026",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "流水线、残差与噪声整形",
+        "CDAC与参考网络",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity",
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "residue_amplifier",
+        "cdac",
+        "foreground_calibration",
+        "performance"
+      ]
+    },
+    "S029": {
+      "card_id": "S029",
+      "paper_id": "S029",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/A-SSCC 2026 Wang 孙楠组 100点6dB-SNDR 输入跟踪kT除以C噪声消除流水线SAR.md",
+      "venue": "IEEE A-SSCC 2026",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "foreground_calibration",
+        "comparator",
+        "cdac",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "S025": {
+      "card_id": "S025",
+      "paper_id": "S025",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/A-SSCC 2026 Yang 清华组 4GSps 12b 乒乓无源残差转移流水线ADC.md",
+      "venue": "IEEE A-SSCC 2026",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "输入缓冲与宽带接口",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "S026": {
+      "card_id": "S026",
+      "paper_id": "S026",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/A-SSCC 2026 Zhang 澳大冼世荣组 2点8GSps 12b 开关死区RingAmp流水线ADC.md",
+      "venue": "IEEE A-SSCC 2026",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "residue_amplifier",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S022": {
+      "card_id": "S022",
+      "paper_id": "S022",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/CICC 2017 Aurangozeb 28Gbps PAM4四路交织通道自适应ADC与TDC接收机.md",
+      "venue": "IEEE CICC 2017",
+      "venue_group": "CICC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "offset_mismatch",
+        "timing_skew",
+        "foreground_calibration",
+        "background_calibration",
+        "comparator",
+        "performance"
+      ]
+    },
+    "S021": {
+      "card_id": "S021",
+      "paper_id": "S021",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/CICC 2019 Hassanpourghadi 两路交织10GSps 7点3b无源脉宽收缩时间域折叠ADC.md",
+      "venue": "IEEE CICC 2019",
+      "venue_group": "CICC",
+      "arch_family": "time_domain_adc",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化",
+        "交织时钟与时偏调节",
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "foreground_calibration",
+        "background_calibration",
+        "comparator",
+        "performance"
+      ]
+    },
+    "S014": {
+      "card_id": "S014",
+      "paper_id": "S014",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/CICC 2026 Fang 2点2GSps 12b 极性集成MDAC流水线ADC.md",
+      "venue": "IEEE CICC 2026",
+      "venue_group": "CICC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "CDAC与参考网络",
+        "比较器与异步SAR",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "foreground_calibration",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "S020": {
+      "card_id": "S020",
+      "paper_id": "S020",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/CICC 2026 Forum6 高性能数据转换器校准与动态匹配综述教程.md",
+      "venue": "IEEE CICC 2026 Forum",
+      "venue_group": "CICC",
+      "arch_family": "calibration_theory_review",
+      "signal_domain": "voltage_time",
+      "primary_category": "基础理论与综述",
+      "circuit_modules": [
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch",
+        "bandwidth_mismatch",
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "theory_or_review",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "foreground_calibration",
+        "background_calibration",
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch",
+        "performance"
+      ]
+    },
+    "S017": {
+      "card_id": "S017",
+      "paper_id": "S017",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/CICC 2026 Ghahramani 3点5GSps 7b 折叠与时间放大时间域ADC.md",
+      "venue": "IEEE CICC 2026",
+      "venue_group": "CICC",
+      "arch_family": "time_domain_adc",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "foreground_calibration",
+        "comparator",
+        "performance"
+      ]
+    },
+    "S016": {
+      "card_id": "S016",
+      "paper_id": "S016",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/CICC 2026 Liang 朱樟明组 12GSps 7b 自适应时间放大器时间域ADC.md",
+      "venue": "IEEE CICC 2026",
+      "venue_group": "CICC",
+      "arch_family": "time_domain_adc",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正",
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "西电_朱樟明_刘术彬_沈易",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "foreground_calibration",
+        "performance"
+      ]
+    },
+    "S015": {
+      "card_id": "S015",
+      "paper_id": "S015",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/CICC 2026 Wei 1GSps 14b 四位每周期子量化器流水线SAR.md",
+      "venue": "IEEE CICC 2026",
+      "venue_group": "CICC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S019": {
+      "card_id": "S019",
+      "paper_id": "S019",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/CICC 2026 Wen 320MSps 13b 噪声逐次衰减SAR与RC折中参考缓冲.md",
+      "venue": "IEEE CICC 2026",
+      "venue_group": "CICC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "offset_mismatch",
+        "gain_mismatch",
+        "timing_skew",
+        "foreground_calibration",
+        "background_calibration",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S018": {
+      "card_id": "S018",
+      "paper_id": "S018",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/CICC 2026 Xu 400MSps 12b 免增益校准Detect-and-Skip流水线SAR.md",
+      "venue": "IEEE CICC 2026",
+      "venue_group": "CICC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "gain_mismatch",
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "foreground_calibration",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "TI002": {
+      "card_id": "TI002",
+      "paper_id": "TI002",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/CICC 2026 Cao 单采样四路MDAC与后台位权校准.md",
+      "venue": "CICC",
+      "venue_group": "CICC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "西电_朱樟明_刘术彬_沈易",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "offset_mismatch",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "TI003": {
+      "card_id": "TI003",
+      "paper_id": "TI003",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/CICC 2026 Liu 张明磊 12GSps 层级共享欠采样ADC.md",
+      "venue": "CICC",
+      "venue_group": "CICC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "sampling_architecture",
+        "timing_skew",
+        "performance"
+      ]
+    },
+    "TI021": {
+      "card_id": "TI021",
+      "paper_id": "TI021",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/ISSCC 2025 24.3 Gated-CCRO TI-ADC.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "time_domain_adc",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI007": {
+      "card_id": "TI007",
+      "paper_id": "TI007",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/ISSCC 2025 24.5 澳大组 72GSps TI-ADC.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "输入缓冲与宽带接口",
+      "circuit_modules": [
+        "输入缓冲与宽带接口",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "sampling_architecture",
+        "bandwidth_mismatch",
+        "timing_skew",
+        "performance"
+      ]
+    },
+    "TI008": {
+      "card_id": "TI008",
+      "paper_id": "TI008",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/ISSCC 2025 24.7 双通道流水 ADC.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "输入缓冲与宽带接口"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "TI017": {
+      "card_id": "TI017",
+      "paper_id": "TI017",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/ISSCC 2026 11.7 Two-Way Pipeline ADC with RF VGA.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "输入缓冲与宽带接口",
+      "circuit_modules": [
+        "输入缓冲与宽带接口",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "performance"
+      ]
+    },
+    "TI070": {
+      "card_id": "TI070",
+      "paper_id": "TI070",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/JSSC 2010 Chu 40GSps SiGe TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "sampling_architecture",
+        "performance"
+      ]
+    },
+    "TI066": {
+      "card_id": "TI066",
+      "paper_id": "TI066",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/JSSC 2011 El-Chammas 12GSps Flash TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "comparator",
+        "timing_skew",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "TI063": {
+      "card_id": "TI063",
+      "paper_id": "TI063",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/JSSC 2012 Chen 3GSps Pipeline TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "TI061": {
+      "card_id": "TI061",
+      "paper_id": "TI061",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2013 Danesh 1GSps Counter TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "single_channel_building_block",
+      "signal_domain": "voltage_time",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "comparator",
+        "performance"
+      ]
+    },
+    "TI057": {
+      "card_id": "TI057",
+      "paper_id": "TI057",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2014 Chen 20GSps Embedded TDC TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "comparator",
+        "timing_skew",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "TI054": {
+      "card_id": "TI054",
+      "paper_id": "TI054",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/JSSC 2014 El-Chammas 1.6GSps 2x2 Hierarchical Pipeline TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "输入缓冲与宽带接口"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "TI058": {
+      "card_id": "TI058",
+      "paper_id": "TI058",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2014 Wei 4GSps Pipeline TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_pipeline",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "TI012": {
+      "card_id": "TI012",
+      "paper_id": "TI012",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2019 Sun 56GSps 宽带前端与频响校准.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "输入缓冲与宽带接口",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "bandwidth_mismatch",
+        "foreground_calibration",
+        "performance"
+      ]
+    },
+    "TI041": {
+      "card_id": "TI041",
+      "paper_id": "TI041",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/05-单通道关键模块/JSSC 2019 Zandieh 128GSps SiGe Flash TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "single_channel_building_block",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "comparator",
+        "performance"
+      ]
+    },
+    "TI039": {
+      "card_id": "TI039",
+      "paper_id": "TI039",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2019 Zhou 1GSps HPF时偏与随机参考采样.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline_sar",
+        "timing_skew",
+        "background_calibration",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI036": {
+      "card_id": "TI036",
+      "paper_id": "TI036",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2020 Baert 8路VCRO ADC校准.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "time_domain_adc",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "交织时钟与时偏调节",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "TI035": {
+      "card_id": "TI035",
+      "paper_id": "TI035",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/JSSC 2020 Guo 7与8路拆分TI-SAR时偏校准.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "TI011": {
+      "card_id": "TI011",
+      "paper_id": "TI011",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2020 Zhang 10GSps 时间域ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "time_domain_adc",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI032": {
+      "card_id": "TI032",
+      "paper_id": "TI032",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/JSSC 2021 Hershberg Ringamp Pipeline SDR监测.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "background_calibration",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "TI030": {
+      "card_id": "TI030",
+      "paper_id": "TI030",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2022 Oh 两步Flash与共享采样.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage_time",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "CDAC与参考网络",
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "cdac"
+      ]
+    },
+    "TI010": {
+      "card_id": "TI010",
+      "paper_id": "TI010",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2023 Zhao 张明磊 双路时间量化SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "CDAC与参考网络",
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "cdac",
+        "performance"
+      ]
+    },
+    "TI026": {
+      "card_id": "TI026",
+      "paper_id": "TI026",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/JSSC 2024 Mittal CT Pipeline TI SubADC-DAC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "residue_amplifier",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "TI007-EXT": {
+      "card_id": "TI007-EXT",
+      "paper_id": "TI007",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2025 72GSps 论文扩展版与校准条件.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "TI005": {
+      "card_id": "TI005",
+      "paper_id": "TI005",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2025 Heel 12点8GSps 欠采样前端.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI029": {
+      "card_id": "TI029",
+      "paper_id": "TI029",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/JSSC 2023 Zhu 38GSps 自举开关和流水SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "cdac",
+        "performance"
+      ]
+    },
+    "TI016": {
+      "card_id": "TI016",
+      "paper_id": "TI016",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI016 Other_Preprint 2026 赵津 1GSps 10b 8路 TI-Pipeline-SAR.md",
+      "venue": "集成电路与嵌入式系统（网络首发）",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline_sar",
+        "comparator",
+        "offset_mismatch",
+        "performance"
+      ]
+    },
+    "TI018": {
+      "card_id": "TI018",
+      "paper_id": "TI018",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI018 A-SSCC 2026 Cao 3GSps 14b 4路 TI-Pipeline-SAR.md",
+      "venue": "A-SSCC",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "西电_朱樟明_刘术彬_沈易",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "TI020": {
+      "card_id": "TI020",
+      "paper_id": "TI020",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI020 A-SSCC 2026 Hou 1.23GSps 4路 TI-SAR.md",
+      "venue": "A-SSCC",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "clock_generation",
+        "timing_skew"
+      ]
+    },
+    "TI022": {
+      "card_id": "TI022",
+      "paper_id": "TI022",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI022 ISSCC 2025 Hsieh 16GSps 12b 16路 TI-Pipeline-SAR.md",
+      "venue": "ISSCC 2025",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "sampling_architecture"
+      ]
+    },
+    "TI023": {
+      "card_id": "TI023",
+      "paper_id": "TI023",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI023 ISSCC 2025 Shen 12GSps 9b 16路 TI-SAR.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "performance"
+      ]
+    },
+    "TI024": {
+      "card_id": "TI024",
+      "paper_id": "TI024",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI024 JSSC 2025 Nani 60GSps 7b 64路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "performance"
+      ]
+    },
+    "TI025": {
+      "card_id": "TI025",
+      "paper_id": "TI025",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI025 A-SSCC 2025 Li 800MSps 13b 2路 TI-Pipeline-SAR.md",
+      "venue": "A-SSCC",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier"
+      ]
+    },
+    "TI027": {
+      "card_id": "TI027",
+      "paper_id": "TI027",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI027 JSSC 2024 Pavan 800MSps 4路 TI-Pipeline-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture"
+      ]
+    },
+    "TI028": {
+      "card_id": "TI028",
+      "paper_id": "TI028",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI028 JSSC 2023 Zhan 1GSps 12b TI-Pipeline-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "cdac"
+      ]
+    },
+    "TI031": {
+      "card_id": "TI031",
+      "paper_id": "TI031",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI031 JSSC 2021 Chang 2.2GSps 10b TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "TI033": {
+      "card_id": "TI033",
+      "paper_id": "TI033",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI033 JSSC 2021 Song 600MSps TI-Pipeline-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "background_calibration"
+      ]
+    },
+    "TI034": {
+      "card_id": "TI034",
+      "paper_id": "TI034",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI034 JSSC 2021 Zhuang 400MSps 3路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "background_calibration"
+      ]
+    },
+    "TI037": {
+      "card_id": "TI037",
+      "paper_id": "TI037",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI037 JSSC 2020 Fan 2.4GSps 10b 8路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "offset_mismatch"
+      ]
+    },
+    "TI038": {
+      "card_id": "TI038",
+      "paper_id": "TI038",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI038 Other_Preprint 2023 Yu 10GSps 7b 4路 TI-SAR.md",
+      "venue": "IEEE ASID 2023",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_sar",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture"
+      ]
+    },
+    "TI040": {
+      "card_id": "TI040",
+      "paper_id": "TI040",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI040 JSSC 2019 Jie 400MSps 4路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "background_calibration"
+      ]
+    },
+    "TI042": {
+      "card_id": "TI042",
+      "paper_id": "TI042",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI042 JSSC 2018 Nam 12b 32路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "foreground_calibration",
+        "clock_generation",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "TI043": {
+      "card_id": "TI043",
+      "paper_id": "TI043",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI043 JSSC 2018 Kull 72GSps 8b 64路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "clock_generation",
+        "comparator",
+        "performance"
+      ]
+    },
+    "TI044": {
+      "card_id": "TI044",
+      "paper_id": "TI044",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI044 JSSC 2018 Martens 303MSps 2路 TI-Pipeline-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "流水线、残差与噪声整形",
+        "CDAC与参考网络",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel",
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "cdac",
+        "comparator",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "TI045": {
+      "card_id": "TI045",
+      "paper_id": "TI045",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI045 JSSC 2018 Chan 2.4GSps 7b 2路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "数字校准与失配修正",
+        "比较器与异步SAR",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "offset_mismatch",
+        "background_calibration",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "TI046": {
+      "card_id": "TI046",
+      "paper_id": "TI046",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI046 JSSC 2017 Miki 2GSps 8b 16路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正",
+        "比较器与异步SAR",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "foreground_calibration",
+        "clock_generation",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "TI047": {
+      "card_id": "TI047",
+      "paper_id": "TI047",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI047 JSSC 2017 Frans 28GSps 8b 32路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "输入缓冲与宽带接口",
+        "交织时钟与时偏调节",
+        "FFE/DFE与接收均衡"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "bandwidth_mismatch",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI048": {
+      "card_id": "TI048",
+      "paper_id": "TI048",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI048 JSSC 2016 Venca 600MSps 12b 4路 TI-Pipeline-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "流水线、残差与噪声整形",
+        "输入缓冲与宽带接口",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "cdac",
+        "performance"
+      ]
+    },
+    "TI049": {
+      "card_id": "TI049",
+      "paper_id": "TI049",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI049 JSSC 2016 Kim 10MSps 12b 2路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "cdac",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI050": {
+      "card_id": "TI050",
+      "paper_id": "TI050",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI050 JSSC 2016 Chan 5GSps 6b 4路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "offset_mismatch",
+        "foreground_calibration",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "TI051": {
+      "card_id": "TI051",
+      "paper_id": "TI051",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI051 JSSC 2016 Zhu 450MSps 11b 3路 TI-Pipeline-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "流水线、残差与噪声整形",
+        "比较器与异步SAR",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "offset_mismatch",
+        "foreground_calibration",
+        "comparator",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "TI052": {
+      "card_id": "TI052",
+      "paper_id": "TI052",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI052 JSSC 2016 Kull 90GSps TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "输入缓冲与宽带接口",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "bandwidth_mismatch",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI053": {
+      "card_id": "TI053",
+      "paper_id": "TI053",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI053 JSSC 2014 Lee 1GSps 10b 8路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正",
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI055": {
+      "card_id": "TI055",
+      "paper_id": "TI055",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI055 JSSC 2014 Duan 12.8GSps 32路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "输入缓冲与宽带接口",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "bandwidth_mismatch",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "TI056": {
+      "card_id": "TI056",
+      "paper_id": "TI056",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI056 JSSC 2014 Tabasy 10GSps 6b 64路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "输入缓冲与宽带接口",
+        "比较器与异步SAR",
+        "FFE/DFE与接收均衡"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "performance"
+      ]
+    },
+    "TI059": {
+      "card_id": "TI059",
+      "paper_id": "TI059",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI059 JSSC 2013 Stepanović 2.8GSps 10b 24路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "offset_mismatch",
+        "background_calibration"
+      ]
+    },
+    "TI060": {
+      "card_id": "TI060",
+      "paper_id": "TI060",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI060 JSSC 2013 Wong 170MSps 10b 2路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "comparator"
+      ]
+    },
+    "TI062": {
+      "card_id": "TI062",
+      "paper_id": "TI062",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI062 JSSC 2012 Harpe 1GSps 5b 16路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "offset_mismatch",
+        "comparator"
+      ]
+    },
+    "TI067": {
+      "card_id": "TI067",
+      "paper_id": "TI067",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI067 JSSC 2011 Doris 2.6GSps 10b 64路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "CDAC与参考网络",
+      "circuit_modules": [
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "gain_mismatch",
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "gain_mismatch",
+        "offset_mismatch",
+        "foreground_calibration",
+        "cdac"
+      ]
+    },
+    "TI069": {
+      "card_id": "TI069",
+      "paper_id": "TI069",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI069 JSSC 2010 Yang 1GSps 6b 2路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "offset_mismatch",
+        "background_calibration",
+        "comparator"
+      ]
+    },
+    "TI072": {
+      "card_id": "TI072",
+      "paper_id": "TI072",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI072 JSSC 2009 Cao 1.25GSps 6b 2路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "offset_mismatch",
+        "background_calibration",
+        "comparator"
+      ]
+    },
+    "TI073": {
+      "card_id": "TI073",
+      "paper_id": "TI073",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI073 JSSC 2008 Louwsma 1.35GSps 10b 16路 TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "residue_amplifier"
+      ]
+    },
+    "TI075": {
+      "card_id": "TI075",
+      "paper_id": "TI075",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI075 JSSC 2008 Ginsburg 250MSps 5b TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture"
+      ]
+    },
+    "TI077": {
+      "card_id": "TI077",
+      "paper_id": "TI077",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI077 JSSC 2007 Ginsburg 500MSps 5b TI-SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "comparator"
+      ]
+    },
+    "TI081": {
+      "card_id": "TI081",
+      "paper_id": "TI081",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI081 A-SSCC 2026 Kim 128GSps 6b 16路 TI-Pipeline-SAR.md",
+      "venue": "A-SSCC 2026",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew",
+        "clock_generation"
+      ]
+    },
+    "TI082": {
+      "card_id": "TI082",
+      "paper_id": "TI082",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI082 ISSCC 2024 He 1.6GSps 12b 4路 TI-Pipeline-SAR.md",
+      "venue": "ISSCC 2024 9.3",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "background_calibration"
+      ]
+    },
+    "TI083": {
+      "card_id": "TI083",
+      "paper_id": "TI083",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI083 ISSCC 2024 Tao 4.8GSps 8b 4路 TI-SAR.md",
+      "venue": "ISSCC 2024 22.4",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "offset_mismatch",
+        "background_calibration",
+        "comparator"
+      ]
+    },
+    "TI084": {
+      "card_id": "TI084",
+      "paper_id": "TI084",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI084 ISSCC 2023 Kumar TI-SAR.md",
+      "venue": "ISSCC 2023 17.4",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "cdac"
+      ]
+    },
+    "TI085": {
+      "card_id": "TI085",
+      "paper_id": "TI085",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI085 ISSCC 2021 Lin TI-SAR.md",
+      "venue": "ISSCC 2021 27.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "residue_amplifier"
+      ]
+    },
+    "TI086": {
+      "card_id": "TI086",
+      "paper_id": "TI086",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI086 ISSCC 2019 Ramkaj TI-Pipeline-SAR.md",
+      "venue": "ISSCC 2019 3.3",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "clock_generation",
+        "timing_skew"
+      ]
+    },
+    "TI087": {
+      "card_id": "TI087",
+      "paper_id": "TI087",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI087 ISSCC 2017 Vaz TI-Pipeline-SAR.md",
+      "venue": "ISSCC 2017 16.1",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "comparator",
+        "background_calibration"
+      ]
+    },
+    "TI088": {
+      "card_id": "TI088",
+      "paper_id": "TI088",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI088 ISSCC 2017 Keane 16路 TI-SAR.md",
+      "venue": "ISSCC 2017 16.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "cdac",
+        "background_calibration"
+      ]
+    },
+    "TI089": {
+      "card_id": "TI089",
+      "paper_id": "TI089",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI089 JSSC 2015 Brandolini TI-Pipeline-SAR.md",
+      "venue": "JSSC 2015 12",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "gain_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "comparator"
+      ]
+    },
+    "TI090": {
+      "card_id": "TI090",
+      "paper_id": "TI090",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI090 ISSCC 2015 Sung TI-SAR.md",
+      "venue": "ISSCC 2015 26.4",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "采样与自举开关",
+        "数字校准与失配修正",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "offset_mismatch"
+      ]
+    },
+    "TI091": {
+      "card_id": "TI091",
+      "paper_id": "TI091",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI091 ISSCC 2015 Hong 4路 TI-SAR.md",
+      "venue": "ISSCC 2015 26.7",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "CDAC与参考网络",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "cdac",
+        "comparator"
+      ]
+    },
+    "TI092": {
+      "card_id": "TI092",
+      "paper_id": "TI092",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI092 ISSCC 2014 Tual 8路 TI-SAR.md",
+      "venue": "ISSCC 2014 22.3",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "comparator"
+      ]
+    },
+    "TI093": {
+      "card_id": "TI093",
+      "paper_id": "TI093",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI093 ISSCC 2014 Dortz 12路 TI-SAR.md",
+      "venue": "ISSCC 2014 22.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "digital_or_theory",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "gain_mismatch",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "gain_mismatch",
+        "offset_mismatch",
+        "background_calibration"
+      ]
+    },
+    "TI094": {
+      "card_id": "TI094",
+      "paper_id": "TI094",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI094 JSSC 2014 Goes 2路 TI-Pipeline-SAR.md",
+      "venue": "JSSC 2014 12",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "cdac",
+        "background_calibration"
+      ]
+    },
+    "TI095": {
+      "card_id": "TI095",
+      "paper_id": "TI095",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI095 ISSCC 2013 Janssen TI-SAR.md",
+      "venue": "ISSCC 2013 26.2",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "background_calibration",
+        "timing_skew"
+      ]
+    },
+    "TI096": {
+      "card_id": "TI096",
+      "paper_id": "TI096",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TI096 ISSCC 2013 Hong 2路 TI-SAR.md",
+      "venue": "ISSCC 2013 26.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "cdac",
+        "foreground_calibration"
+      ]
+    },
+    "TI097": {
+      "card_id": "TI097",
+      "paper_id": "TI097",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI097 ISSCC 2012 Verbruggen 2路 TI-Pipeline-SAR.md",
+      "venue": "ISSCC 2012 27.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "sampling_architecture"
+      ]
+    },
+    "TI064": {
+      "card_id": "TI064",
+      "paper_id": "TI064",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/05-单通道关键模块/TI064 JSSC 2012 Ku 2.2GSps Time-Interleaved Subranging ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "single_channel_building_block",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "输入缓冲与宽带接口"
+      ],
+      "mismatch_focus": [
+        "gain_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture"
+      ]
+    },
+    "TI065": {
+      "card_id": "TI065",
+      "paper_id": "TI065",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TI065 JSSC 2011 Harpe 250MSps Asynchronous Digital-Slope ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "single_channel_building_block",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "clock_generation"
+      ]
+    },
+    "TI068": {
+      "card_id": "TI068",
+      "paper_id": "TI068",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TI068 JSSC 2011 Huang 16GSps Flash TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "timing_skew",
+        "background_calibration",
+        "clock_generation"
+      ]
+    },
+    "TI071": {
+      "card_id": "TI071",
+      "paper_id": "TI071",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/TI071 JSSC 2010 Law 160MSps Double-Sampled Pipeline TI-ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "timing_skew",
+        "foreground_calibration",
+        "residue_amplifier"
+      ]
+    },
+    "TI074": {
+      "card_id": "TI074",
+      "paper_id": "TI074",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/TI074 JSSC 2008 Lee Noise-Coupled Time-Interleaved Delta-Sigma ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "performance"
+      ]
+    },
+    "TI076": {
+      "card_id": "TI076",
+      "paper_id": "TI076",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/TI076 JSSC 2007 Lee 15b 125MSps Shared SHA Pipeline ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "background_calibration"
+      ]
+    },
+    "TI078": {
+      "card_id": "TI078",
+      "paper_id": "TI078",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/TI078 JSSC 2006 Gupta 1GSps 11b Scalable TI ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture"
+      ]
+    },
+    "TI079": {
+      "card_id": "TI079",
+      "paper_id": "TI079",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/TI079 JSSC 2006 Xia Configurable TI Pipeline ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "foreground_calibration",
+        "residue_amplifier"
+      ]
+    },
+    "TI080": {
+      "card_id": "TI080",
+      "paper_id": "TI080",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/03-TI-Pipeline/TI080 JSSC 2006 Varzaghani 6GSps DFE TI Pipeline ADC.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage",
+      "primary_category": "FFE/DFE与接收均衡",
+      "circuit_modules": [
+        "FFE/DFE与接收均衡"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "foreground_calibration"
+      ]
+    },
+    "S005": {
+      "card_id": "S005",
+      "paper_id": "S005",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/ASSCC 2024 Gu 参考通道与导数时偏校准.md",
+      "venue": "IEEE A-SSCC",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew",
+        "foreground_calibration"
+      ]
+    },
+    "S009": {
+      "card_id": "S009",
+      "paper_id": "S009",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/Electronics Letters 2026 Yu 共享采样与后台失调校准.md",
+      "venue": "Electronics Letters",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "background_calibration"
+      ]
+    },
+    "S013": {
+      "card_id": "S013",
+      "paper_id": "S013",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/JSSC 2013 Razavi 交织ADC原理与时偏校准.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "performance"
+      ]
+    },
+    "S006": {
+      "card_id": "S006",
+      "paper_id": "S006",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/OJSSCS 2025 Gu 交织时偏校准综述.md",
+      "venue": "IEEE Open Journal of the Solid-State Circuits Society",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "digital_or_theory",
+      "primary_category": "基础理论与综述",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "theory_or_review",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew"
+      ]
+    },
+    "S004": {
+      "card_id": "S004",
+      "paper_id": "S004",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/OJSSCS 2026 Mabilangan 相对素轮转与片上校准.md",
+      "venue": "IEEE Open Journal of the Solid-State Circuits Society",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "S003": {
+      "card_id": "S003",
+      "paper_id": "S003",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/TCASI 2025 Liu 3点5GSps ADC原型系统设计.md",
+      "venue": "IEEE TCAS I",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "输入缓冲与宽带接口",
+      "circuit_modules": [
+        "输入缓冲与宽带接口"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "clock_generation"
+      ]
+    },
+    "S008": {
+      "card_id": "S008",
+      "paper_id": "S008",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TCASII 2022 Be 可配置交织与片上校准.md",
+      "venue": "IEEE TCAS II",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "gain_mismatch",
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "background_calibration"
+      ]
+    },
+    "S007": {
+      "card_id": "S007",
+      "paper_id": "S007",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TCASII 2025 Pu 加窗自相关与FPGA校准.md",
+      "venue": "IEEE TCAS II",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "digital_or_theory",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "timing_skew",
+        "foreground_calibration"
+      ]
+    },
+    "S001": {
+      "card_id": "S001",
+      "paper_id": "S001",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TCASII 2026 Ye 矩阵分解与FPGA时偏校准.md",
+      "venue": "IEEE TCAS II",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "digital_or_theory",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline",
+        "timing_skew",
+        "foreground_calibration"
+      ]
+    },
+    "S002": {
+      "card_id": "S002",
+      "paper_id": "S002",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/02-TI-Pipeline-SAR/TMTT 2026 Linnhoff 18路与片上失配校正.md",
+      "venue": "IEEE TMTT",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "S012": {
+      "card_id": "S012",
+      "paper_id": "S012",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/arXiv 2026 Guichemerre 交织失配频谱与良率.md",
+      "venue": "arXiv 预印本 v2",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_sar",
+      "signal_domain": "digital_or_theory",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "timing_skew",
+        "gain_mismatch",
+        "offset_mismatch"
+      ]
+    },
+    "S011": {
+      "card_id": "S011",
+      "paper_id": "S011",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/arXiv 2026 Sahoo 两路相关时偏估计.md",
+      "venue": "arXiv 预印本 v1",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_sar",
+      "signal_domain": "digital_or_theory",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "S010": {
+      "card_id": "S010",
+      "paper_id": "S010",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/01-TI-SAR/微电子学与计算机 2026 袁军 Pearson时偏校准.md",
+      "venue": "微电子学与计算机",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_sar",
+      "signal_domain": "digital_or_theory",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST005": {
+      "card_id": "ST005",
+      "paper_id": "TI003",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/12GSps 层级共享欠采样前端.md",
+      "venue": "CICC",
+      "venue_group": "CICC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew"
+      ]
+    },
+    "ST129": {
+      "card_id": "ST129",
+      "paper_id": "TI029",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/38GSps 低占空比加速自举采样开关.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture"
+      ]
+    },
+    "ST004": {
+      "card_id": "ST004",
+      "paper_id": "TI012",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/56GSps 参数增益采样保持前端.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "输入缓冲与宽带接口",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "bandwidth_mismatch"
+      ]
+    },
+    "ST002": {
+      "card_id": "ST002",
+      "paper_id": "TI007",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/72GSps 交叉耦合线性化输入缓冲.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "输入缓冲与宽带接口",
+      "circuit_modules": [
+        "输入缓冲与宽带接口"
+      ],
+      "mismatch_focus": [
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "bandwidth_mismatch"
+      ]
+    },
+    "ST001": {
+      "card_id": "ST001",
+      "paper_id": "TI007",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/72GSps 双路径自举采样开关.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture"
+      ]
+    },
+    "ST003": {
+      "card_id": "ST003",
+      "paper_id": "TI007",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/72GSps 层级交织采样前端.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "采样与自举开关",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "timing_skew"
+      ]
+    },
+    "ST009": {
+      "card_id": "ST009",
+      "paper_id": "TI035",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/7与8路拆分交织及数字时偏修正.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST008": {
+      "card_id": "ST008",
+      "paper_id": "TI039",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/HPF辅助斜率检测与随机参考ADC时偏校准.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST116": {
+      "card_id": "ST116",
+      "paper_id": "TI016",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 016 2026 核心图文.md",
+      "venue": "集成电路与嵌入式系统（网络首发）",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "ST118": {
+      "card_id": "ST118",
+      "paper_id": "TI018",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 018 2026 核心图文.md",
+      "venue": "A-SSCC",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "西电_朱樟明_刘术彬_沈易",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "ST120": {
+      "card_id": "ST120",
+      "paper_id": "TI020",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 020 2026 已核对核心图文.md",
+      "venue": "A-SSCC",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "foreground_calibration",
+        "performance"
+      ]
+    },
+    "ST122": {
+      "card_id": "ST122",
+      "paper_id": "TI022",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 022 2025 已核对核心图文.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "ST123": {
+      "card_id": "ST123",
+      "paper_id": "TI023",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 023 2025 核心图文.md",
+      "venue": "ISSCC",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "CDAC与参考网络",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "cdac",
+        "comparator",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "ST124": {
+      "card_id": "ST124",
+      "paper_id": "TI024",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 024 2025 核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "comparator",
+        "background_calibration",
+        "timing_skew",
+        "performance"
+      ]
+    },
+    "ST125": {
+      "card_id": "ST125",
+      "paper_id": "TI025",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 025 2025 已核对核心图文.md",
+      "venue": "A-SSCC",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "gain_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "cdac",
+        "residue_amplifier",
+        "gain_mismatch",
+        "background_calibration"
+      ]
+    },
+    "ST127": {
+      "card_id": "ST127",
+      "paper_id": "TI027",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 027 2024 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_pipeline",
+        "residue_amplifier",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "ST128": {
+      "card_id": "ST128",
+      "paper_id": "TI028",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 028 2023 核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "cdac",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "ST131": {
+      "card_id": "ST131",
+      "paper_id": "TI031",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 031 2021 核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration",
+        "clock_generation",
+        "performance"
+      ]
+    },
+    "ST133": {
+      "card_id": "ST133",
+      "paper_id": "TI033",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 033 2021 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "ST134": {
+      "card_id": "ST134",
+      "paper_id": "TI034",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 034 2021 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "background_calibration",
+        "performance"
+      ]
+    },
+    "ST137": {
+      "card_id": "ST137",
+      "paper_id": "TI037",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 037 2020 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "background_calibration",
+        "offset_mismatch",
+        "performance"
+      ]
+    },
+    "ST138": {
+      "card_id": "ST138",
+      "paper_id": "TI038",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 038 2023 已核对核心图文.md",
+      "venue": "IEEE ASID 2023",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "时间域VTC/TDC与时量化",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "comparator"
+      ]
+    },
+    "ST140": {
+      "card_id": "ST140",
+      "paper_id": "TI040",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 040 2019 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline_sar",
+        "background_calibration"
+      ]
+    },
+    "ST142": {
+      "card_id": "ST142",
+      "paper_id": "TI042",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 042 2018 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "foreground_calibration",
+        "clock_generation"
+      ]
+    },
+    "ST143": {
+      "card_id": "ST143",
+      "paper_id": "TI043",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 043 2018 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织",
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "comparator"
+      ]
+    },
+    "ST144": {
+      "card_id": "ST144",
+      "paper_id": "TI044",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 044 2018 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "cdac",
+        "residue_amplifier"
+      ]
+    },
+    "ST145": {
+      "card_id": "ST145",
+      "paper_id": "TI045",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 045 2018 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "offset_mismatch",
+        "background_calibration"
+      ]
+    },
+    "ST146": {
+      "card_id": "ST146",
+      "paper_id": "TI046",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 046 2017 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "foreground_calibration",
+        "clock_generation"
+      ]
+    },
+    "ST147": {
+      "card_id": "ST147",
+      "paper_id": "TI047",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 047 2017 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "comparator"
+      ]
+    },
+    "ST148": {
+      "card_id": "ST148",
+      "paper_id": "TI048",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 048 2016 核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "residue_amplifier"
+      ]
+    },
+    "ST149": {
+      "card_id": "ST149",
+      "paper_id": "TI049",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 049 2016 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR",
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "comparator"
+      ]
+    },
+    "ST150": {
+      "card_id": "ST150",
+      "paper_id": "TI050",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 050 2016 核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "comparator"
+      ]
+    },
+    "ST151": {
+      "card_id": "ST151",
+      "paper_id": "TI051",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 051 2016 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "comparator",
+        "offset_mismatch",
+        "background_calibration"
+      ]
+    },
+    "ST152": {
+      "card_id": "ST152",
+      "paper_id": "TI052",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 052 2016 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "采样与自举开关",
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "comparator"
+      ]
+    },
+    "ST153": {
+      "card_id": "ST153",
+      "paper_id": "TI053",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 053 2014 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "交织时钟与时偏调节",
+        "TI-ADC整机与交织组织",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration",
+        "clock_generation"
+      ]
+    },
+    "ST155": {
+      "card_id": "ST155",
+      "paper_id": "TI055",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 055 2014 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "采样与自举开关",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture"
+      ]
+    },
+    "ST156": {
+      "card_id": "ST156",
+      "paper_id": "TI056",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 056 2014 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "FFE/DFE与接收均衡",
+      "circuit_modules": [
+        "FFE/DFE与接收均衡",
+        "TI-ADC整机与交织组织",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "bandwidth_mismatch",
+        "foreground_calibration"
+      ]
+    },
+    "ST159": {
+      "card_id": "ST159",
+      "paper_id": "TI059",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 059 2013 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "offset_mismatch",
+        "gain_mismatch",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST160": {
+      "card_id": "ST160",
+      "paper_id": "TI060",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 060 2013 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline_sar",
+        "comparator",
+        "cdac",
+        "timing_skew"
+      ]
+    },
+    "ST162": {
+      "card_id": "ST162",
+      "paper_id": "TI062",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 062 2012 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "交织时钟与时偏调节",
+        "TI-ADC整机与交织组织",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "offset_mismatch",
+        "timing_skew",
+        "clock_generation"
+      ]
+    },
+    "ST167": {
+      "card_id": "ST167",
+      "paper_id": "TI067",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 067 2011 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "采样与自举开关",
+        "CDAC与参考网络",
+        "TI-ADC整机与交织组织",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "gain_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "offset_mismatch",
+        "gain_mismatch",
+        "foreground_calibration"
+      ]
+    },
+    "ST169": {
+      "card_id": "ST169",
+      "paper_id": "TI069",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 069 2010 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "timing_skew"
+      ]
+    },
+    "ST172": {
+      "card_id": "ST172",
+      "paper_id": "TI072",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 072 2009 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "offset_mismatch",
+        "background_calibration"
+      ]
+    },
+    "ST173": {
+      "card_id": "ST173",
+      "paper_id": "TI073",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 073 2008 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "timing_skew"
+      ]
+    },
+    "ST175": {
+      "card_id": "ST175",
+      "paper_id": "TI075",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 075 2008 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "timing_skew"
+      ]
+    },
+    "ST177": {
+      "card_id": "ST177",
+      "paper_id": "TI077",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 077 2007 已核对核心图文.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "timing_skew"
+      ]
+    },
+    "ST181": {
+      "card_id": "ST181",
+      "paper_id": "TI081",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 081 2026 已核对核心图文.md",
+      "venue": "A-SSCC 2026",
+      "venue_group": "A-SSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化",
+        "TI-ADC整机与交织组织",
+        "流水线、残差与噪声整形"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST182": {
+      "card_id": "ST182",
+      "paper_id": "TI082",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 082 2024 已核对核心图文.md",
+      "venue": "ISSCC 2024 9.3",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "background_calibration"
+      ]
+    },
+    "ST183": {
+      "card_id": "ST183",
+      "paper_id": "TI083",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 083 2024 已核对核心图文.md",
+      "venue": "ISSCC 2024 22.4",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_sar",
+        "offset_mismatch",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST184": {
+      "card_id": "ST184",
+      "paper_id": "TI084",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 084 2023 已核对核心图文.md",
+      "venue": "ISSCC 2023 17.4",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "采样与自举开关",
+        "输入缓冲与宽带接口",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch",
+        "bandwidth_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "offset_mismatch",
+        "gain_mismatch",
+        "timing_skew",
+        "bandwidth_mismatch",
+        "background_calibration"
+      ]
+    },
+    "ST185": {
+      "card_id": "ST185",
+      "paper_id": "TI085",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 085 2021 已核对核心图文.md",
+      "venue": "ISSCC 2021 27.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "cdac",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "ST186": {
+      "card_id": "ST186",
+      "paper_id": "TI086",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 086 2019 已核对核心图文.md",
+      "venue": "ISSCC 2019 3.3",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch",
+        "foreground_calibration",
+        "clock_generation",
+        "residue_amplifier"
+      ]
+    },
+    "ST187": {
+      "card_id": "ST187",
+      "paper_id": "TI087",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 087 2017 已核对核心图文.md",
+      "venue": "ISSCC 2017 16.1",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "输入缓冲与宽带接口",
+        "流水线、残差与噪声整形",
+        "比较器与异步SAR",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "gain_mismatch"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "offset_mismatch",
+        "gain_mismatch",
+        "foreground_calibration",
+        "background_calibration",
+        "residue_amplifier",
+        "comparator"
+      ]
+    },
+    "ST188": {
+      "card_id": "ST188",
+      "paper_id": "TI088",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 088 2017 已核对核心图文.md",
+      "venue": "ISSCC 2017 16.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "伯克利_斯坦福_UCLA",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "cdac",
+        "timing_skew",
+        "clock_generation"
+      ]
+    },
+    "ST189": {
+      "card_id": "ST189",
+      "paper_id": "TI089",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 089 2015 已核对核心图文.md",
+      "venue": "JSSC 2015 12",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "gain_mismatch",
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "cdac",
+        "offset_mismatch",
+        "gain_mismatch",
+        "foreground_calibration"
+      ]
+    },
+    "ST190": {
+      "card_id": "ST190",
+      "paper_id": "TI090",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 090 2015 已核对核心图文.md",
+      "venue": "ISSCC 2015 26.4",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "cdac",
+        "timing_skew",
+        "offset_mismatch",
+        "foreground_calibration",
+        "background_calibration",
+        "clock_generation"
+      ]
+    },
+    "ST191": {
+      "card_id": "ST191",
+      "paper_id": "TI091",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 091 2015 已核对核心图文.md",
+      "venue": "ISSCC 2015 26.7",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "cdac",
+        "ti_sar",
+        "offset_mismatch",
+        "foreground_calibration"
+      ]
+    },
+    "ST192": {
+      "card_id": "ST192",
+      "paper_id": "TI092",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 092 2014 已核对核心图文.md",
+      "venue": "ISSCC 2014 22.3",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "CDAC与参考网络",
+        "比较器与异步SAR",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "cdac",
+        "comparator",
+        "offset_mismatch"
+      ]
+    },
+    "ST193": {
+      "card_id": "ST193",
+      "paper_id": "TI093",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 093 2014 已核对核心图文.md",
+      "venue": "ISSCC 2014 22.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正",
+        "交织时钟与时偏调节",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "gain_mismatch",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "gain_mismatch",
+        "offset_mismatch",
+        "background_calibration",
+        "cdac"
+      ]
+    },
+    "ST194": {
+      "card_id": "ST194",
+      "paper_id": "TI094",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 094 2014 已核对核心图文.md",
+      "venue": "JSSC 2014 12",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "CDAC与参考网络",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "gain_mismatch",
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "residue_amplifier",
+        "cdac",
+        "background_calibration",
+        "gain_mismatch"
+      ]
+    },
+    "ST195": {
+      "card_id": "ST195",
+      "paper_id": "TI095",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 095 2013 已核对核心图文.md",
+      "venue": "ISSCC 2013 26.2",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关",
+        "CDAC与参考网络",
+        "数字校准与失配修正",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch"
+      ],
+      "calib_mode": "hybrid_fg_bg",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "cdac",
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch",
+        "foreground_calibration",
+        "background_calibration"
+      ]
+    },
+    "ST196": {
+      "card_id": "ST196",
+      "paper_id": "TI096",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 096 2013 已核对核心图文.md",
+      "venue": "ISSCC 2013 26.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "cdac",
+        "timing_skew",
+        "foreground_calibration"
+      ]
+    },
+    "ST197": {
+      "card_id": "ST197",
+      "paper_id": "TI097",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI-SAR结构 097 2012 已核对核心图文.md",
+      "venue": "ISSCC 2012 27.5",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "流水线、残差与噪声整形",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "gain_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "comparator",
+        "residue_amplifier",
+        "foreground_calibration",
+        "offset_mismatch",
+        "gain_mismatch"
+      ]
+    },
+    "ST243": {
+      "card_id": "ST243",
+      "paper_id": "TI043",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI043 16路直接采样与feedthrough补偿.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture"
+      ]
+    },
+    "ST244": {
+      "card_id": "ST244",
+      "paper_id": "TI043",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI043 5bit电容式时偏微调.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "cdac",
+        "clock_generation",
+        "timing_skew"
+      ]
+    },
+    "ST246": {
+      "card_id": "ST246",
+      "paper_id": "TI046",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI046 TDAC斜坡与64级电容VDL时偏校准.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "cdac",
+        "clock_generation",
+        "timing_skew",
+        "foreground_calibration"
+      ]
+    },
+    "ST247": {
+      "card_id": "ST247",
+      "paper_id": "TI047",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI047 7GHz R2R-RC时偏调节器.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "交织时钟与时偏调节"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "cdac",
+        "clock_generation",
+        "timing_skew"
+      ]
+    },
+    "ST248": {
+      "card_id": "ST248",
+      "paper_id": "TI047",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI047 preamp与StrongArm比较器.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator"
+      ]
+    },
+    "ST253": {
+      "card_id": "ST253",
+      "paper_id": "TI052",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI052 alternating comparator与set-up-down SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "比较器与异步SAR",
+      "circuit_modules": [
+        "比较器与异步SAR",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "comparator",
+        "cdac",
+        "background_calibration"
+      ]
+    },
+    "ST252": {
+      "card_id": "ST252",
+      "paper_id": "TI052",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/TI052 inline-demux采样与feedthrough补偿.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "采样与自举开关",
+      "circuit_modules": [
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "sampling_architecture"
+      ]
+    },
+    "ST006": {
+      "card_id": "ST006",
+      "paper_id": "TI010",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/两级线性化可配置 V2T 缓冲.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar"
+      ]
+    },
+    "ST015": {
+      "card_id": "ST015",
+      "paper_id": "TI009",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/全局扰动时偏校准与末级SAR.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST010": {
+      "card_id": "ST010",
+      "paper_id": "TI002",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/共享T-H四路MDAC与联合校准.md",
+      "venue": "CICC",
+      "venue_group": "CICC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage",
+      "primary_category": "TI-ADC整机与交织组织",
+      "circuit_modules": [
+        "采样与自举开关",
+        "CDAC与参考网络",
+        "数字校准与失配修正",
+        "流水线、残差与噪声整形",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "gain_mismatch",
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "西电_朱樟明_刘术彬_沈易",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "cdac",
+        "residue_amplifier",
+        "background_calibration"
+      ]
+    },
+    "ST013": {
+      "card_id": "ST013",
+      "paper_id": "TI014",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/延迟匹配的虚拟时间参考.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "cdac",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST012": {
+      "card_id": "ST012",
+      "paper_id": "TI013",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/数字混频与辅助采样前馈时偏修正.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST011": {
+      "card_id": "ST011",
+      "paper_id": "TI006",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/本地参考缓冲抑制交织串扰.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage",
+      "primary_category": "CDAC与参考网络",
+      "circuit_modules": [
+        "CDAC与参考网络",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "cdac",
+        "background_calibration"
+      ]
+    },
+    "ST007": {
+      "card_id": "ST007",
+      "paper_id": "TI004",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/相邻自相关交织时偏校准.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "数字校准与失配修正",
+        "TI-ADC整机与交织组织"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "清华_孙楠_揭路",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "ST014": {
+      "card_id": "ST014",
+      "paper_id": "TI015",
+      "kind": "structure_card",
+      "relpath": "04-电路结构卡/结构卡片/窗口方差驱动时偏校准.md",
+      "venue": "JSSC",
+      "venue_group": "JSSC",
+      "arch_family": "ti_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "交织时钟与时偏调节",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "timing_skew",
+        "background_calibration"
+      ]
+    },
+    "S034": {
+      "card_id": "S034",
+      "paper_id": "S034",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/ISSCC 2024 Zhao 朱樟明组 2GSps 13b 乒乓分裂CDAC与自跟踪TA时间域流水线ADC.md",
+      "venue": "ISSCC 2024",
+      "venue_group": "ISSCC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "gain_mismatch"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "西电_朱樟明_刘术彬_沈易",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "residue_amplifier",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S035": {
+      "card_id": "S035",
+      "paper_id": "S035",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2022 Liu 10GSps 8b 延迟跟踪流水线SAR-TDC两步时间域ADC.md",
+      "venue": "IEEE JSSC 2022",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline",
+        "sampling_architecture",
+        "residue_amplifier",
+        "comparator",
+        "performance"
+      ]
+    },
+    "S036": {
+      "card_id": "S036",
+      "paper_id": "S036",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/AICSP 2025 Chang 2GSps 10b One-Hot后台校准电压时间混合流水线ADC.md",
+      "venue": "AICSP 2025",
+      "venue_group": "Other_Preprint",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "TI-ADC整机与交织组织",
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "offset_mismatch",
+        "gain_mismatch"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "ti_pipeline",
+        "sampling_architecture",
+        "offset_mismatch",
+        "gain_mismatch",
+        "timing_skew",
+        "background_calibration",
+        "residue_amplifier",
+        "comparator",
+        "performance"
+      ]
+    },
+    "S037": {
+      "card_id": "S037",
+      "paper_id": "S037",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2024 Hao 张明磊与朱樟明组 2点6GSps 10b 双路径时间辅助残差放大动态流水线ADC.md",
+      "venue": "IEEE JSSC 2024",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "采样与自举开关"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "residue_amplifier",
+        "comparator",
+        "performance"
+      ]
+    },
+    "S038": {
+      "card_id": "S038",
+      "paper_id": "S038",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/05-单通道关键模块/JSSC 2024 Cao 张明磊 2GSps 12b 强健RingAmp抗PVT单通道流水线ADC.md",
+      "venue": "IEEE JSSC 2024",
+      "venue_group": "JSSC",
+      "arch_family": "single_channel_building_block",
+      "signal_domain": "voltage",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "foreground_calibration",
+        "residue_amplifier",
+        "comparator",
+        "performance"
+      ]
+    },
+    "S039": {
+      "card_id": "S039",
+      "paper_id": "S039",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2026 Chen 澳大冼世荣组 1GSps 12b 开环FIA与残差相关积分时间补偿流水线ADC.md",
+      "venue": "IEEE JSSC 2026",
+      "venue_group": "JSSC",
+      "arch_family": "single_channel_building_block",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_pipeline",
+        "residue_amplifier",
+        "performance"
+      ]
+    },
+    "S040": {
+      "card_id": "S040",
+      "paper_id": "S040",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TCASI 2024 Zhou 1GSps 62点2dB-SNDR 并行转换电压时间混合流水线ADC.md",
+      "venue": "IEEE TCAS-I 2024",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "offset_mismatch",
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "foreground",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "offset_mismatch",
+        "gain_mismatch",
+        "foreground_calibration",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S041": {
+      "card_id": "S041",
+      "paper_id": "S041",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TCASI 2024 Liang 朱樟明组 5GSps 8b 四分之一波长传输线时间量化混合ADC.md",
+      "venue": "IEEE TCAS-I 2024",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "采样与自举开关",
+        "比较器与异步SAR",
+        "时间域VTC/TDC与时量化"
+      ],
+      "mismatch_focus": [
+        "timing_skew"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "西电_朱樟明_刘术彬_沈易",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "foreground_calibration",
+        "clock_generation",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S042": {
+      "card_id": "S042",
+      "paper_id": "S042",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2019 张明磊 0点6V 13b 20MSps PVT跟踪两步TDC辅助SAR基石论文.md",
+      "venue": "IEEE JSSC 2019",
+      "venue_group": "JSSC",
+      "arch_family": "time_domain_adc",
+      "signal_domain": "voltage_time",
+      "primary_category": "时间域VTC/TDC与时量化",
+      "circuit_modules": [
+        "采样与自举开关",
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "background",
+      "research_group": "澳大_张明磊_陈知行_诸嫣_冼世荣",
+      "domain_ids": [
+        "ti_sar",
+        "sampling_architecture",
+        "background_calibration",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S043": {
+      "card_id": "S043",
+      "paper_id": "S043",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TCASI 2022 Zhao 400MSps 12b 乒乓SAR-TDC速度增强电压时间混合ADC.md",
+      "venue": "IEEE TCAS-I 2022",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "ti_pipeline_sar",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "交织时钟与时偏调节",
+        "比较器与异步SAR",
+        "CDAC与参考网络",
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "数字校准与失配修正"
+      ],
+      "mismatch_focus": [
+        "timing_skew",
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline_sar",
+        "sampling_architecture",
+        "timing_skew",
+        "background_calibration",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S044": {
+      "card_id": "S044",
+      "paper_id": "S044",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/JSSC 2025 Lim 150MSps 12b 参考嵌入时间域残差放大电压时间混合流水线ADC.md",
+      "venue": "IEEE JSSC 2025",
+      "venue_group": "JSSC",
+      "arch_family": "ti_pipeline",
+      "signal_domain": "voltage_time",
+      "primary_category": "流水线、残差与噪声整形",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "CDAC与参考网络",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "calibration_free_or_uncalibrated",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "residue_amplifier",
+        "comparator",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S045": {
+      "card_id": "S045",
+      "paper_id": "S045",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/05-单通道关键模块/TCASII 2021 Ding 基于Pattern-Extraction模式提取的14b SAR后台数字校准.md",
+      "venue": "IEEE TCAS-II 2021",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "single_channel_building_block",
+      "signal_domain": "voltage",
+      "primary_category": "数字校准与失配修正",
+      "circuit_modules": [
+        "数字校准与失配修正",
+        "比较器与异步SAR",
+        "CDAC与参考网络"
+      ],
+      "mismatch_focus": [
+        "dac_or_interstage_nonlinearity"
+      ],
+      "calib_mode": "background",
+      "research_group": "其他高校与工业界",
+      "domain_ids": [
+        "ti_sar",
+        "background_calibration",
+        "cdac",
+        "performance"
+      ]
+    },
+    "S046": {
+      "card_id": "S046",
+      "paper_id": "S046",
+      "kind": "paper_card",
+      "relpath": "03-论文卡/04-时间域与电压时间混合/TCASII 2022 Zhang 朱樟明 电压-时间混合域ADC架构演进与前沿综述.md",
+      "venue": "IEEE TCAS-II 2022",
+      "venue_group": "TCAS_TMTT_OJSSCS",
+      "arch_family": "calibration_theory_review",
+      "signal_domain": "voltage_time",
+      "primary_category": "基础理论与综述",
+      "circuit_modules": [
+        "流水线、残差与噪声整形",
+        "时间域VTC/TDC与时量化",
+        "比较器与异步SAR"
+      ],
+      "mismatch_focus": [
+        "none_or_single_channel"
+      ],
+      "calib_mode": "theory_or_review",
+      "research_group": "西电_朱樟明_刘术彬_沈易",
+      "domain_ids": [
+        "ti_pipeline",
+        "sampling_architecture",
+        "foreground_calibration",
+        "background_calibration",
+        "performance"
+      ]
+    }
+  }
+}

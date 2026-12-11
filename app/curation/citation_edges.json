@@ -1,0 +1,816 @@
+{
+  "schema": 1,
+  "coverage": "仅导入既有双向索引摘要表中的明确 Ref 引用；非全部关系；引用不等于技术继承。",
+  "edges": [
+    {
+      "from_paper_id": "TI001",
+      "to_paper_id": "TI012",
+      "relation": "cites",
+      "reference_number": 10,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 19,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI001",
+      "to_paper_id": "TI024",
+      "relation": "cites",
+      "reference_number": 14,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 23,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI001",
+      "to_paper_id": "TI029",
+      "relation": "cites",
+      "reference_number": 29,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 24,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI001",
+      "to_paper_id": "TI047",
+      "relation": "cites",
+      "reference_number": 35,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 27,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI001",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 9,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 28,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI002",
+      "to_paper_id": "TI093",
+      "relation": "cites",
+      "reference_number": 6,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 34,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI003",
+      "to_paper_id": "TI005",
+      "relation": "cites",
+      "reference_number": 3,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 15,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI003",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 6,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 15,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI003",
+      "to_paper_id": "TI092",
+      "relation": "cites",
+      "reference_number": 7,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 15,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI004",
+      "to_paper_id": "TI015",
+      "relation": "cites",
+      "reference_number": 4,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 22,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI004",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 1,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI005",
+      "to_paper_id": "TI007",
+      "relation": "cites",
+      "reference_number": 20,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 16,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI005",
+      "to_paper_id": "TI029",
+      "relation": "cites",
+      "reference_number": 38,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 16,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI005",
+      "to_paper_id": "TI035",
+      "relation": "cites",
+      "reference_number": 25,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 16,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI005",
+      "to_paper_id": "TI043",
+      "relation": "cites",
+      "reference_number": 10,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 16,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI005",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 15,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 16,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI005",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 31,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 16,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI005",
+      "to_paper_id": "TI078",
+      "relation": "cites",
+      "reference_number": 32,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 16,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI005",
+      "to_paper_id": "TI093",
+      "relation": "cites",
+      "reference_number": 24,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 16,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI006",
+      "to_paper_id": "TI093",
+      "relation": "cites",
+      "reference_number": 23,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 34,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI009",
+      "to_paper_id": "TI013",
+      "relation": "cites",
+      "reference_number": 7,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 18,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI009",
+      "to_paper_id": "TI014",
+      "relation": "cites",
+      "reference_number": 3,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 18,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI009",
+      "to_paper_id": "TI015",
+      "relation": "cites",
+      "reference_number": 10,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 18,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI009",
+      "to_paper_id": "TI031",
+      "relation": "cites",
+      "reference_number": 2,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 18,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI009",
+      "to_paper_id": "TI053",
+      "relation": "cites",
+      "reference_number": 9,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 18,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI009",
+      "to_paper_id": "TI058",
+      "relation": "cites",
+      "reference_number": 6,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 18,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI009",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 8,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 18,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI011",
+      "to_paper_id": "TI012",
+      "relation": "cites",
+      "reference_number": 12,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 19,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI011",
+      "to_paper_id": "TI047",
+      "relation": "cites",
+      "reference_number": 2,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 27,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI011",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 10,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 28,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI011",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 13,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI011",
+      "to_paper_id": "TI068",
+      "relation": "cites",
+      "reference_number": 14,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 32,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI012",
+      "to_paper_id": "TI043",
+      "relation": "cites",
+      "reference_number": 13,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 19,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI012",
+      "to_paper_id": "TI047",
+      "relation": "cites",
+      "reference_number": 16,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 19,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI012",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 14,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 19,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI013",
+      "to_paper_id": "TI059",
+      "relation": "cites",
+      "reference_number": 6,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 20,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI014",
+      "to_paper_id": "TI015",
+      "relation": "cites",
+      "reference_number": 6,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 21,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI014",
+      "to_paper_id": "TI046",
+      "relation": "cites",
+      "reference_number": 11,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 21,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI014",
+      "to_paper_id": "TI048",
+      "relation": "cites",
+      "reference_number": 24,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 21,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI014",
+      "to_paper_id": "TI058",
+      "relation": "cites",
+      "reference_number": 3,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 21,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI014",
+      "to_paper_id": "TI059",
+      "relation": "cites",
+      "reference_number": 9,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 21,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI014",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 7,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 21,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI015",
+      "to_paper_id": "TI050",
+      "relation": "cites",
+      "reference_number": 3,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 22,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI015",
+      "to_paper_id": "TI058",
+      "relation": "cites",
+      "reference_number": 1,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 22,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI015",
+      "to_paper_id": "TI067",
+      "relation": "cites",
+      "reference_number": 4,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 22,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI016",
+      "to_paper_id": "TI015",
+      "relation": "cites",
+      "reference_number": 7,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 22,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI023",
+      "to_paper_id": "TI092",
+      "relation": "cites",
+      "reference_number": 14,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 33,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI024",
+      "to_paper_id": "TI043",
+      "relation": "cites",
+      "reference_number": 2,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 23,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI028",
+      "to_paper_id": "TI015",
+      "relation": "cites",
+      "reference_number": 9,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 22,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI028",
+      "to_paper_id": "TI035",
+      "relation": "cites",
+      "reference_number": 11,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 25,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI029",
+      "to_paper_id": "TI012",
+      "relation": "cites",
+      "reference_number": 10,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 19,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI029",
+      "to_paper_id": "TI043",
+      "relation": "cites",
+      "reference_number": 7,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 24,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI029",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 9,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 24,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI031",
+      "to_paper_id": "TI015",
+      "relation": "cites",
+      "reference_number": 9,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 22,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI031",
+      "to_paper_id": "TI093",
+      "relation": "cites",
+      "reference_number": 19,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 34,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI035",
+      "to_paper_id": "TI058",
+      "relation": "cites",
+      "reference_number": 9,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 25,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI035",
+      "to_paper_id": "TI059",
+      "relation": "cites",
+      "reference_number": 8,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 25,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI035",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 7,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 25,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI035",
+      "to_paper_id": "TI089",
+      "relation": "cites",
+      "reference_number": 2,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 25,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI039",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 3,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI041",
+      "to_paper_id": "TI043",
+      "relation": "cites",
+      "reference_number": 3,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 26,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI043",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 3,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 26,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI045",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 1,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 28,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI045",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 18,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI046",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 9,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI046",
+      "to_paper_id": "TI068",
+      "relation": "cites",
+      "reference_number": 8,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 32,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI047",
+      "to_paper_id": "TI052",
+      "relation": "cites",
+      "reference_number": 8,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 27,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI047",
+      "to_paper_id": "TI058",
+      "relation": "cites",
+      "reference_number": 10,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 27,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI052",
+      "to_paper_id": "TI092",
+      "relation": "cites",
+      "reference_number": 1,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 28,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI053",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 3,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI057",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 12,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 29,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI057",
+      "to_paper_id": "TI068",
+      "relation": "cites",
+      "reference_number": 4,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 29,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI058",
+      "to_paper_id": "TI059",
+      "relation": "cites",
+      "reference_number": 16,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 30,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI058",
+      "to_paper_id": "TI095",
+      "relation": "cites",
+      "reference_number": 2,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 30,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI066",
+      "to_paper_id": "TI078",
+      "relation": "cites",
+      "reference_number": 1,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI068",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 11,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI089",
+      "to_paper_id": "TI093",
+      "relation": "cites",
+      "reference_number": 2,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 34,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI091",
+      "to_paper_id": "TI093",
+      "relation": "cites",
+      "reference_number": 1,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 34,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI092",
+      "to_paper_id": "TI066",
+      "relation": "cites",
+      "reference_number": 4,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 31,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI093",
+      "to_paper_id": "TI067",
+      "relation": "cites",
+      "reference_number": 2,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 34,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    },
+    {
+      "from_paper_id": "TI093",
+      "to_paper_id": "TI095",
+      "relation": "cites",
+      "reference_number": 1,
+      "source_card_id": "CARD14D4CC36473A",
+      "source_card_sha256": "1bf1aadb2ba6b16055b66c09ff7422c7a5f3c881952c7815f330c058b3c6bb50",
+      "source_markdown_line": 34,
+      "evidence_status": "沿用既有索引的历史原文引用核查；本次未重新读取 PDF"
+    }
+  ]
+}

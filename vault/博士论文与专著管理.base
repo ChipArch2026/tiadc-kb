@@ -1,0 +1,59 @@
+filters:
+  and:
+    - 'file.inFolder("05-博士论文与专著导读")'
+properties:
+  file.name:
+    displayName: 博士论文/经典专著导读卡
+  note.tb_id:
+    displayName: 编号
+  note.primary_track:
+    displayName: 核心研究赛道
+  note.doc_kind:
+    displayName: 文献类型
+  note.author:
+    displayName: 作者
+  note.institution:
+    displayName: 高校或出版社
+  note.year:
+    displayName: 年份
+  note.has_chapters:
+    displayName: 已按章切分
+  note.doc_id:
+    displayName: 全文检索 doc_id
+views:
+  - type: table
+    name: 按研究方向分组
+    groupBy:
+      property: note.primary_track
+      direction: ASC
+    order:
+      - file.name
+      - note.tb_id
+      - note.doc_kind
+      - note.author
+      - note.institution
+      - note.year
+      - note.doc_id
+  - type: table
+    name: 按文献类型(博论/教材/手册)
+    groupBy:
+      property: note.doc_kind
+      direction: ASC
+    order:
+      - file.name
+      - note.tb_id
+      - note.primary_track
+      - note.author
+      - note.institution
+      - note.year
+  - type: table
+    name: 全部导读卡总表
+    order:
+      - note.tb_id
+      - file.name
+      - note.primary_track
+      - note.doc_kind
+      - note.author
+      - note.institution
+      - note.year
+      - note.doc_id

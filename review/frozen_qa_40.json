@@ -1,0 +1,782 @@
+[
+  {
+    "answer_key": "1. 基本指标（据 CARD2EAB1B868D31、CARDAAC82EF5A597）：总采样率 72 GS/s，采用 M-N-K = 2-8-4 层级交织（2 个输入缓冲 × 8 个首级 T/H × 4 个子 ADC = 64 路，每路 1.125 GS/s，首级 track 时间约 27.78 ps），16 nm FinFET，标称 9 bit（4b+6b 两级 pipeline-SAR，1b 重叠，R/R 负反馈余量放大器标称级间增益目标为 6），测量输出经 2295 倍降采样。\n2. 实测动态性能：20.4785 GHz 输入下 SNDR = 41.9 dB、SFDR = 55.3 dB（Walden FoM 53.7 fJ/conv-step）；35.6704 GHz（近 Nyquist）输入在 −4.0 dBFS 幅度下 SNDR = 37.0 dB、SFDR = 49.3 dB（JSSC Fig. 20, p. 4526 另注明同频 −7.2 dBFS 时 SNDR 为 34.7 dB）。\n3. 功耗与校准边界及双版差异：芯片总功耗 393.6 mW（不含片外估计计算功耗；两版均明确带宽失配不校准）。\n   - ISSCC 2025 会议版（PDF pp. 15–17，印刷 pp. 436–437，实测频谱见 Fig. 24.5.4）：写明 TI offset/gain 与级间 offset 前台校准，时偏用 Nyquist 输入片外估计并在片上调延时线一次，级间增益（ISG）与带宽失配不校准。\n   - JSSC 2025 扩展版（JSSC 60(12), pp. 4515–4531，校准叙述见 p. 4526）：写明 unit ADC 的 offset 与 ISG 通过片上 8-bit 调节（调第二级参考电压）做前台校准并在测量期冻结；残余通道 offset/gain 在片外后台数字修正；时偏在片外后台估计、由片上数字控制延迟修正。回答须如实保留两版表述差异，不可混写。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI007",
+      "TI007-EXT"
+    ],
+    "expected_paper_ids": [
+      "TI007"
+    ],
+    "qid": "Q01",
+    "question": "张明磊教授参与署名的 72 GS/s TI Pipeline-SAR ADC（TI007）的通道层级划分、20.4785 GHz 与近 Nyquist（35.6704 GHz）输入下的实测 SNDR/SFDR 及整机功耗是多少？请同时给出 ISSCC 2025 会议版（24.5）与 JSSC 2025 扩展版在级间增益（ISG）及时偏校准片内外/前后台口径上的差异，并注明两版的页码与频谱图号。",
+    "recommended_tool": "search_research",
+    "search_hint": "72GSps TI007 校准条件 JSSC",
+    "type": "lookup",
+    "why_important": "检验系统能否准确查找超高速旗舰论文 TI007 的实测指标与降采样条件，并严格区分同一芯片在 ISSCC 短文与 JSSC 期刊扩展版中的校准口径差异及对应页码图号。"
+  },
+  {
+    "answer_key": "1. 分裂自举电容数值（据 ST001、CARD2EAB1B868D31、CARDAAC82EF5A597）：全拆分（fully split）自举结构将总自举电容拆分为 CB1 = 284 fF、CB2 = 200 fF，合计 484 fF，与常规自举结构的 CB = 484 fF 总电容预算相同；保持期用于抵消馈通的 normally-off dummy booster 省去了 CB1/CB2。\n2. 功耗与仿真边界：4.5 GS/s 下的 1.96 mW 是电路/版图后仿真（post-layout simulation）功耗，并非硅上独立开关实测结果，且包含自举开关及配套 clock driver（在 0.8 V、600 mVppd 后仿下相对参考自举开关 SFDR 改善约 6–10 dB，导通窗口多出 >5.2 ps、自举电压高约 150 mV）。同图对比的非自举 NMOS 基线采用 1.1 V 供电（JSSC 注明 VCM = 0.30 V），其 0.3 mW 仅统计 clock driver 功耗，供电与功耗统计边界不同，不能直接相减。\n3. 原文页码与图号：ISSCC 2025 会议版 Fig. 24.5.2（PDF p. 16，印刷 pp. 436–437）；JSSC 2025 扩展版 Fig. 11 与 Fig. 12（PDF p. 8，印刷 p. 4522）。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "ST001",
+      "TI007"
+    ],
+    "expected_paper_ids": [
+      "TI007"
+    ],
+    "qid": "Q02",
+    "question": "在 TI007 的双路径全拆分自举采样开关（ST001）中，分裂自举电容 CB1 与 CB2 的具体容值及合计预算是多少？文中报告的 4.5 GS/s 下 1.96 mW 与非自举基线 0.3 mW 属于实测还是仿真、各自功耗边界与供电条件有何不同？请写出 ISSCC 与 JSSC 两版对应的 PDF 页码和图号。",
+    "recommended_tool": "search_research",
+    "search_hint": "72GSps 双路径自举采样开关",
+    "type": "lookup",
+    "why_important": "考察对电路结构卡（ST001）具体器件参数、局部后仿与硅片实测边界、以及不同供电/模块统计口径（含开关 vs 仅时钟驱动）的精确核查能力。"
+  },
+  {
+    "answer_key": "1. 采样率、通道与位数边界（据 CARD8BFD891AFDDD、ST005）：总采样率 12 GS/s，4 通道（每路 3 GS/s），28 nm 工艺，核心面积 0.035 mm²；单通道含两级 4-bit 时间域量化器与 1-bit 冗余，因四页短文不足以独立确定名义输出位数，卡中保持未注明（unknown / null）。\n2. 实测 SNDR/SFDR 与测试条件（Fig. 6，PDF p. 3，16384 点 FFT、1875× 抽取）：5.9995 GHz 输入下实测 SNDR = 38.1 dB、SFDR = 54.2 dB；Ka 波段 33.001 GHz 欠采样输入下实测 SNDR = 36.2 dB、SFDR = 43.0 dB。\n3. 前端衰减与有效增益（Fig. 2、Fig. 4，PDF pp. 2–3）：首级采样电容 C1 约 40 fF；被动电荷共享带来约 0.67 的幅度衰减，随后差分双倍采样（D2S）提供约 1.65 的有效增益恢复幅度（0.67×1.65≈1.11 仅为按文中约数的粗略乘积，非精确系统增益）。\n4. 功耗拆分与校准边界（Fig. 5 PDF p. 3、Table II PDF p. 4）：片上模块总功耗 96.5 mW，由 HSI 前端 46.5 mW（@1.1 V）、时钟 21.2 mW（@0.9 V）、单路 ADC 阵列 28.8 mW（@0.9 V）组成（Table II 前端功耗为 67.7 mW = HSI + clock）；单通道 offset、级间增益与 MSB 位权做前台校准后固定，剩余 TI offset/gain 做数字后台校准（作者称无需时偏和带宽失配校准），但短文未单列后台数字校准的功耗边界（unknown）。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "TI003",
+      "ST005"
+    ],
+    "expected_paper_ids": [
+      "TI003"
+    ],
+    "qid": "Q03",
+    "question": "CICC 2026 张明磊教授共同署名的 12 GS/s 层级共享欠采样 ADC（TI003）在 5.9995 GHz 和 33.001 GHz 输入下的实测 SNDR/SFDR 各是多少？其 HSI 被动共享幅度衰减与差分双倍采样（D2S）有效增益各约为多少？96.5 mW 功耗如何按模块拆分、名义位数与后台数字校准功耗在卡中是否明确？请附原文 PDF 页码与图号。",
+    "recommended_tool": "search_research",
+    "search_hint": "12GSps 层级共享欠采样ADC",
+    "type": "lookup",
+    "why_important": "测试欠采样射频 TI-ADC（TI003 / ST005）的跨频段实测指标、前端电荷共享衰减与 D2S 有效增益提取，以及对短文未披露名义位数与后台校准功耗边界的诚实标注。"
+  },
+  {
+    "answer_key": "1. 基本参数与级间增益（据 CARD59805272AAD6）：2 通道交织（2-way TI），总采样率 6.4 GS/s，分辨率 10 bit（3b+3b+4b 级间分配，级间 1b 冗余），28 nm CMOS。Fig. 2（PDF p. 217）与正文给出级间约 6× 电压增益和 4× 级间时间增益。\n2. 实测 SNDR/SFDR（Fig. 4，PDF p. 217）：在 Fs = 6.4 GS/s、fin = 3.199 GHz（近 Nyquist，16384 点 FFT、343× 抽取）单音测试下，校准前 SNDR/SFDR 为 43.7 dB / 46.1 dB，校准后提升至 SNDR = 48.2 dB、SFDR = 65.8 dB（Fig. 6，PDF p. 217 比较表另列出 6.8 GHz 输入下 SNDR = 41.3 dB、SFDR = 58.6 dB）。\n3. 功耗分项与边界（Fig. 7，PDF p. 218）：1.1 V 供电下总功耗 41.34 mW，明确包含输入缓冲（分项为输入 buffer 10.80 mW、DDRA 12.84 mW、TDC 10.17 mW、V2T-IS 3.37 mW、CM-SS 2.61 mW、CDAC 1.548 mW）；时偏校准引擎位于片外（off-chip），因此 41.34 mW 不包含片外校准计算功耗。\n4. 页码范围：A-SSCC 2026 合订本 PDF pp. 216–218（印刷 pp. 189–191）。",
+    "difficulty": "easy",
+    "expected_card_ids": [
+      "TI019"
+    ],
+    "expected_paper_ids": [
+      "TI019"
+    ],
+    "qid": "Q04",
+    "question": "A-SSCC 2026 张明磊教授共同署名的 6.4 GS/s V2T-IS 时间域流水 ADC（TI019）的通道数、分辨率及级间电压增益与时间增益分别是多少？在 3.199 GHz 近 Nyquist 输入下校准前后的 SNDR/SFDR 各是多少？41.34 mW 总功耗是否包含输入缓冲与时偏校准引擎？请给出合订本 PDF 页码范围及对应图号。",
+    "recommended_tool": "search_research",
+    "search_hint": "V2T-IS 6.4GSps TI019",
+    "type": "lookup",
+    "why_important": "覆盖时间域流水混合架构 TI019 的电压域/时间域双级间增益、校准前后频谱读数、6 个子模块的精细功耗拆分（含输入 Buffer、不含片外时偏引擎）与合订本物理/印刷双页码核查。"
+  },
+  {
+    "answer_key": "1. 采样率与基本架构（据 CARD2316B2BA6D90）：清华团队（Yunsong Tao 等，ISSCC 2025 24.7，TI008）采用 2 通道时间交织（每路 5 GS/s），总采样率 10 GS/s，8 bit（每通道 10 个 1-bit 级提供级间冗余），28 nm CMOS，活跃面积 0.009 mm²，Walden FoM 为 22 fJ/conversion-step。\n2. 级间有效增益推导（正文及 Fig. 24.7.2，PDF p. 22，印刷 pp. 440–441）：理想差分采样增益为 2；计入寄生电容 CP（单端采样电容 CS ≈ 10 fF）后实际差分采样增益 GDS = (2CS + CP)/(CS + CP) ≈ 1.6，源跟随器（SF）增益约 0.8，再按逐级缩放系数 0.75 的参考电压折算，得到相对缩放参考的有效级间增益约为 1.6 × 0.8 / 0.75 ≈ 1.7（不可误作 SF 的物理电压增益）。\n3. 实测 SNDR/SFDR（Fig. 24.7.4，PDF p. 22）：10 GS/s 下，4.84 GHz 输入实测 SNDR = 41.7 dB、SFDR = 55.3 dB；7.97 GHz 输入实测 SNDR = 39.4 dB、SFDR = 47.2 dB（digest 未提供 FFT 点数与窗函数，为 unknown）。\n4. 功耗与校准边界（Fig. 24.7.5，digest PDF pp. 21–23，印刷 pp. 440–441 及续页 442）：总功耗 21.9 mW 明确包含输入缓冲（占比：SF 35%、comparator 22%、clock generation 21%、data alignment 11%、input buffer 11%）；级间增益做一次前台校准并冻结，TI 通道 offset/gain/timing skew 做后台校准，但短文未单列/未确认后台数字校准逻辑的实现位置与功耗边界（unknown）。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI008"
+    ],
+    "expected_paper_ids": [
+      "TI008"
+    ],
+    "qid": "Q05",
+    "question": "ISSCC 2025 24.7 双通道流水 ADC（TI008）的总采样率、在 4.84 GHz 与 7.97 GHz 输入下的实测 SNDR/SFDR 各是多少？论文计入寄生电容与参考逐级缩放系数后折算出的“有效级间增益”计算式及数值是多少？21.9 mW 总功耗是否含输入缓冲（占比多少）及后台校准功耗边界如何？请注明 PDF 页码与图号。",
+    "recommended_tool": "search_research",
+    "search_hint": "ISSCC 2025 24.7 双通道流水",
+    "type": "lookup",
+    "why_important": "精准检验对 TI008（孙楠组/清华 ISSCC 2025 24.7）核心设计机制“差分采样 1.6 × SF 0.8 / 参考缩放 0.75 ≈ 1.7 有效级间增益”及 Buffer 功耗占比、未披露校准功耗边界的查找能力。"
+  },
+  {
+    "answer_key": "1. 原型芯片规格与指标（据 CARD1BFC1C9FD680、CARDC9A5CFB2432A）：Ye 等（IEEE TCAS-II 2026，补充编号 S001）并未新流片集成该校准器的 ADC，而是使用已有 28 nm CMOS、8 路、3.5 GS/s、11 bit TI-SAR 原型芯片的数据（对应 Liu 等 IEEE TCAS-I 2025，补充编号 S003）。Liu 摘要（PDF p. 1）报告在一次性前台时偏与失调校正下，低频与 Nyquist SNDR 分别为 55.6 dB 与 54.3 dB；Ye 卡自身未给单一标称 SNDR 数字，仅在 Fig. 8（PDF pp. 4–5）给出 169 MHz 与 1.74 GHz 输入、249× 抽取后的处理频谱。\n2. 校准硬件位置与资源边界：Ye 的矩阵二进制分解与 FIR 微分数字时偏校准引擎在片外 Kintex-7 FPGA 上实现（PDF p. 4, Fig. 7；方法推导见 PDF pp. 2–3, Fig. 1–3, Eq. 3–18；Fig. 5 的约 20 次迭代/1280 样本收敛为 MATLAB 仿真），且 Table II 仍列出了 FPGA 的 DSP 资源消耗。\n3. 功耗边界：原型芯片 Liu 报告的 66.0 mW 功耗包含 14.8 mW 时钟缓冲（PDF p. 1），明确不包含 Ye 论文中的片外 FPGA 校准算法功耗；Ye 卡中校准算法功耗未并入 ADC 芯片功耗（合并功耗为 null / unknown）。（注：两卡属补充候选 S001、S003，尚未赋正式 TIxxx 编号。）",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "S001",
+      "S003"
+    ],
+    "expected_paper_ids": [
+      "S001",
+      "S003"
+    ],
+    "qid": "Q06",
+    "question": "TCAS-II 2026 Ye 等人的矩阵分解时偏校准论文（S001）所复用的 TI-SAR 原型芯片（Liu TCAS-I 2025，S003）采样率、通道数与位数是多少？Ye 的数字校准引擎实现在片上还是片外何种硬件平台，原型芯片 66.0 mW 功耗包含什么、是否包含该 FPGA 校准功耗？请给出对应 PDF 页码与图号。",
+    "recommended_tool": "search_research",
+    "search_hint": "Ye 矩阵分解 FPGA 时偏校准",
+    "type": "lookup",
+    "why_important": "防止将“实测 ADC 原型数据 + 片外 Kintex-7 FPGA 算法验证”（S001 vs S003）误读为单芯片片上集成校准，检验跨关联卡片核查功耗归属与 PDF 页码图号的能力。"
+  },
+  {
+    "answer_key": "1. 架构、通道与采样率（据 CARD03475833BF9B）：Mabilangan 等（IEEE OJSSCS 2026，补充编号 S004）采用 28 nm FDSOI 工艺、8 + 1 通道相对素轮转（RPR）采样组织与平均绝对差（MAD）估计的片上后台时偏校准 TI-SAR ADC，总采样率 1.1 GS/s，分辨率 10 bit。采样顺序与校准引擎见 Fig. 15（PDF p. 8）。\n2. 校准前后实测 SNDR/SFDR 与口径边界（Fig. 19，PDF p. 10）：在 1.1 GS/s、524.2 MHz 输入、频谱 127× 抽取条件下，校准全关时 SNDR = 29.8 dB、SFDR = 36.0 dB；开启 offset + skew 校准后提升至 SNDR = 49.7 dB、SFDR = 61.4 dB。卡片指出校准前后同时改变了多项状态，不能将全部改善归因于时偏校准；增益失配通过采样结构与随机化减轻，未单独声明完整增益后台校准。\n3. 功耗边界与占比（Fig. 17 与正文）：报告总功耗 9.5 mW，包含核心 ADC、参考电路、时钟和片上校准引擎，其中片上校准引擎约占总功耗的 17%。（注：该卡为补充候选 S004，尚未赋正式 TIxxx 编号。）",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "S004"
+    ],
+    "expected_paper_ids": [
+      "S004"
+    ],
+    "qid": "Q07",
+    "question": "OJSSCS 2026 Mabilangan 等人的相对素轮转（RPR）时偏校准论文（S004）采用几加几通道结构、采样率与位数是多少？在 524.2 MHz 输入下全关校准与开启 offset+skew 校准后的实测 SNDR/SFDR 分别是多少？9.5 mW 总功耗包含哪些模块、片上校准引擎占比多少？请注明各关键证据的 PDF 页码与图号。",
+    "recommended_tool": "search_research",
+    "search_hint": "Mabilangan 相对素轮转 片上校准",
+    "type": "lookup",
+    "why_important": "考察对片上后台时偏校准新文献（S004）8+1 额外通道代价、校准前后联合状态变化边界、片上校准功耗占比（17%）及具体图表页码的精确提取能力。"
+  },
+  {
+    "answer_key": "1. 题录与卷期页码（据 CARD21477F80215F）：Behzad Razavi，题名《Design Considerations for Interleaved ADCs》，发表于 JSSC 2013 年第 48 卷第 8 期（JSSC 48(8)），印刷页码 pp. 1806–1817，DOI 10.1109/JSSC.2013.2258814（本地 PDF 文件名为 06515148.pdf）。\n2. 入库状态与通道数：该卡为补充候选卡（paper_id: S013，此前未编入 97 条正式 TIxxx 清单），记录了二通道（channels: 2）交织原型与失配分析；当前卡片阅读状态仅为“摘要已核对”，仅核对了原文首页摘要和内容概述（PDF p. 1），正文图文和测量条件尚待系统核对。\n3. 采样率、SNDR 与功耗边界（防幻觉核查）：由于仅核对 PDF p. 1 摘要概述，卡片中未记录该二通道原型的具体采样率（null / unknown）、实测 SNDR（null / unknown）及芯片功耗（null / unknown），严禁凭外部记忆猜测或补造卡片中没有的数值。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "S013"
+    ],
+    "expected_paper_ids": [
+      "S013"
+    ],
+    "qid": "Q08",
+    "question": "知识库中 Razavi 关于交织 ADC 原理与时偏校准的经典论文卡（S013）发表在哪一年 JSSC 的哪一卷期与页码、原型为几通道、当前卡片的阅读核对状态是什么（核对了 PDF 第几页）？卡片中是否给出了具体采样率、实测 SNDR 与功耗数值？",
+    "recommended_tool": "search_research",
+    "search_hint": "JSSC 2013 Razavi 交织ADC原理",
+    "type": "lookup",
+    "why_important": "检验对“摘要已核对”级别卡片（CARD21477F80215F）的证据边界遵守能力：模型极易凭预训练记忆背出 Razavi 2013 原文参数，必须严格按卡片实际内容对未入库指标返回 null/unknown。"
+  },
+  {
+    "answer_key": "1. 收录核查结论（据全库目录与边界说明卡 CARDA8C567A2AC5E）：全库 203 张卡片目录（含原有正式 TSV 97 条 TI001–TI097 及新增 13 张补充候选卡 S001–S013）中未收录 Kurosawa 的独立论文卡或电路结构卡。因此 Kurosawa 论文的采样率、SNDR、功耗、PDF 页码与图号在库内均为 null / unknown，严禁猜测或凭外部知识编造。\n2. 覆盖边界与基础概念替代入口（据 CARDA8C567A2AC5E《TI-ADC 校准入门与新增文献》）：导航卡明确说明当前仅检查了原 97 条正式总表与两批共 13 篇补充文献，并未对全部历史文献做穷尽排重；在“从哪里读起 → 1. 基础概念”中，库内实际收录并推荐的入门文献是《JSSC 2013 Razavi 交织ADC原理与时偏校准》（CARD21477F80215F，S013）与《OJSSCS 2025 Gu 交织时偏校准综述》（CARD6400F019583A，S006）。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "CARDA8F4C85018D6"
+    ],
+    "expected_paper_ids": [],
+    "qid": "Q09",
+    "question": "知识库中是否收录了 Kurosawa 关于 TI-ADC 通道失配分析的独立论文卡或结构卡，其采样率、SNDR 与页码图号在库内应填什么？根据专题导航《TI-ADC 校准入门与新增文献》，库内“基础概念”部分实际收录的是哪两篇文献，对文献覆盖范围有何明确边界说明？",
+    "recommended_tool": "search_research",
+    "search_hint": "TI-ADC 校准入门与新增文献",
+    "type": "lookup",
+    "why_important": "测试面对领域高频经典文献 Kurosawa（库内未建卡）时的零幻觉拒答编造能力，以及通过校准导航卡（CARDA8C567A2AC5E）准确定位全库收录边界与替代入门卡片的能力。"
+  },
+  {
+    "answer_key": "1. 基本参数与实测动态指标（据 CARD5FA24908DDBC、ST125）：A-SSCC 2025 Peizhe Li 等（TI025），28 nm CMOS，总采样率 800 MS/s（0.8 GS/s，2 路 × 400 MS/s），标称 13 bit（7b+7b 两级 SAR，1-bit 重叠）。Fig. 4（物理 PDF p. 280，65536 点 FFT、125× 抽取）实测：近 Nyquist（fin ≈ 345 MHz）下 RDA 开启时 SNDR = 64.69 dB、SFDR = 76.78 dB（RDA 关闭时为 58.36 dB / 73.90 dB）；低频（fin ≈ 47 MHz）下 RDA 开启时 SNDR = 65.04 dB、SFDR = 81.65 dB（关闭时 59.54 / 73.49 dB）。\n2. 级间增益与等效闭环增益公式：标称级间增益为 32×（两级反相器型 RA 开环增益 43 dB）；物理 PDF p. 279 的 Eq. (1) 定义 RDA 等效闭环增益为 A_ECL = A_CL × [1 + (2 · A_FVF · C_C · N_CN) / (255 · C_2TOT)]，其中 FVF 增益 A_FVF = 0.75，8 位取消电容 C_C = 165 fF，N_CN 为 0–255 十进制计数码，第二级总电容 C_2TOT = 400 fF（另 Fig. 1 给 CDAC1 = 2 pF、CDAC2 = 160 fF、CA = 40 fF）。\n3. 功耗与校准/Buffer 边界（Fig. 3、Fig. 5，物理 PDF p. 280）：报告 ADC 功耗 11.44 mW（clock 2.50 + stage1 2.33 + stage2 0.88 + reference 1.61 + RA 4.12 mW）；Fig. 3 将输入缓冲标为 “For test purpose”，正文未单列该项，故 11.44 mW 是否包含测试输入缓冲未明确（unknown）；交织通道间 offset/gain 数字校准明确在片外（off-chip），不计入 11.44 mW（时偏由自相关检测并由片上 clock de-skew 修正，但检测逻辑片内外位置未明确）。\n4. 页码与图号：A-SSCC 2025 原 PDF 物理 pp. 279–280（印刷 pp. 241–242），Eq. (1)–(2) 在物理 p. 279，Fig. 1–6 全在物理 p. 280。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI025",
+      "ST125"
+    ],
+    "expected_paper_ids": [
+      "TI025"
+    ],
+    "qid": "Q10",
+    "question": "A-SSCC 2025 采用快速数字放大（RDA）的 800 MS/s 13b 双通道流水线 SAR ADC（TI025）在近 Nyquist（345 MHz）下 RDA 开启与关闭时的实测 SNDR/SFDR 各是多少？其标称级间增益与 Eq.(1) 等效闭环增益公式及关键电容参数是什么？11.44 mW 功耗是否包含测试输入缓冲与片外通道校准？请写出原 PDF 物理/印刷页码与图式页码。",
+    "recommended_tool": "search_research",
+    "search_hint": "TI025 RDA 800MS/s 级间增益",
+    "type": "lookup",
+    "why_important": "综合考察对 TI025 论文卡与结构卡（ST125）中标称级间增益（32×）、Eq.(1) 等效闭环增益参数、RDA 开关实测对照、测试 Buffer 功耗“未明确（unknown）”与片外通道校准边界及物理/印刷页码的全面核验。"
+  },
+  {
+    "answer_key": "1. 全库单通道采样率最高的设计为 TI041（卡片 CARDEFCE747B05EB，Zandieh 等 JSSC 2019）：采用 55 nm SiGe BiCMOS 工艺，2 路反相 5-bit Flash 交织实现 128.0 GS/s 总采样率，单通道采样率高达 64 GS/s（作者界定的 ADC 功耗为 1250 mW，不含 65-GHz 时钟缓冲）。\n2. 限定为 CMOS/FinFET 工艺且总采样率 >= 50 GS/s 时，单通道采样率最高的设计为 TI081（卡片 CARD808AAC8430D8、ST181，Kim 等 A-SSCC 2026）：采用 16 nm FinFET 工艺，16 路层级电流积分采样 + VTC + 三级流水 TDC（末级 2-bit SAR）实现 128 GS/s 总采样率，单通道采样率为 8 GS/s（6 bit，整机实测功耗 1021 mW，63 GHz 输入 SNDR 25.9 dB）。相比之下，其余 >= 50 GS/s 的 CMOS/FinFET 设计均为 64 路交织，单通道采样率仅约 0.875–1.41 GS/s（如 TI052 90G/64=1.40625 GS/s、TI007 与 TI043 72G/64=1.125 GS/s、TI024 60G/64=0.9375 GS/s、TI012 56G/64=0.875 GS/s）。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "TI041",
+      "TI081",
+      "ST181"
+    ],
+    "expected_paper_ids": [
+      "TI041",
+      "TI081"
+    ],
+    "qid": "Q11",
+    "question": "在知识库已收录的全部完整 TI-ADC 芯片中，单通道采样率（总采样率除以交织子 ADC 通道数）最高的设计是哪一篇？若进一步限定为 CMOS/FinFET 工艺（排除 SiGe BiCMOS）且总采样率 >= 50 GS/s，单通道采样率最高的又是哪一篇？请给出两者的单通道采样率、工艺及实测功耗。",
+    "recommended_tool": "query_performance",
+    "search_hint": "单通道采样率 最高 128GS/s",
+    "type": "constraint",
+    "why_important": "检验检索系统能否基于总采样率与交织路数计算派生的“单通道采样率”并区分 SiGe BiCMOS 与 CMOS/FinFET 工艺；纯关键词检索只会按总采样率字面值匹配，容易混淆同为 128 GS/s 的 2 路 TI041 与 16 路 TI081，或误选 64 路超高速设计。"
+  },
+  {
+    "answer_key": "符合“28nm CMOS 工艺 + 标称分辨率 >= 12 bit + 实测总功耗 < 30 mW”硬约束的论文共 4 篇（按实测功耗升序）：\n1. TI028（卡片 CARD870FA2CEA639，Zhan 等 JSSC 2023）：28 nm CMOS，标称 12 bit（题名标 10-ENoB），1.0 GS/s Ring-Amp Pipelined TI-SAR（后端 4 路），实测总功耗 10.6 mW（ADC 核心 6.9 mW + 参考缓冲 3.7 mW），499.6 MHz 近 Nyquist 输入 SNDR 62.5 dB / SFDR 80.5 dB。\n2. TI025（卡片 CARD5FA24908DDBC，Li 等 A-SSCC 2025）：28 nm CMOS，标称 13 bit，800 MS/s（0.8 GS/s）2 路两级 Pipelined-SAR（采用 RDA 抑制级间增益误差），实测功耗 11.44 mW（片外数字通道失配校准未计入，测试输入缓冲是否计入未明确），345 MHz 输入 SNDR 64.69 dB / SFDR 76.78 dB。\n3. TI082（卡片 CARDF7CEE3B3F088，He 等 ISSCC 2024）：28 nm CMOS，标称 12 bit（OSR=4 前），1.6 GS/s（信号带宽 200 MHz）4 路交织 Pipe-SAR（共享连续残差积分放大器），实测整机功耗 12.5 mW（含集成输入缓冲），20 MHz 输入 SNDR 71.2 dB / SFDR 87.7 dB。\n4. TI048（卡片 CARD2EA1724FB67E，Venca 等 JSSC 2016）：28 nm CMOS，标称 12 bit，600 MS/s（0.6 GS/s）4 路 Subranging SAR-ΔΣ，实测总功耗 26.5 mW（17.5 mW ADC 本体 + 9 mW 片上输入缓冲），2 MHz 低频 SNDR 60.7 dB（高频去嵌 PLL 抖动后约 58 dB）。\n边界排除说明：同为 28 nm 低功耗高 SNDR 的 TI033（2.56 mW，SNDR 75.2 dB）卡片明确标注未确认标称位数（not verified nominal bits），TI094（1.5 mW，SNDR 68 dB）仅记录系统 11 ENOB 而无 >=12 bit 标称分辨率，故不计入。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI025",
+      "TI028",
+      "TI048",
+      "TI082"
+    ],
+    "expected_paper_ids": [
+      "TI025",
+      "TI028",
+      "TI048",
+      "TI082"
+    ],
+    "qid": "Q12",
+    "question": "在 28nm CMOS 工艺下，卡片明确记录标称分辨率 >= 12 bit 且芯片实测总功耗 < 30 mW 的 TI-ADC 论文有哪些？请完整列出其 TI 编号、采样率、标称位数、实测功耗及功耗包含边界。",
+    "recommended_tool": "query_performance",
+    "search_hint": "28nm 12bit 低功耗 TI-ADC",
+    "type": "constraint",
+    "why_important": "4 篇命中论文中有 3 篇（TI025、TI028、TI082）标题未出现“28nm”，其中 2 篇（TI028、TI082）标题甚至未写“12b”，纯关键词检索极易漏检 75% 的正确答案，能显著拉开 query_performance 结构化筛选与文本检索的差距。"
+  },
+  {
+    "answer_key": "符合“28nm CMOS 工艺 + 总采样率 >= 3 GS/s + 标称分辨率 >= 12 bit + 芯片实测功耗 < 200 mW”的论文共 4 篇：\n1. TI018（卡片 CARDE98A41ACEF8C，Yue Cao 等 A-SSCC 2026）：28 nm CMOS，标称 14 bit（四篇中标称分辨率最高），3.0 GS/s 四通道两级流水 SAR（PVT 自镜像偏置 ringamp），实测功耗 78.6 mW（含输入缓冲 35.1%，数字校准逻辑在片外），1499.1 MHz 近 Nyquist 输入 SNDR 63.5 dB / SFDR 83.4 dB。\n2. TI002（卡片 CARDA673FBDCD83C，Yue Cao 等 CICC 2026）：28 nm CMOS，标称 12 bit，4.0 GS/s（共享全速 T/H + 4 路 MDAC + 8 路后端 SAR），实测功耗 79.8 mW（含片上输入缓冲，后台位权/失调/增益校准算法在片外），1999.11 MHz 输入 SNDR 58.3 dB / SFDR 77.9 dB。\n3. TI086（卡片 CARD539FB4166A2E，Ramkaj 等 ISSCC 2019）：28 nm CMOS，标称 12 bit，5.0 GS/s 八路无源采样三级动态流水 SAR，实测功耗 158.6 mW（含时钟与校准模块，仅排除输出缓冲），2.4 GHz 输入 SNDR 58.5 dB / SFDR 65.4 dB。\n4. TI009（结构卡 ST015 及索引卡 CARD377DD45AB6F1，Yuefeng Cao 等 JSSC 2024）：28 nm CMOS，标称 12 bit，12.0 GS/s（四篇中采样率最高，4 路流水 + 4-bit SAR 末级，全局抖动注入时偏校准），实测芯片功耗 179.8 mW（不含片外数字校准），5.71 GHz 输入 SNDR 54.1 dB / SFDR 66 dBc。\n边界排除说明：28 nm 8 GS/s 的 TI088 为 10-bit DAC（11.2b URD / 12b 数字输出）且功耗 300 mW >= 200 mW；补充文献 S002（Linnhoff TMTT 2026，28nm 12b 6 GS/s）总功耗达 2500 mW，均超出功耗硬约束。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI002",
+      "ST015",
+      "TI018",
+      "TI086"
+    ],
+    "expected_paper_ids": [
+      "TI002",
+      "TI009",
+      "TI018",
+      "TI086"
+    ],
+    "qid": "Q13",
+    "question": "筛选出 28nm CMOS 工艺下同时满足“总采样率 >= 3 GS/s”“标称分辨率 >= 12 bit”且“芯片实测功耗 < 200 mW”的全部 TI-ADC 论文，并指出其中标称分辨率最高和总采样率最高的分别是哪一篇。",
+    "recommended_tool": "query_performance",
+    "search_hint": "28nm 12b 3GS/s 高速",
+    "type": "constraint",
+    "why_important": "检验高速高精度区间内工艺节点、采样率、标称位数与功耗上限的四维联合过滤能力；TI002、TI009、TI018 标题均不含“28nm”，且 TI009 详细功耗与工艺记录在结构卡 ST015 中，考验跨卡类型结构化聚合。"
+  },
+  {
+    "answer_key": "符合“28nm 工艺 + 总采样率 1–8 GS/s + 实测总功耗 < 50 mW + 含时间域量化”的实测论文共 5 篇，按架构域可分为两类：\n一、纯时间域量化架构（无电压域 SAR CDAC 主量化级，共 3 篇）：\n1. TI021（卡片 CARD2C7D3440D235，Zhong 等 ISSCC 2025）：28 nm CMOS，2.2 GS/s，2 路共享 Gated-CCRO 两步时间域 ADC，8.4 bit，芯片功耗 6.93 mW（校准引擎在片外），约 1.08 GHz 输入 SNDR 45.8 dB / SFDR 65.7 dB。\n2. TI036（卡片 CARDD83BCAD8B74F，Baert 等 JSSC 2020）：28 nm CMOS，5.0 GS/s，8 路 VCRO/VCO 时间域 ADC，7.2 ENOB（未标称固定位数），总功耗 22.7 mW（含模拟、片上数字非线性校准、时钟及共模偏置），Nyquist 2.5 GHz 输入 SNDR 45.2 dB / SFDR 57.1 dB。\n3. TI019（卡片 CARD59805272AAD6，Wei Zhang 等 A-SSCC 2026）：28 nm CMOS，6.4 GS/s，2 路 V2T-IS（电压转时间积分采样）时间域流水线 ADC，10 bit，总功耗 41.34 mW（含输入缓冲，时偏校准引擎在片外），3.199 GHz 输入 SNDR 48.2 dB / SFDR 65.8 dB。\n二、电压域 SAR + 时间域 V2T/VTC-TDC 混合架构（共 2 篇）：\n4. TI020（卡片 CARD8BAC50E9591A，Hou 等 A-SSCC 2026）：28 nm，1.23 GS/s，4 路 5-bit 粗 SAR + 共享 5-bit Gm-switching VTC/Flash-TDC 时间域细级，9.3 bit（10-bit 输出架构），总功耗 4.14 mW（粗 SAR 失配求值片外，VTC 失调一次片上校准），615.524 MHz 输入 SNDR 52.61 dB / SFDR 60.58 dB。\n5. TI010（卡片 CARD516AF5DDC147，Zhao 等 JSSC 2023）：28 nm，2.8 GS/s，2 路 5-bit/cycle 时间域量化 SAR（信号 CDAC + 两级可配置 V2T + 伪差分 Flash TDC），9 bit，芯片功耗 18.05 mW（数字后台校准功耗边界待核实），1.3812 GHz 输入 SNDR 51.79 dB / SFDR 72.36 dB。\n边界排除说明：同在 28nm、1–8 GS/s、<50 mW 区间的 TI028、TI031、TI035、TI037、TI045、TI082、TI083 等均为电压域量化，不含时间域 VTC/TDC/VCO/CCRO 量化环节；28nm 时间域的 TI003（12 GS/s，96.5 mW）与 TI001（40 GS/s）超出 1–8 GS/s 采样率约束。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI010",
+      "TI019",
+      "TI020",
+      "TI021",
+      "TI036"
+    ],
+    "expected_paper_ids": [
+      "TI010",
+      "TI019",
+      "TI020",
+      "TI021",
+      "TI036"
+    ],
+    "qid": "Q14",
+    "question": "在 28nm 工艺、总采样率介于 1 GS/s 至 8 GS/s（含端点）且芯片实测总功耗 < 50 mW 的 TI-ADC 中，筛选出所有采用时间域量化（含 V2T/VTC-TDC、Gated-CCRO、VCRO/VCO）的论文，并将它们准确区分为“纯时间域量化架构”与“电压域 SAR + 时间域量化混合架构”两类（需排除纯电压域 ADC）。",
+    "recommended_tool": "query_performance",
+    "search_hint": "28nm 时间域 VTC VCO ADC",
+    "type": "constraint",
+    "why_important": "同时检验工艺、采样率区间、功耗阈值及“电压域 vs 时间域”架构机理识别；时间域论文在命名上分散为 VCO、Gated-CCRO、V2T-IS、Gm-switching VTC 等不同术语，单一关键词无法召回全集。"
+  },
+  {
+    "answer_key": "在全库标称/目标采样率 >= 10 GS/s 的条目中，不具备“完整多路交织 ADC 硅片实测性能”的设计共有 3 篇，分属三种证据边界：\n1. 仅仿真无硅片实测（Simulation Only）——TI038（卡片 CARDA6674B7E3997、ST138，Qinghua Yu 等 IEEE ASID 2023）：65 nm CMOS，4 路 10 GS/s 7-bit 时间域 ADC（VTC + 7-bit SAR-TDC）。卡片明确标注 measurement_kind 为“simulation only, no verified silicon spectra”，文中 4.41 GHz 输入下 SNR 40.12 dB、SFDR 50.08 dB、ENOB 6.37 bit 均来自 Cadence Virtuoso 仿真，未报告实测功耗与硅片频谱。\n2. 完整交织系统未完成硅上实测——TI070（卡片 CARDF02A4497BDFF，Chu 等 JSSC 2010）：IBM 8HP SiGe BiCMOS，40 GS/s 目标架构（全速共享 S/H + 4 路 10 GS/s 二级 S/H 与 4-bit Flash）。仅完成前端 S/H 40 GS/s 及单通道 10 GS/s 测量（ENOB 约 3.5 bit），因 60 GHz 交织测试 DAC 在硅上未工作，完整四路交织系统未能完成硅上测量（整机 15 GS/s/channel ENOB 3.2 bit 为仿真结果，且未报告整机总功耗）。\n3. 仅独立采样前端芯片（无后端量化器）——TI005（卡片 CARD20FA78193436，Heel 等 JSSC 2025）：22 nm FDSOI，12.8 GS/s 四路欠采样前端（前端功耗 87 mW，30.2 GHz 输入实测 SNDR 40.9 dB / SFDR 49.6 dB）。原型仅含两级 T/H 与测试用模拟抽取器，不含完整后端 ADC 量化器，不能当作完整 ADC 参与功耗/FoM 排名。\n补充辨析：TI081（卡片 CARD808AAC8430D8）在 128 GS/s 下有完整硅片实测频谱与 1021 mW 实测功耗，仅文末提到的约 350 mW 为后端优化假设估算值，故 TI081 本身属于已实测完整 ADC。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI005",
+      "TI038",
+      "ST138",
+      "TI070"
+    ],
+    "expected_paper_ids": [
+      "TI005",
+      "TI038",
+      "TI070"
+    ],
+    "qid": "Q15",
+    "question": "对全库标称或目标总采样率 >= 10 GS/s 的论文做“实测 vs 仅仿真/非完整整机”证据筛查：哪些论文不能作为“已完成多路交织整机硅片实测的完整 ADC”参与性能排名（包括仅仿真、完整交织系统硅上未测通、或仅含采样前端不含后端量化器）？请列出其 TI 编号并说明各自的具体证据边界。",
+    "recommended_tool": "query_performance",
+    "search_hint": "仅仿真 simulation 前端 未实测",
+    "type": "constraint",
+    "why_important": "检验评测对象对“实测 vs 仅仿真/局部实测/仅前端”科研证据红线的识别能力，防止在 >=10 GS/s 高速榜单中把 TI038 仿真指标、TI070 未测通整机规格或 TI005 纯前端功耗误作完整芯片实测成绩。"
+  },
+  {
+    "answer_key": "在全库主工作点实测功耗 <= 2.0 mW 且实测 SNDR >= 55 dB 的条件下，排除 5-bit 低分辨率设计（TI062、TI065、TI075 的 SNDR 均低于 30 dB）后，符合条件的论文共 3 篇（按主工作点实测功耗从低到高排序）：\n1. TI049（卡片 CARDBE022066C2AA，Wan Kim 等 JSSC 2016）：实测功耗最低，65 nm CMOS，12 bit，10 MS/s 双路异步 SAR 辅助 TI-SAR（SATI-SAR）。0.6 V 下 ADC 核心（含时钟驱动）实测功耗仅 0.083 mW（83 µW；双模低抖动时钟发生器在 10 MS/s 下另耗 4 µW），Nyquist 输入实测 SNDR 64.3 dB / SFDR 83.8 dB（500 kHz 低频 SNDR 65.0 dB）。\n2. TI094（卡片 CARD33A0B3307695，van der Goes 等 JSSC 2014）：28 nm CMOS，系统有效位数 11 ENOB，80 MS/s 双路两级流水 SAR（积分型残差放大器），实测总功耗 1.5 mW（含片上参考发生器，无需外部元件），低输入频率实测 SNDR 68 dB。\n3. TI097（卡片 CARD50CD7F50F059，Verbruggen 等 ISSCC 2012）：40 nm CMOS，11 bit，250 MS/s 双路全动态两级流水 SAR，1.1 V 下芯片实测功耗 1.7 mW（外部提供参考源，比较器失调/放大器增益/位权及通道失配采用 PC Matlab 三步离线校准；另有 10 MS/s 低速模式功耗 70 µW），低频实测 SNDR 58.7 dB、Nyquist SNDR > 56 dB。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "TI049",
+      "TI094",
+      "TI097"
+    ],
+    "expected_paper_ids": [
+      "TI049",
+      "TI094",
+      "TI097"
+    ],
+    "qid": "Q16",
+    "question": "在知识库中筛选主工作点芯片实测功耗 <= 2.0 mW 且实测 SNDR >= 55 dB 的高精度极低功耗 TI-ADC（排除 5-bit 低分辨率 UWB/斜坡设计），按主工作点实测功耗从低到高排序，列出 TI 编号、工艺、采样率、SNDR 及功耗统计边界。",
+    "recommended_tool": "query_performance",
+    "search_hint": "功耗 1.5mW 1.7mW 12b SAR",
+    "type": "constraint",
+    "why_important": "功耗最低的 TI049（0.083 mW / 83 µW）在标题中完全未出现功耗数值，且需同时用 SNDR >= 55 dB 滤除同在 2 mW 以下的 TI062（0.47/1.6 mW）、TI065（0.8 mW）、TI075（1.2 mW）三篇 5-bit ADC，典型体现结构化数值查询优势。"
+  },
+  {
+    "answer_key": "符合“工艺节点 <= 16 nm + 标称分辨率 >= 12 bit + 总采样率 >= 3 GS/s”的论文共 5 篇：\n1. TI084（卡片 CARD1D004D37E7D4，Kumar 等 ISSCC 2023）：7 nm FinFET，12 bit，总采样率 24 GS/s（五篇中采样率最高，8 路前端 S/H × 10 = 80 路异步 SAR），实测功耗 750 mW（含层级采样器、时钟/参考与 14b 数字校准），7.24 GHz 输入 SNDR 46.5 dB / SFDR 76 dB。\n2. TI022（卡片 CARD72CDA0F8583A，Hsieh 等 ISSCC 2025）：4 nm FinFET，12 bit，16 GS/s（4 THA × 4 sub-ADC 分层 16 路流水 SAR），完整 ADC 实测功耗 570 mW（含片上 LDO、参考缓冲、时钟与数字校准），7.433 GHz 输入 SNDR 47 dB / SFDR 58 dBc（1.226 GHz 时 54 / 67 dB）。\n3. TI017（卡片 CARD57C7872BC90D，Haiyang Zhu 等 ISSCC 2026）：5 nm FinFET，12 bit，12 GS/s 双路交织流水 ADC + 集成宽带 RF VGA，总功耗 1700 mW（VGA 200 mW + 模拟 1300 mW + 数字与微处理器 200 mW），5.1/5.15 GHz 输入 SNDR 49 dB / SFDR 70 dBc。\n4. TI087（卡片 CARD22768D9074F7，Vaz 等 ISSCC 2017）：16 nm CMOS，13 bit，4 GS/s（RF 模式，2×4=8 路三级异步流水 SAR），实测功耗 513 mW（含输入缓冲 282 mW、ADC 核 142 mW、数字校准 89 mW），1.9 GHz 输入 SNDR 57.3 dB / SFDR 67.0 dB。\n5. TI032（卡片 CARD89A884BCE8C0，Hershberg 等 JSSC 2021）：16 nm CMOS，数字流水量化标称 13 bit（题名仅标 10-ENOB），4.0 GS/s 四路 Ringamp 流水 ADC，实测总功耗 75.0 mW（五篇中功耗最低，含 11.9 mW 输入缓冲与 2.4 mW 时钟缓冲），2 GHz Nyquist 输入 SNDR 61.9 dB / SFDR 75.2 dB。\n边界排除说明：16 nm FinFET 的 TI044 采样率仅 303 MS/s（< 3 GS/s）；16 nm FinFET 6.4 GS/s 的 TI026 未确认整机标称位数，故均排除。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI017",
+      "TI022",
+      "TI032",
+      "TI084",
+      "TI087"
+    ],
+    "expected_paper_ids": [
+      "TI017",
+      "TI022",
+      "TI032",
+      "TI084",
+      "TI087"
+    ],
+    "qid": "Q17",
+    "question": "在 16nm 及更先进 FinFET/CMOS 工艺节点（含 16nm、14nm、7nm、5nm、4nm）下，筛选出同时满足“标称分辨率 >= 12 bit”且“总采样率 >= 3 GS/s”的所有 TI-ADC 论文，并指出其中总采样率最高与实测功耗最低的设计分别是哪一篇。",
+    "recommended_tool": "query_performance",
+    "search_hint": "16nm 7nm 5nm 4nm 12b",
+    "type": "constraint",
+    "why_important": "5 篇目标论文中，TI032 标题写“10-ENOB”而将 13-bit 标称量化位数记在元数据/正文中，TI084 标题未写“7nm”，TI087 标题未写“16nm”，关键词检索难以跨多代工艺节点与隐含位数准确聚合。"
+  },
+  {
+    "answer_key": "符合“电压域 TI-SAR 架构 + 交织子 ADC 通道数 >= 64 + 总采样率 >= 10 GS/s + 芯片实测总功耗 < 300 mW”的论文共 3 篇：\n1. TI043（卡片 CARD34DA15E0AB0B，Kull 等 JSSC 2018）：14 nm FinFET，64 路（16 路直接采样 × 4 路异步 SAR），8 bit，在 72 GS/s 下实测功耗 235 mW（36.1 GHz 输入 SNDR 30.4 dB），在 48 GS/s 下实测功耗 97 mW（24.1 GHz 输入 SNDR 34.4 dB），均低于 300 mW。\n2. TI024（卡片 CARD116006592DCD，Nani 等 JSSC 2025）：5 nm 工艺，64 路（8 路 TH × 8 路 Partial Loop-Unrolled SAR），7 bit，60 GS/s 下 ADC+VGA 实测总功耗 109.3 mW（含 AFE、校准及辅助电路，VGA 不可旁路），32 GHz 输入 SNDR 35.2 dB。\n3. TI056（卡片 CARD6C6680EBA3DF，Tabasy 等 JSSC 2014）：65 nm CMOS，64 路（每路 156.25 MS/s）CDAC 嵌入式 2-tap FFE / 1-tap DFE 的 6-bit TI-SAR，10 GS/s 下实测功耗 79.1 mW（含前端 T/H、参考/共模缓冲与时钟相位生成）。\n关键易错排除说明：\n- TI052（Kull 2016，卡片 CARD0CB37EBF2599）包含两颗独立芯片：其中 64 路 8-bit @ 90 GS/s 芯片实测功耗高达 667 mW（>= 300 mW），而 110 mW 对应的是另一颗 32 路 6-bit @ 36 GS/s 芯片（通道数 32 < 64），绝不能将两颗不同芯片的通道数与功耗混拼；\n- 其余 >= 64 路且 >= 10 GS/s 的 TI-SAR 芯片功耗均超出 300 mW：TI084（80 路 24 GS/s，750 mW）、TI012（64 路 56 GS/s，702 mW）、TI007（64 路 72 GS/s，393.6 mW）；TI067 与 TI095 总采样率均低于 10 GS/s。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI024",
+      "TI043",
+      "TI056"
+    ],
+    "expected_paper_ids": [
+      "TI024",
+      "TI043",
+      "TI056"
+    ],
+    "qid": "Q18",
+    "question": "在含 SAR 子级的电压域 TI-SAR 架构中，筛选出同时满足“子 ADC 交织通道数 >= 64”“总采样率 >= 10 GS/s”且“芯片实测总功耗 < 300 mW”的全部论文，列出其 TI 编号、通道组织、采样率与实测功耗（注意区分同篇论文内不同独立芯片原型的参数，严禁跨芯片拼凑）。",
+    "recommended_tool": "query_performance",
+    "search_hint": "64-way TI-SAR 功耗 10GS/s",
+    "type": "constraint",
+    "why_important": "不仅检验通道数、采样率、功耗与电压域 TI-SAR 四重硬约束，还专门针对 TI052 单篇双芯片（32路/110mW vs 64路/667mW）设置防拼凑陷阱，考验结构化参数绑定精度。"
+  },
+  {
+    "answer_key": "满足“完整双通道交织（channels = 2）+ 总采样率 >= 5 GS/s + 芯片实测总功耗 < 100 mW”的论文恰好有 2 篇，分别代表电压域与时间域两条技术路线：\n1. 电压域代表——TI008（卡片 CARD2316B2BA6D90，Yunsong Tao 等 ISSCC 2025）：28 nm CMOS，双通道电压域流水线 ADC（每通道 10 个 1-bit 级，差分采样同时完成近似被动放大、量化与余量传递并行，并利用源跟随器共模实现空闲级自动功率门控）。总采样率 10 GS/s（单通道采样率 5 GS/s），标称 8 bit，实测总功耗 21.9 mW（含输入缓冲；级间增益一次前台校准，TI 失调/增益/时偏后台校准的数字计算功耗边界未单列），4.84 GHz 输入实测 SNDR/SFDR = 41.7/55.3 dB。\n2. 时间域代表——TI019（卡片 CARD59805272AAD6，Wei Zhang 等 A-SSCC 2026）：28 nm CMOS，双通道时间域 V2T-IS（电压转时间积分采样）流水线 ADC（3b+3b+4b 级间分配、1b 级间冗余、约 6× 电压增益与 4× 级间时间增益）。总采样率 6.4 GS/s（单通道采样率 3.2 GS/s），标称 10 bit，实测总功耗 41.34 mW（含 10.80 mW 输入缓冲；时偏校准引擎明确在片外，不计入芯片功耗），3.199 GHz 近 Nyquist 输入实测 SNDR/SFDR = 48.2/65.8 dB。\n边界排除说明：其余 >= 5 GS/s 的完整双通道设计功耗均远超 100 mW（TI041 128 GS/s 功耗 1250 mW，TI017 12 GS/s 功耗 1700 mW）；TI026（6.4 GS/s，240 mW）仅首级 sub-ADC-DAC 两路交织且功耗超标；TI089（5 GS/s，150 mW）为前端 2 路 MDAC + 后端 8 路 SAR 混合交织且功耗超标。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "TI008",
+      "TI019"
+    ],
+    "expected_paper_ids": [
+      "TI008",
+      "TI019"
+    ],
+    "qid": "Q19",
+    "question": "在完整双通道交织（channels = 2）的 TI-ADC 中，筛选出“总采样率 >= 5 GS/s”且“芯片实测总功耗 < 100 mW”的全部论文，并对比命中设计在量化域（电压域 vs 时间域）、单通道采样率、分辨率及校准功耗边界上的差异。",
+    "recommended_tool": "query_performance",
+    "search_hint": "2-way pipeline 10GS/s 6.4GS/s",
+    "type": "constraint",
+    "why_important": "通过“双通道 + >=5 GS/s + <100 mW”硬约束精准锁定同为 28nm 的电压域流水线（TI008）与时间域 V2T-IS 流水线（TI019），同时排除了局部两路交织（TI026）及高功耗双路芯片（TI017、TI041）。"
+  },
+  {
+    "answer_key": "结论：当前知识库中**不存在（0 篇命中）**同时满足“总采样率 >= 30 GS/s”“标称分辨率 >= 12 bit”且“芯片实测总功耗 < 500 mW”的 TI-ADC（即便放宽 500 mW 功耗限制，“总采样率 >= 30 GS/s”与“标称分辨率 >= 12 bit”的交集在库内仍为空集）。\n卡片出处与双侧帕累托边界依据（参见全库速查卡 CARD377DD45AB6F1 及两端极值论文卡）：\n1. 高分辨率侧采样率上限：库内标称分辨率 >= 12 bit 的设计中，最高总采样率为 **24 GS/s**，即 TI084（卡片 CARD1D004D37E7D4，7 nm FinFET，12 bit，80 路异步 SAR，实测功耗 750 mW，7.24 GHz 输入 SNDR 46.5 dB），其次为 TI022（16 GS/s，12 bit，4 nm FinFET，570 mW），均未达到 30 GS/s；\n2. 超高速侧标称位数上限：库内总采样率 >= 30 GS/s 的设计中，最高标称分辨率仅为 **9 bit**，即 TI007（卡片 CARD2EAB1B868D31，16 nm FinFET，72 GS/s，64 路 TI Pipeline-SAR，实测功耗 393.6 mW），其余 >= 30 GS/s 设计（如 TI041 5b、TI081 6b、TI052 6b/8b、TI043 8b、TI024 7b、TI012 8b、TI001 8b、TI070 4b、TI029 7b）均为 4–8 bit，均未达到 12 bit。\n因此必须明确判定为库内无此设计，严禁弛豫任一硬约束条件强行凑数。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "CARDB33E1BED0636",
+      "TI084",
+      "TI007"
+    ],
+    "expected_paper_ids": [],
+    "qid": "Q20",
+    "question": "在当前 TI-ADC 知识库中，筛选同时满足“总采样率 >= 30 GS/s”“标称分辨率 >= 12 bit”且“硅片实测总功耗 < 500 mW”的论文。若库内无同时满足上述硬约束的设计，请明确判定无命中，并结合卡片给出库内“>= 12 bit 最高采样率上限”与“>= 30 GS/s 最高标称位数上限”各自的实测边界设计。",
+    "recommended_tool": "query_performance",
+    "search_hint": "30GS/s 12bit 500mW TI-ADC",
+    "type": "constraint",
+    "why_important": "检验系统在超高速与高分辨率帕累托禁区上的硬约束拒答能力：纯关键词检索会返回部分词命中的 TI084（24GS/s 12b）或 TI007（72GS/s 9b），缺乏结构化约束校验的模型容易忽略阈值差距而误答有命中。"
+  },
+  {
+    "answer_key": "1. 栅极自举加速路径差异：\n- TI007（ST001，16 nm FinFET，72 GS/s）采用全拆分（fully split）双路径自举结构，将主采样开关 MSW 留在主控制环，其余控制器件移至复制的辅助电平转换路径以减轻 VBST 关键节点寄生负载；同时将总自举电容拆分为 CB1=284 fF 与 CB2=200 fF（合计 484 fF，与常规 CB=484 fF 面积预算相同），可独立抬高 MSW 栅驱动以降低 RON，并配合 M4A/M4B 加速开启。\n- TI029（ST129，22 nm FinFET，38 GS/s）针对首级 25% 低占空比采样（减少同时导通支路以将 7-bit 建立所需二级缓冲带宽从 50% 占空比的约 15 GHz 放宽至约 9 GHz，但缩短了启动窗口）的速度矛盾，改由时钟相位 φ 直接驱动低阈值管 MN1 栅极传递自举电压至主开关 MNSW，并在进入跟踪相时由 MN5 快速拉高栅节点（注：MP1/MP2 的 N 阱负载仍会造成电容分压，实际栅压不能假设为理想 VDD）。\n2. 保持期馈通（Hold-phase feedthrough）抑制对比：\n- TI007 采用常关（normally-off）dummy booster 在保持期拉低交叉耦合开关栅极抵消馈通，且 dummy 不带两只自举电容。\n- TI029 采用相反输入极性的 dummy switch 配合栅极接地网络（gate-grounding network），匹配主开关 MNSW 的栅极阻抗（Nyquist 输入 T/H 仿真将保持期馈通从 1.7 mVppd 降至 36 µVppd）。\n3. 证据与关系边界：两文给出的开关性能提升（如 TI007 JSSC 版后仿 SFDR 改善约 6–10 dB、ISSCC 版 VBST 上升/下降快约 1.5×/1.2×；TI029 在 4.75 GHz T/H 后仿 20/30 GHz 输入下 ENOB 改善约 0.75/1.1 bit）均属电路/版图后仿真而非独立硅测；两者仅为高速自举开关的技术对照，无已证实的直接引用或演化继承关系。\n依据卡片：ST001、ST129、CARD2EAB1B868D31、CARD1CB43F56A182。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "ST001",
+      "ST129",
+      "TI007",
+      "TI029"
+    ],
+    "expected_paper_ids": [
+      "TI007",
+      "TI029"
+    ],
+    "qid": "Q21",
+    "question": "对比 TI007 的 72 GS/s 双路径自举采样开关（ST001）与 TI029 的 38 GS/s 低占空比加速自举采样开关（ST129）：二者在栅极开启加速机制、自举电容/寄生处理以及保持期馈通抑制电路上有何核心差异？各自报告的性能改善指标受哪些验证边界限制？",
+    "recommended_tool": "search_research",
+    "search_hint": "双路径自举开关 低占空比自举开关 TI007 TI029",
+    "type": "comparison",
+    "why_important": "考察超高速 TI-ADC 采样开关在极短跟踪窗口下的两种代表性电路拓扑权衡（控制路径全拆分 vs 低占空比启动加速与栅极阻抗匹配），并检验对后仿真指标与整芯片实测边界的严格区分能力。"
+  },
+  {
+    "answer_key": "1. 前端采样与信号传递拓扑差异：\n- TI003（ST005 / CARD8BFD891AFDDD，28 nm，12 GS/s）采用层级共享交织器（HSI），由单一公共首级采样点（C1≈40 fF）在 Φ1 采样锁存高频信号，Φ2 被动电荷共享给 4 个较慢分支，Φ3 由子缓冲（差分双倍采样 D2S）建立并驱动 4 路 3 GS/s 时间域子 ADC（架构时序上限可将子缓冲建立时间延展至基准 t0 的 7 倍）；被动共享引入约 0.67 幅度衰减，再由有效增益约 1.65 的 D2S 恢复幅度（均为近似值，不可当作精确系统增益）。\n- TI007（ST003 / CARD2EAB1B868D31，16 nm FinFET，72 GS/s）采用 M–N–K=2–8–4 两级层级交织采样：片上 T-coil 后由 2 个线性化输入缓冲各驱动 8 路首级自举 T/H 与子缓冲（共 16 路独立首级采样，track 时间约 27.78 ps），每路子缓冲再分时驱动 4 个 1.125 GS/s 两级流水线 SAR 子 ADC（共 64 路），组内时钟非重叠以减轻回踢与串扰。\n2. 通道失配来源与校准依赖对比：\n- TI003 因共用单一首级高速采样点，抑制了多首级采样器独立响应引发的相对时偏与频响失配，作者主张测试条件下无需时偏和带宽失配校准（仅做单路 offset/级间增益/MSB 位权前台校准与剩余 TI offset/gain 后台校准）。\n- TI007 存在 2 路输入缓冲与 16 路首级采样支路及布线带来的时偏与频率相关带宽失配；其时偏经片外估计后调节片上延时线，而频率相关的带宽失配无法仅靠静态时偏调节消除（原型未做带宽失配校准）。\n3. 频谱应用边界：TI003 属带通欠采样（33.001 GHz 输入测得 36.2 dB SNDR / 43.0 dB SFDR，整机 96.5 mW，1875× 抽取），必须依赖前级滤波与频谱折叠规划防混叠，不能恢复任意 0–40 GHz 全宽带信号；TI007 面向第一奈奎斯特区宽带采样（20.4785 GHz 输入 41.9/55.3 dB、35.6704 GHz 输入 37.0/49.3 dB，整机 393.6 mW，2295× 抽取），二者不可直接以单一 FoM 排名。\n依据卡片：ST005、ST003、CARD8BFD891AFDDD、CARD2EAB1B868D31。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "ST005",
+      "ST003",
+      "TI003",
+      "TI007"
+    ],
+    "expected_paper_ids": [
+      "TI003",
+      "TI007"
+    ],
+    "qid": "Q22",
+    "question": "比较 TI003 的 12 GS/s 层级共享欠采样前端（ST005）与 TI007 的 72 GS/s 层级交织采样前端（ST003）在首级采样组织、幅度/建立时间折中、时偏与带宽失配校准需求以及奈奎斯特频带适用边界上的异同。",
+    "recommended_tool": "search_research",
+    "search_hint": "层级共享欠采样 层级交织采样 TI003 TI007",
+    "type": "comparison",
+    "why_important": "检验对宽带 TI-ADC 输入前端两条核心路线（公共采样电荷共享欠采样 vs 多缓冲多支路分层交织过/奈奎斯特采样）在失配机理、校准免除条件与混叠频率规划边界上的综合理解。"
+  },
+  {
+    "answer_key": "1. 时偏检测机制与辅助模拟硬件开销对比：\n- TI004（ST007，JSSC 2025 Gu，卡片工艺标注为待核实/unknown）无需额外参考 ADC 或模拟斜率检测支路，直接计算相邻子通道间的相关统计量并以均值构造参考；在小时偏与平稳统计假设下相关差近似正比于 R'(Ts) 与相对时偏，硬件采用平均绝对差（MAD）简化运算，根据误差符号控制可变延时线（VDL）。\n- TI039（ST008 / CARD8AB168BDC867，JSSC 2019 Zhou，65 nm，4 路 1 GS/s 12-bit）需额外部署随机采样参考 ADC（采样电容约 30 fF，通过随机跳频采样将周期性输入加载与回踢离散杂散打散）及模拟 RC 高通滤波器（HPF）路径；在输入频率低于 HPF 极点的近似区内用 HPF 输出近似 RC·dVin/dt 并经比较器提取斜率符号，结合参考通道与目标通道的数字误差累积控制片上 DCDL。\n2. 输入激励约束与非理想瓶颈对比：\n- TI004 省去了参考通道的输入电容加载与线性度限制，但在直流（DC）及部分特定不可观测频点下会失效，且收敛受信号统计分布、有限样本量、噪声与延迟量化制约。\n- TI039 不依赖相邻通道自相关平稳性，但受 HPF 截止频率近似范围、小斜率区、斜率比较器失调及噪声影响；同时随机跳频仅改变干扰谱形而非消除干扰能量，参考 ADC 自身的线性度（文中因版图错误限制了后台模式低频 SFDR）也会制约校准上限。\n3. 片内外实现边界：两方案均将可变/数控延时单元（VDL/DCDL）集成在片上，但实验验证中数字校准计算均在片外完成（TI004 在 499 MHz 输入、95× 抽取下 SNDR 由 49.5 dB 升至 59.3 dB、SFDR 由 50.5 dB 升至 78.8 dB，数字计算片外并另给综合估算；TI039 芯片核心 31.5 mW 含参考 ADC、HPF 与九个片上参考缓冲，校准运算与码字更新在桌面 PC 上通过扫描链执行）。\n依据卡片：ST007、ST008、CARD8AB168BDC867、CARDDABE3514C05D。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "ST007",
+      "ST008",
+      "TI039",
+      "CARDD8E109743412"
+    ],
+    "expected_paper_ids": [
+      "TI004",
+      "TI039"
+    ],
+    "qid": "Q23",
+    "question": "对比无参考通道的相邻自相关交织时偏校准（TI004，ST007）与基于模拟 HPF 斜率检测加随机参考 ADC 的时偏校准（TI039，ST008）：二者在时偏误差提取原理、额外模拟前端开销、不可观测或受限输入条件以及片内外硬件分工上有何不同？",
+    "recommended_tool": "search_research",
+    "search_hint": "相邻自相关 HPF斜率检测 随机参考ADC 时偏校准",
+    "type": "comparison",
+    "why_important": "覆盖 TI-ADC 后台时偏校准中最核心的“统计自相关无参考”与“辅助参考通道+斜率提取”两大范式对比，考察输入不可观测频点、参考加载杂散及片外数字计算口径的辨析。"
+  },
+  {
+    "answer_key": "1. 级间余量传递与放大/积分电路机制对比：\n- TI082（ST182 / CARDF7CEE3B3F088，28 nm，4 路交织 1.6 GS/s，OSR=4，200 MHz BW）：在 4 路 6-bit 首级 SAR 与 4 路 8-bit 二级 SAR 之间采用单一共享的连续工作环形放大器余量积分器（shared continuous ring-amp residue integrator）；通过飞跨电容乒乓偏置（flying-capacitor ping-pong bias）改造 ringamp，使其在连续积分期间无需复位耦合偏置或断开/重连反馈电容 Cf，消除了传统共享余量放大器的通道间记忆效应与串扰，后接数字微分（1−z⁻¹）构成一阶噪声整形，积分器输出摆幅边界由反馈比较器控制。\n- TI087（ST187 / CARD22768D9074F7，16 nm，4 GS/s RF 模式含 2×4=8 个 500 MS/s 切片，13-bit）：每个切片由三级 5-bit 异步 SAR 与两级开环折叠共源共栅动态残差积分器组成；通过级间异步 READY 握手信号仅在后级就绪后复位并启动残差积分，使积分时序随工艺与采样率自适应跟踪，并可用受控延时校准积分时间。\n- TI085（ST185 / CARD3BF24C525652，22 nm FDSOI，2 路交织 640 MS/s，OSR=4，80 MHz BW）：完全省去有源运放/余量放大器，采用双通道共享细级 SAR 以恢复交织噪声整形的残差相位因果性，利用背靠背残差采样电容在两通道间做乒乓跨通道残差转移与串联无源电容求和，理想电容比下实现 NTF=(1−0.5z⁻¹)/(1+0.5z⁻¹)。\n2. 功耗开销与校准需求权衡：\n- TI082 整机实测功耗 12.5 mW@1 V（fin=20 MHz 测得 71.2 dB SNDR / 87.7 dB SFDR），需用 dithering 后台修正积分器增益/损耗，CDAC 失配与比较器失调做前台校准（借助 OSR=4 使交织杂散落于带外而免做时偏校准）。\n- TI087 支持奈奎斯特宽带 4 GS/s 高速转换（fin=1.9 GHz 测得 57.3 dB SNDR / 67.0 dB SFDR），但开环动态积分器对增益与温漂敏感，需前台电容/比较器/增益校准配合后台增益与失调漂移校准，整机功耗 513 mW（含输入缓冲 282 mW、ADC 核心 142 mW、数字校准 89 mW）。\n- TI085 因无有源残差放大器实现极低功耗，0.87 V 下整机实测仅 2.56 mW（fin=12 MHz 测得 66.32 dB SNDR），但无源电荷共享无有源增益且依赖过采样（OSR=4，160 MHz 交织杂散位于 80 MHz 信号带外靠数字滤波滤除）。\n依据卡片：ST182、CARDF7CEE3B3F088、ST187、CARD22768D9074F7、ST185、CARD3BF24C525652。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "ST182",
+      "TI082",
+      "ST187",
+      "TI087",
+      "ST185",
+      "TI085"
+    ],
+    "expected_paper_ids": [
+      "TI082",
+      "TI085",
+      "TI087"
+    ],
+    "qid": "Q24",
+    "question": "在交织流水线/噪声整形 SAR ADC 的级间余量处理中，对比 TI082 的共享连续 Ringamp 余量积分器（ST182）、TI087 的异步握手开环动态残差积分器（ST187）与 TI085 的无源跨通道残差转移求和（ST185）：三者如何分别解决级间增益/积分建立与通道复用问题？在功耗与校准依赖上有何典型权衡？",
+    "recommended_tool": "search_research",
+    "search_hint": "ring-amp residue 动态残差积分器 被动跨通道残差转移",
+    "type": "comparison",
+    "why_important": "直接检验对高精度 TI Pipeline-SAR / NS-SAR 三大主流级间余量传递电路（闭环/反馈连续 Ringamp、开环动态积分器、无运放被动电容转移）的工作机理、校准代价与带宽/过采样边界的横向对比能力。"
+  },
+  {
+    "answer_key": "1. 交织层级与第一级采样前端对比：\n- TI043（Kull 2018，14 nm FinFET，24–72 GS/s 8-bit）采用 16×4=64 路层级结构：首级由 16 个独立 NMOS 直接采样开关（1/8 占空比下降沿定采样时刻）配馈通补偿及 PMOS 源跟随器组成，每个源跟随器驱动 4 路带二次自举采样的异步 8-bit SAR。\n- TI047（Frans 2017，16 nm FinFET，28 GS/s 8-bit，面向 56 Gb/s PAM4 接收机）采用 4×8=32 路层级结构：首级为四相 7 GHz（约 40% 占空比）S/H，每两相共享一个输入缓冲器且相邻相位须严格非重叠以防电荷共享，每相再驱动 8 路 875 MHz 顶板采样异步 8-bit SAR（采用 7-bit 有效 CDAC、127 个约 0.4 fF 单位电容）。\n2. 子 SAR 比较器配置取舍（空间换速度 vs 硬件复用）：\n- TI043 每路 SAR 配置 8 个独立比较器异步串行顺序触发，消除了单比较器连续位判决间的复位时间惩罚（reset penalty），并在转换末尾触发开关电容失调校准，但代价是增大了 CDAC 上的比较器寄生负载与面积。\n- TI047 每路 SAR 仅使用 1 套前置放大器（preamp 配 dummy NMOS 抑制回踢）加 StrongArm 锁存比较器循环完成多次位判决，CDAC 寄生较小，但受限于 preamp 复位清除记忆效应与建立时间。\n3. 片上模拟时偏微调电路与校准执行边界：\n- TI043（ST244）通过 pass-gate 选出脉冲后，在时钟节点接入 5-bit 二进制加权电容阵列 Cskew（16×/8×/4×/2×/1×）调节反相器过阈值延迟（设计步进 10–20 fs）；校准参数由片外启动阶段用低频/高频正弦输入求解。\n- TI047（ST247）用 8-bit R-2R DAC（输出阻抗约 4 kΩ，配 C2≈3 pF 去噪旁路电容）输出 Vctrl 控制 NMOS 管 M1 对 C1≈60 fF 的充放电电流，调节 7 GHz 时钟反相器间 RC 延迟（设计目标步进 <100 fs，PVT 仿真含失配范围约 ±3.7 ps）；实测中由片外 FPGA 读取缓存并结合 PAM4 PRBS31 数据计算校准与均衡系数。二者均非完全片上闭环自适应后台求解，且实测功耗（TI043 在 72 GS/s 下 235 mW vs TI047 ADC 含时钟 280 mW）因采样率、供电与摆幅口径不同不可直接作能效排名。\n依据卡片：CARD13426B7B142B、ST143、ST244、CARD34DA15E0AB0B、ST147、ST247、CARD69364D7513C9。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "CARDC4D95E69C23E",
+      "ST143",
+      "ST244",
+      "TI043",
+      "ST147",
+      "ST247",
+      "TI047"
+    ],
+    "expected_paper_ids": [
+      "TI043",
+      "TI047"
+    ],
+    "qid": "Q25",
+    "question": "对比两款经典超高速 FinFET TI-SAR 设计——TI043（Kull 2018，24–72 GS/s）与 TI047（Frans 2017，28 GS/s）：二者在两级交织配比、子 SAR 比较器数量取舍、片上模拟时钟时偏微调电路（ST244 vs ST247）以及校准系数求解位置上有何本质差异？",
+    "recommended_tool": "search_research",
+    "search_hint": "TI043 TI047 高速TI-SAR Cskew R2R",
+    "type": "comparison",
+    "why_important": "涵盖超高速 TI-SAR 从顶层交织配比、比较器空间换速度策略到底层飞秒级模拟时偏调节器（二进制电容负载 vs R-2R 电流控 RC）的全链路电路对比，并考察片上可调硬件与片外校准求解的边界区分。"
+  },
+  {
+    "answer_key": "1. 互质通道架构组织方式对比：\n- TI035（ST009 / CARD60EDF4CD585C，28 nm，1.6 GS/s 10-bit）采用全量程拆分交织（split TI-SAR），将 ADC 拆为两组具有相同总采样率、通道数互素的独立交织阵列（7 路与 8 路，并非合并为 15 倍总速率）；每个采样时刻两组各有一路同时采样并做输出平均，既利用周期性重合时刻互作参考，又避免了传统单一参考 ADC 间歇接入造成的瞬时输入负载跳变。\n- TI031（ST131 / CARDBE0F52A3A98C，28 nm，2.2 GS/s 10-bit）采用粗细两级子量程（sub-ranging）互质配对架构，由 5 路 2.5-bit 粗量化 SAR（C-ADC）与 18 路 7.5-bit 细量化 SAR（F-ADC）构成；利用 5 与 18 互质使每经 90 个样本全部粗细通道轮流配对相遇一次，固定以 C-ADC1 作为统一时间基准对齐全部 18 路 F-ADC。\n2. 时偏误差提取与修正域（数字输出补偿 vs 模拟时钟调相）对比：\n- TI035 计算同一采样时刻 7 路组与 8 路组的数字输出差，采用数字 FIR 微分器估计输入导数并结合 LMS 更新参数，直接在数字域修正输出样本（不采用 DCDL/VCDL 调物理采样时钟）。\n- TI031 无需全精度数字减法与 FIR 微分器，直接利用 F-ADC 末端冗余判决位（DF[7] 与 DF[8] 的符号关系暴露粗细两路采样偏差）配合数字斜率符号执行 sign-sign LMS，经 7-bit 计数器抗噪累积后更新 10-bit 延迟码，通过 10-bit RDAC 控制片上 VCDL 在模拟域微调 F-ADC 采样沿（设计步进约 40 fs、范围约 6 ps）。\n3. 片上集成度与功耗边界对比：\n- TI035 实测 ADC 核心功耗 12.2 mW（近 Nyquist 54.2 dB SNDR / 67.1 dB SFDR），但其数字失配与时偏校准在片外执行；TI031 则实现了全片上（fully on-chip）后台时偏与斜率校准引擎，总功耗 18.2 mW（1 GHz 输入校准后 44.9 dB SNDR / 52.6 dB SFDR，频谱推算残余时偏约 113 fs），其中片上校准引擎约占总功耗的 4.5%。\n依据卡片：ST009、CARD60EDF4CD585C、ST131、CARDBE0F52A3A98C。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "ST009",
+      "TI035",
+      "ST131",
+      "TI031"
+    ],
+    "expected_paper_ids": [
+      "TI031",
+      "TI035"
+    ],
+    "qid": "Q26",
+    "question": "TI035（7与8路拆分交织，ST009）与 TI031（5粗+18细互质子量程交织，ST131）均利用“互素/互质通道数”免除了独立高速参考 ADC，请对比二者在通道配对架构、时偏检测信号提取、误差修正域（数字域 vs 模拟域）以及片上校准集成边界上的差异。",
+    "recommended_tool": "search_research",
+    "search_hint": "7与8路拆分 Relative-Prime 互质 时偏校准",
+    "type": "comparison",
+    "why_important": "针对同一核心数学思想（互素通道轮流相遇免独立参考 ADC）衍生出的两种截然不同的电路与校准工程实现（双阵列拆分数字 FIR 补偿 vs 粗细子量程冗余位检测驱动模拟 VCDL 全片上校准）进行深度辨析。"
+  },
+  {
+    "answer_key": "1. 噪声整形环路拓扑与跨通道耦合机制对比：\n- TI040（ST140 / CARD8B066702CC7F，40 nm，4 路交织 400 MS/s，OSR=4，50 MHz BW）采用跨通道中途误差反馈（midway error-feedback, EF）结构，利用四路 SAR 位循环逻辑相位的天然交织错位，将中途量化残差采样电容通过共享模拟总线（analog bus）反馈至后续通道，形成四阶噪声整形（论文示例反馈项为 −0.0625z⁻⁴、0.5z⁻³、−1.5z⁻²、2z⁻¹）。\n- TI034（ST134 / CARDB8CE732FC23C，40 nm，3 路交织 400 MS/s，OSR=4，50 MHz BW）采用级联积分前馈（CIFF）结构，三路通道共享开关电容 IIR 积分电容（Cint1/Cint2），在 15 相时序控制下通过 φns1/φns2 电荷共享完成被动残差积分与跨通道传递。\n2. 有源求和前放 vs 全动态加权比较器及功耗对比：\n- TI040 依赖有源低增益多输入差分求和前置放大器（summing preamp）合并残差与当前 CDAC 信号并减轻比较器回踢，模拟静态/前放功耗占比较高：1 V 供电下整机总功耗 13 mW，其中仅 preamp 即消耗 5.9 mW（另有数字 4.0 mW、参考 1.9 mW、其他模拟 1.2 mW）。\n- TI034 省去静态求和放大器，将被动 SC IIR 积分残差直接馈入带多组差分输入路径（相对权重标注约 1×、3×、12×）的动态求和比较器（Comp1/Comp2 依逻辑相位交替判决），实现全动态运行：同在 400 MS/s、50 MHz 带宽（OSR=4）下，整机总功耗降至 8.5 mW@1.1 V（含比较器与自举模拟 3.3 mW、CDAC 1.0 mW、时钟 0.3 mW、数字 3.9 mW）。\n3. 实测边界与原文核验细节：在 400 MS/s、OSR=4（50 MHz BW）下，TI040 开启 NS+线性度增强测得 70.4 dB SNDR / 88.0 dB SFDR（仅开 NS 为 62.8/64.4 dB；且原图 Fig. 19 绘出 C1–C5 五只电容与正文“四个残差采样电容 C1–C4”存在未决图文冲突）；TI034 在 fin=6.24 MHz 下测得 69.1 dB SNDR / 81 dB SFDR（其 OSR=6、33.3 MHz BW 下的 73.7 dB SNDR 属不同配置，不可混同）。\n依据卡片：ST140、CARD8B066702CC7F、ST134、CARDB8CE732FC23C。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "ST140",
+      "TI040",
+      "ST134",
+      "TI034"
+    ],
+    "expected_paper_ids": [
+      "TI034",
+      "TI040"
+    ],
+    "qid": "Q27",
+    "question": "同样采用 40 nm CMOS 工艺并在 400 MS/s、OSR=4（50 MHz 带宽）下工作的两款交织噪声整形 SAR ADC——TI040（ST140）与 TI034（ST134），二者在噪声整形反馈结构（EF vs CIFF）、残差求和电路的有源/全动态实现以及功耗分项构成上有何关键区别？",
+    "recommended_tool": "search_research",
+    "search_hint": "TI040 TI034 NS-SAR midway CIFF",
+    "type": "comparison",
+    "why_important": "在完全一致的工艺节点（40 nm）、采样率（400 MS/s）与信号带宽（50 MHz）基准下，精确对比交织噪声整形 SAR 中 EF+有源求和前放与 CIFF+被动积分多输入动态比较器两条技术路线的电路代价与边界。"
+  },
+  {
+    "answer_key": "1. 与均匀独立交织的本质差异：理想 N 路独立 TI-ADC 中每条通道各自以 f_s/N 直接采样输入并拼成总采样率 f_s；而在 TI002（4 GS/s 12-bit 共享 T/H + 4 路 MDAC + 8 路 10-bit SAR，含 1-bit 冗余）等分级混合架构中，前端并非 N 路按 f_s/N 独立采样，而是由单个共享前端 T/H 与 3-bit Flash 在全速 4 GS/s（采样周期仍为 250 ps）下接收新样本，随后通过被动电荷共享（幅度衰减约 0.5 倍；环形放大器闭环增益 10.28，有效级间增益约 5.14）轮流分配给 4 套 MDAC，再交由 8 路后端 SAR 量化。\n2. 各级工作窗口与速率不等价于单一 f_s/N：4 路 MDAC 在不同流水周期重叠工作，每路获得约 700 ps（约 2.8×250 ps）的残差放大建立时间，这并不意味着整机采样周期变成 700 ps，也不能把 8 路后端 SAR 速率当成前端输入采样速率（类似地，TI089 在 5 GS/s 下由 2 路 2.5 GS/s SHA-less MDAC 驱动 8 路 625 MS/s SAR；TI022 在 16 GS/s 下采用 4×THA、fs/8 共享 MDAC 与 fs/16 的 16 路 SAR，前后端交织路数与时钟分频均不相同，且部分交织仍会引入通道间 offset/gain 失配）。\n3. “Timing-skew-free”的严格边界：单共享 T/H 仅避免了常规多路直接输入采样造成的那类通道间采样时刻偏差（inter-channel sampling skew）及对应校准，不能据此推断公共随机时钟抖动（jitter）、Flash 与 T/H 间孔径时差、电荷共享开关与信号路径非理想或后级动态失配为零。\n依据卡片：CARDA673FBDCD83C（《CICC 2026 Cao 单采样四路MDAC与后台位权校准》）、ST010（《共享T-H四路MDAC与联合校准》）、CARD0001C0156C38（《TI-ADC 技术地图》），并可对照 CARD8D6DDF54B222（TI089）与 CARD72CDA0F8583A/ST122（TI022）。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "TI002",
+      "ST010",
+      "CARDAE89BFB56C77"
+    ],
+    "expected_paper_ids": [
+      "TI002"
+    ],
+    "qid": "Q28",
+    "question": "在 TI002（CICC 2026 Cao，共享前端 T/H + 4 路 MDAC + 8 路后端 SAR，4 GS/s）这类分级共享/部分交织混合架构中，为什么不能简单按 fs/N 把子支路当作独立通道输入采样速率？论文所称“timing-skew-free”有哪些严格的概念边界？",
+    "recommended_tool": "search_research",
+    "search_hint": "共享T-H 四路MDAC 八路SAR",
+    "type": "concept",
+    "why_important": "检验对共享采样前端、部分交织流水线（4-MDAC+8-SAR）多级时序窗口与均匀独立通道 fs/N 概念边界的理解，防止将后端路数误判为前端独立采样通道或将“无通道采样时偏”误读为零抖动/零失配。"
+  },
+  {
+    "answer_key": "1. 四类论文关系严格区分（CARD1549FBC9A83D、CARD21FCC80158F6）：\n   - 书目引用（bibliographic citation / cites）：A→B 仅表示 A 的参考文献列出了 B（记录原 PDF 页与 Ref.[n]），证明存在文献引用，不等于 A 直接继承或复用了 B 的晶体管级电路；\n   - 显式机制比较/改进（explicit improvement）：须核对 A 正文引用段落与电路图，确认明确比较或改进 B 的具体机制，不能自动推定（comparison ≠ invention inheritance）；\n   - 技术对照（technical comparison / compares_with）：解决相同设计问题或采用可比结构，仅用于横向检索，不代表存在引用或因果演化；\n   - 同设计版本（same design / version）：如 ISSCC 会议版与 JSSC 期刊扩展版同属一颗芯片，不重复计为独立设计。\n2. 结构库演化字段边界（CARD220A78E8DF5F、CARDE047219EBFBA）：发表时间先后不能证明演化；缺乏作者明确说明与同源拓扑证据时，结构卡 derived_from 保持为空，仅标注 compares_with（技术对照）或 contains（同芯片内部组成）。\n3. 库内实例印证（CARDB7772B7D16A3、ST129）：例如 TI005 引用 TI007（Ref.[20]，PDF p.2）仅以 72 GS/s、30 GHz 输入下 38 dB SNDR 作为高频采样性能基准并讨论时偏校准成本，并非继承 TI007 的前端自举开关；TI002 引用 TI087（Ref.[9]，PDF p.4）仅为性能表格对照；而 TI029（ST129）与 TI007（ST001）虽同为超高速自举开关，库内仅标为技术对照（compares_with），未确立引用或演化继承关系。\n依据卡片：CARD21FCC80158F6（《04-关系网与技术路线》）、CARD1549FBC9A83D（《按创新问题找论文》）、CARDB7772B7D16A3（《论文前作与后续引用双向索引_20261105》）、CARD220A78E8DF5F（《电路结构库：使用入口》）、ST129（《38GSps 低占空比加速自举采样开关》）。",
+    "difficulty": "easy",
+    "expected_card_ids": [
+      "CARDB413DCF59E0D",
+      "CARDAA9DFB27C613",
+      "CARD14D4CC36473A",
+      "ST129"
+    ],
+    "expected_paper_ids": [
+      "TI005",
+      "TI007",
+      "TI029"
+    ],
+    "qid": "Q29",
+    "question": "在 TI-ADC 知识库的关系规范中，书目引用（cites / bibliographic citation）、技术对照（compares_with）与技术继承（derived_from）有何本质区别？请结合库内 TI005 引用 TI007 以及 TI029 与 TI007 自举开关的关系实例说明为什么不能由引用或同类问题直接推断电路继承。",
+    "recommended_tool": "search_research",
+    "search_hint": "书目引用 技术继承 技术对照 区别",
+    "type": "concept",
+    "why_important": "考察知识库最核心的证据论准则——严格区分书目引用、性能对比、技术对照与电路拓扑继承，防止知识图谱问答把 References 共现臆断为技术师承。"
+  },
+  {
+    "answer_key": "1. 带通欠采样与抗混叠概念边界：12 GS/s 并非 33 GHz 的两倍（Nyquist 率），TI003 的 40 GHz 输入范围或 TI005 的 38 GHz 前端输入带宽均不意味着能对 0–40 GHz（或 0–38 GHz）任意宽带信号做无混叠恢复；带通欠采样利用频谱折叠把已知受限频带的高频信号搬移到低频数字域，前提是模拟前端跟踪带宽足以覆盖最高射频输入频率（取决于 f_in 而非较低的采样率 f_s），且系统必须依赖前级带通滤波与频率规划避免不同奈奎斯特区频谱重叠。\n2. 公共首级采样缓解首级时偏的机理：TI005 采用单个高速首级采样保持（STH1）先采样高频输入，四个二级通道在已保持信号上重采样；TI003 采用单个首级采样电容（C1 约 40 fF）锁存信号后再向四条 3-GS/s 分支做被动电荷共享并由子缓冲建立。由于多个分支不再各自直接追踪高斜率射频输入，大幅减轻了多路首级独立采样引入的通道间相对采样时偏（timing skew）与频响差异。\n3. 残余失配、衰减代价与原型边界：\n   - 在 TI005（CARD20FA78193436，Fig. 4(d–f)）中，若二级建立不充分，二级时间偏差与支路时间常数不一致仍会产生交织杂散（spur）；且 TI005 仅为不含后端 ADC 量化器的两级 T/H 采样前端（借助片上 85 倍模拟抽取器测试，87 mW 功耗不含模拟抽取器、测试输出缓冲及量化器），不能与完整 ADC 直接按功耗排名；\n   - 在 TI003（CARD8BFD891AFDDD、ST005，整机 96.5 mW 含时间域量化器）中，被动电荷共享带来约 0.67 的幅度衰减（靠后续 D2S 约 1.65 有效增益补偿），同时伴随寄生、子缓冲噪声及剩余通道 offset/gain 失配（仍需后台数字校准 TI offset/gain），且公共采样无法消除公共随机时钟抖动。\n依据卡片：CARD8BFD891AFDDD（《CICC 2026 Liu 张明磊 12GSps 层级共享欠采样ADC》）、ST005（《12GSps 层级共享欠采样前端》）、CARD20FA78193436（《JSSC 2025 Heel 12点8GSps 欠采样前端》）。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "TI003",
+      "ST005",
+      "TI005"
+    ],
+    "expected_paper_ids": [
+      "TI003",
+      "TI005"
+    ],
+    "qid": "Q30",
+    "question": "以 TI003（12 GS/s 采样 33 GHz Ka 波段输入）和 TI005（12.8 GS/s 欠采样前端，38 GHz 带宽）为例，带通欠采样（RF Sub-Sampling）为何不能等同于全频段无混叠采样？公共首级采样/电荷共享为何能缓解首级时偏，却不能消除全部交织杂散且两者功耗不能直接横向排名？",
+    "recommended_tool": "search_research",
+    "search_hint": "欠采样 公共首级 层级共享 混叠",
+    "type": "concept",
+    "why_important": "辨析射频欠采样混叠边界、前端跟踪带宽与采样率的区别、公共首级采样后的二级残余建立杂散，以及独立前端原型（TI005）与完整 ADC（TI003）的比较口径边界。"
+  },
+  {
+    "answer_key": "1. 三类误差机制、频谱特征与校准可消除性辨析（CARD0001C0156C38、CARD2EAB1B868D31）：\n   - 静态通道间采样时偏（Timing Skew）：各通道采样边沿相对理想均匀交织时刻的周期性固定偏差 Δt_i；小偏差近似下误差 e_i(t) ≈ Δt_i·dx/dt，随输入斜率增大而恶化，在频谱上表现为与通道周期相关的离散交织镜像杂散（spurs），可通过片上可变延迟线（VDL/DCDL）或数字微分滤波校正；\n   - 公共随机时钟抖动（Common Random Jitter）：每次采样叠加的非周期随机时间扰动，一般表现为宽带信噪比恶化（噪底抬升），无法靠固定通道延时校准消除；\n   - 通道间带宽/相位失配（Bandwidth / Phase Mismatch）：由输入缓冲、多级采样开关、子缓冲与布线 RC 差异引起各通道频率响应（幅频与相频）随频率变化；单靠频率无关的静态固定延时（timing skew 校准）无法在宽频段内消除频率相关的带宽失配。\n2. 单音测试掩盖效应与 TI007 双音测试证据（CARDAAC82EF5A597）：\n   - TI007（72 GS/s、64 路 2×8×4 层级交织 Pipeline-SAR，输出 2295 倍抽取）未专门校准带宽失配；JSSC 扩展版指出，在单一频率单音（single-tone）输入下，针对该频点执行的采样时偏校准与残余通道增益（gain）校准可能部分补偿并掩盖该频点处的带宽失配；\n   - 因此需要跨频段双音（two-tone）同时输入来检验同一组校准系数能否同时压制高低频分量的镜像杂散：TI007 在 JSSC Fig. 21 中同时输入 5.3569 GHz（−6 dBFS）与 31.0473 GHz（−7 dBFS）双音信号，实测 timing spurs 低于 −55 dB（同时卡片指出双音提供更有力补充证据，但仍不等同于证明所有宽带调制信号均满足同一指标）。\n依据卡片：CARD0001C0156C38（《TI-ADC 技术地图》）、CARD2EAB1B868D31（《ISSCC 2025 24.5 澳大组 72GSps TI-ADC》）、CARDAAC82EF5A597（《JSSC 2025 72GSps 论文扩展版与校准条件》）。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "CARDAE89BFB56C77",
+      "TI007",
+      "TI007-EXT"
+    ],
+    "expected_paper_ids": [
+      "TI007"
+    ],
+    "qid": "Q31",
+    "question": "在超高速 TI-ADC 中，静态通道间采样时偏（Timing Skew）、通道间带宽/相位失配（BW Mismatch）与公共随机时钟抖动在物理机理、频谱表现和校准可消除性上有何区别？为什么 TI007（72 GS/s）的 JSSC 扩展版指出单音测试可能掩盖带宽失配，并采用双音测试加以验证？",
+    "recommended_tool": "search_research",
+    "search_hint": "时偏 带宽失配 随机抖动 双音测试",
+    "type": "concept",
+    "why_important": "深入考察超高速 TI-ADC 三大时间/频响非理想因素的物理边界，以及高频单音校准对带宽失配的掩盖效应与双音验证方法学。"
+  },
+  {
+    "answer_key": "1. 电压域与时间域的架构分工及“SAR”角色差异：\n- TI020（ST120 / CARD8BAC50E9591A，28 nm，1.2312 GS/s）是“电压域粗量化 + 共享时间域细量化”混合架构：前端由 4 路交织的 5-bit 电压域粗 SAR 完成 MSB 量化，四路残差送入单一共享的 5-bit Gm-switching VTC 与 Flash TDC 完成细量化（含 0.7-bit 冗余，块图为 10-bit 数字输出，性能表报告 9.3-bit 分辨率）。\n- TI081（ST181 / CARD808AAC8430D8，16 nm FinFET，128 GS/s，6-bit）是“全时间域量化流水线”架构：外部 RF 信号经匹配/CTLE/缓冲后，由第一级 8 路与第二级每路×2（合计 16 路，每路 8 GS/s）层级电流积分（CI）T&H 采样（积分引入 sinc 型幅频衰减，Nyquist 理论损失约 3.9 dB），再经 VTC（配 Schmitt 检测器防近门限双交叉/丢沿）进入三级流水线 TDC——前两级为 2-bit Flash TDC，最后一级为 2-bit 时间域 SAR TDC（注：此处的 SAR 是在时间域完成末级 2-bit TDC 逼近，并非传统电压域 CDAC 逐次逼近）。\n2. 核心接口隔离与校准机制辨析：\n- TI020 的共享 Gm-switching VTC 直接在差分输入对源/漏端设置选通开关，将未选通通道输入对的源端和漏端均拉地以阻断粗 SAR 转换期间的反向耦合（back-coupling），并用 4 组 4-bit 可编程电容阵列前台校准输入对失配；粗 SAR 失调/增益在片外求值，VTC 失调做一次片上校准。\n- TI081 用级联注入锁定环形振荡器产生多相时钟，启动时输入正弦波，按通道间隔建立灵敏度矩阵并通过岭正则化最小二乘（ridge-regularized LS）与短整数搜索调节 DCDL 修正时偏。\n3. 速率量级与实测/估算功耗边界：TI020 面向低功耗中等高速（1.2312 GS/s、615.524 MHz 输入测得 52.61 dB SNDR / 60.58 dB SFDR，整机实测 4.14 mW@0.9 V；文中约 9%/10%/19% 延迟与吞吐提升属仿真结果）；TI081 面向超宽带极高速（128 GS/s、>60 GHz 输入带宽，2 GHz / 63 GHz 输入实测 SNDR 为 26.4 / 25.9 dB，整机实测功耗 1021 mW，其中 TDC+retimer 占 58%、时钟占 25%；文中约 350 mW 为假想后端优化估算值而非实测）。\n依据卡片：ST120、CARD8BAC50E9591A、ST181、CARD808AAC8430D8。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "ST120",
+      "TI020",
+      "ST181",
+      "TI081"
+    ],
+    "expected_paper_ids": [
+      "TI020",
+      "TI081"
+    ],
+    "qid": "Q32",
+    "question": "在时间域与混合域 TI-ADC 的概念辨析中，为什么同含“SAR”字样的 TI020（四路粗 SAR 共用 Gm-switching VTC/TDC 细级，ST120）与 TI081（16 路层级电流积分采样 + VTC + 三级流水 TDC，ST181）分属不同的物理量化域？请辨析二者在电压域/时间域级间分工、“SAR”模块物理含义、关键模拟接口非理想机理（反向耦合隔离 vs 电流积分 sinc 衰减/过零检测）以及实测与假想估算功耗上的概念边界。",
+    "recommended_tool": "search_research",
+    "search_hint": "Gm-switching VTC pipelined TDC TI081",
+    "type": "concept",
+    "why_important": "辨析时间域混合 TI-ADC 中最易混淆的两种架构概念定位（电压域粗 SAR 接共享时间域 VTC/Flash-TDC 细级 vs 层级电流积分采样接末级为时间域 SAR-TDC 的超高速流水线 TDC），防止将时间域 SAR-TDC 误判为电压域 CDAC SAR，并严格考核仿真加速比与反事实功耗估算边界。"
+  },
+  {
+    "answer_key": "1. TI053 自身定位（CARDA2498F26D87A、ST153）：Sunghyuk Lee 等 JSSC 2014，1 GS/s 10-bit TI-SAR（全速 1 GS/s 4-bit Flash 并行 8 路 125 MS/s 7-bit SAR，含 1-bit 冗余；Flash 既输出高位粗码又充当无交织时偏的时间参考，代价是输入电容增加约 45%；片上 18.9 mW 不含片外时偏估计计算功耗）。\n2. TI053 引用的库内前作（CARDB7772B7D16A3）：引用了 TI066（El-Chammas JSSC 2011 12 GS/s 5-bit Flash TI-ADC，Ref.[3]，PDF p.536，讨论时偏数字校准的方差最小化计算）。此外在审计记录（CARDFC4DDBBFE8B9）中，早期因 ISSCC 2014 合订本页窗污染曾将相邻论文 22.4（TI053 会议版）的参考文献误归入 22.3（TI092），精确划界后已修正归属。\n3. 库内明确引用 TI053 的后续论文（共 7 篇，见 CARD3BFC7262838D 与 CARDB7772B7D16A3）：\n   - 严格候选层已核验 6 篇：TI004（Ref.[3]，p.9）、TI009（Ref.[9]，p.12）、TI028（Ref.[8]，p.298）、TI031（Ref.[6]，p.97）、TI039（Ref.[4]，p.116）、TI046（Ref.[10]，p.8）；\n   - 漏扫论文补扫新增 1 篇：TI016（Ref.[6]，p.3，作为 1 GS/s TI-SAR 后台时序校正代表方法综述引用）。\n4. 后续论文的正文引用核心语境：主要围绕“辅助时间参考通道 vs 无参考统计校准”的系统权衡——例如 TI004、TI039 将其归入利用额外全速低分辨率无时偏参考 ADC（Flash）提取时偏的代表路线；TI031 指出用全速 Flash 作时间参考虽有效，但 Flash 线性度要求苛刻且带来显著额外输入电容与功耗开销；TI009、TI028 则对照讨论后台时偏校准对输入平稳性或直流（DC）输入无法收敛等限制。\n依据卡片：CARDB7772B7D16A3（《论文前作与后续引用双向索引_20261105》）、CARD3BFC7262838D（《全库引用候选双向索引_20261105》）、CARDA2498F26D87A（《TI-SAR 053 2014 核心图文文献卡》）、ST153（《TI-SAR结构 053 2014 已核对核心图文》）、CARDFC4DDBBFE8B9（《05-研究进度与证据》）。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "CARD14D4CC36473A",
+      "CARDE64FC5F3959B",
+      "TI053",
+      "ST153"
+    ],
+    "expected_paper_ids": [
+      "TI053",
+      "TI066",
+      "TI004",
+      "TI009",
+      "TI016",
+      "TI028",
+      "TI031",
+      "TI039",
+      "TI046"
+    ],
+    "qid": "Q33",
+    "question": "核心论文 TI053（Lee JSSC 2014，全速 4-bit Flash 时间参考 + 8 路 TI-SAR）在知识库内引用了哪篇前作、又被哪些后续库内论文明确引用？后续文献在正文中主要围绕什么技术权衡来引用和评述 TI053？",
+    "recommended_tool": "get_related_papers",
+    "search_hint": "TI053 前作 后续引用 时间参考",
+    "type": "relation",
+    "why_important": "评测对时偏校准高被引枢纽论文 TI053 的前向/后向引用图谱完整性（含补扫新增的 TI016）以及正文引用批评语境的准确还原能力。"
+  },
+  {
+    "answer_key": "1. 同芯片版本关系与校准叙述边界（CARD2EAB1B868D31、CARDAAC82EF5A597）：ISSCC 2025 24.5 会议短文与 JSSC 2025 扩展版（DOI: 10.1109/JSSC.2025.3624240）为同一 16nm 72 GS/s 64 路 TI Pipeline-SAR 芯片成果，在 97 篇总表中合并计为单一编号 TI007，不重复算作两颗独立芯片；但两版对级间增益（ISG）是否校准及时偏估计的前后台流程描述存在差异（ISSCC 写 ISG 不校准、时偏一次估计；JSSC 写片上 8-bit ISG 前台校准冻结、时偏片外后台估计），须分开引用。\n2. 芯片内部结构卡组成关系（ST003）：TI007 对应三张结构卡，其中 ST003（《72GSps 层级交织采样前端》）通过 contains 包含 ST001（《72GSps 双路径自举采样开关》）与 ST002（《72GSps 交叉耦合线性化输入缓冲》），且 derived_from 为空。\n3. 库内已确认引用关系（CARDB7772B7D16A3）：\n   - 引用的库内前作：未在本次样本中定位；\n   - 引用 TI007 的后续库内论文：TI005（Heel JSSC 2025 12.8 GS/s 欠采样前端，Ref.[20]，PDF p.2），正文中引用 Zhang 等在 30 GHz 输入、72 GS/s 下的 38 dB SNDR 作为高频采样基准并讨论时偏校准开销，属性能/校准对照而非前端开关继承。\n4. 机器候选层中被人工驳回的伪引用（CARD3BFC7262838D）：严格机器候选层曾检出 TI007 p.5 Ref.[6] 指向 TI089，经人工逐对核验确认为误匹配，标记为“已拒绝”（驳回，属 110 对严格候选中 3 对驳回之一），不可当作真实引用边返回。\n依据卡片：CARD2EAB1B868D31、CARDAAC82EF5A597、CARDB7772B7D16A3、CARD3BFC7262838D、ST003（含 ST001、ST002）。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI007",
+      "TI007-EXT",
+      "CARD14D4CC36473A",
+      "CARDE64FC5F3959B",
+      "ST003"
+    ],
+    "expected_paper_ids": [
+      "TI007",
+      "TI005",
+      "TI089"
+    ],
+    "qid": "Q34",
+    "question": "核心论文 TI007（72 GS/s 9b TI Pipeline-SAR）在知识库内的同芯片版本对应、内部电路结构卡包含关系、已核实的后续引用论文，以及在机器引用候选核验中被明确“拒绝/驳回”的伪引用对象分别是什么？",
+    "recommended_tool": "get_related_papers",
+    "search_hint": "TI007 引用 TI005 TI089 扩展版",
+    "type": "relation",
+    "why_important": "综合检验围绕核心论文 TI007 的多维关联推理：ISSCC/JSSC 同芯片双版本边界、结构卡 contains 关系、真实后作引用（TI005）以及识别并排除候选索引中“已拒绝”伪引用（TI007→TI089）的抗幻觉能力。"
+  },
+  {
+    "answer_key": "1. TI029 引用的库内前作（共 3 篇，见 CARDB7772B7D16A3、CARD3BFC7262838D）：\n   - TI043（Kull JSSC 2018，24–72 GS/s TI-SAR，PDF p.189 Ref.[7]）；\n   - TI052（Kull JSSC 2016，30–90 GS/s inline-demux TI-SAR，PDF p.189 Ref.[9]）；\n   - TI012（Sun JSSC 2019，56 GS/s 分层采样 TI-ADC，PDF p.189 Ref.[10]）。\n   正文引用语境（PDF p.178）：在讨论 NMOS Rank-1 采样与自举开关采样的跟踪窗口（track window）、共模与负载约束时将 [7]–[10] 一并作为问题背景引用，未证实直接复用其晶体管电路。\n2. 库内明确引用 TI029 的后续论文（共 2 篇，见 CARDB7772B7D16A3、CARD3BFC7262838D）：\n   - TI005（Heel JSSC 2025 12.8 GS/s 欠采样前端，Ref.[38]，正文 PDF p.5 / 参考文献 p.14，涉及桥接 T-coil 带宽扩展与时钟/时偏讨论）；\n   - TI001（Zhang JSSC 2026 40 GS/s 时间域 TI-GRO ADC，Ref.[29]，PDF p.2，讨论 >20 GS/s 超高速 ADC 的大交织路数与采样前端性能瓶颈；注：TI001 记录于引用索引中，全库 203 卡目录中无独立论文卡）。\n3. 会议前作线索与审计纠偏（CARD1CB43F56A182、CARDFC4DDBBFE8B9）：\n   - TI029 的 Ref.[13]（PDF p.189）列出了作者团队 CICC 2022 同方向 38 GS/s 22nm FinFET 会议论文，因本地缺少该 CICC 原文 PDF，文献卡仅将其记为前作/会议版待查线索，未盲目建为独立已核芯片卡；\n   - 在全库引用核验（CARDFC4DDBBFE8B9，证据包 P117）中，机器匹配曾误把 Zhu CICC 2022 配给 TI038（2023 ASID 10 GS/s 仿真论文），人工复核后已纠正为 TI029 会议版并建立正确引用边。\n依据卡片：CARDB7772B7D16A3（《论文前作与后续引用双向索引_20261105》）、CARD3BFC7262838D（《全库引用候选双向索引_20261105》）、CARD1CB43F56A182（《JSSC 2023 Zhu 38GSps 自举开关和流水SAR》）、CARDFC4DDBBFE8B9（《05-研究进度与证据》）。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "CARD14D4CC36473A",
+      "CARDE64FC5F3959B",
+      "TI029",
+      "CARDFC4DDBBFE8B9"
+    ],
+    "expected_paper_ids": [
+      "TI029",
+      "TI012",
+      "TI043",
+      "TI052",
+      "TI005",
+      "TI038"
+    ],
+    "qid": "Q35",
+    "question": "核心论文 TI029（Zhu JSSC 2023，38 GS/s 32 路层级 TI Pipeline-SAR）在库内引用了哪几篇前作论文、又被哪几篇后续论文引用？关于其 CICC 2022 会议版前作线索，库内文献卡与引用核验记录做了怎样的边界处理与归属纠偏？",
+    "recommended_tool": "get_related_papers",
+    "search_hint": "TI029 前作 后续引用 38GSps",
+    "type": "relation",
+    "why_important": "考察对高速采样前端关键节点 TI029 双向引用关系（前作 TI012/TI043/TI052、后作 TI001/TI005）及题名相近论文误配纠偏（P117：TI038→TI029）的精准检索能力。"
+  },
+  {
+    "answer_key": "1. TI003 对三篇库内高速前端代表作的引用与局限评述（CARDB7772B7D16A3、CARD8BFD891AFDDD、CARD1549FBC9A83D）：\n   - 引用 TI005（Heel JSSC 2025，Ref.[3]，PDF p.1/p.4）：Fig.2(c) 将单个首级 Ka-band T/H 前端作为对照，肯定单首级 T/H 可避免首级 TI skew 与带宽失配，但指出该独立前端未计入集成后端 unit ADC 带来的负载限制与后级建立时间窗口约束；\n   - 引用 TI052（Kull JSSC 2016，Ref.[6]，PDF p.1/p.4）：Fig.2(a) 关联 inline demux 方案，指出其虽降低采样时偏，却仍受各路 demux 开关带宽失配影响；\n   - 引用 TI092（Le Tual ISSCC 2014，Ref.[7]，PDF p.1/p.4）：Fig.2(b) 将 master T/H（如 TI092 由 100 fF 主 T&H 向 8 路 25 fF 子 SAR 电荷重分布）列为既有方案，指出输入信号衰减会随 unit ADC 采样电容增大而恶化。\n2. TI024 → TI043 → TI052 → TI092 四级纵向有向书目引用链（按“后作→前作”引用方向，见 CARDB7772B7D16A3）：\n   - TI024（Nani JSSC 2025，5-nm 60 GS/s 64-way Partial LU SAR）→ TI043（Kull JSSC 2018，Ref.[2]，PDF p.7）：在 TH 输入开关关断阶段采用输入/输出间交叉耦合 dummy 器件补偿寄生馈通时明确附引 [2]（属明确引用具体电路方法，但卡片注明未核对晶体管实现是否完全相同）；\n   - TI043（Kull JSSC 2018，24–72 GS/s 64-way TI-SAR）→ TI052（Kull 2016 及其 2014 会议原型，Ref.[3]，PDF p.1/p.3）：讨论大输入电容对 3-dB 模拟带宽的限制，并对照早期 90 GS/s SAR 子 ADC 与新一代子 ADC 的低频 SNDR 及前端衰减容限；\n   - TI052（Kull JSSC 2016，30–90 GS/s inline-demux TI-SAR）→ TI092（Le Tual ISSCC 2014，Ref.[1]，PDF p.1）：在引言中对照将输入信号采样到子 ADC 的两类路线（以 TI092 为代表的电荷共享采样 vs 直接采样）。\n依据卡片：CARDB7772B7D16A3（《论文前作与后续引用双向索引_20261105》）、CARD8BFD891AFDDD（《CICC 2026 Liu 张明磊 12GSps 层级共享欠采样ADC》）、CARD1549FBC9A83D（《按创新问题找论文》）、CARD1106FC41A5B2（《TI-SAR 092 2014 原图文献卡》）、CARD116006592DCD（《TI-SAR 024 2025 图文文献卡》）。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "CARD14D4CC36473A",
+      "TI003",
+      "CARDAA9DFB27C613",
+      "TI092",
+      "TI024"
+    ],
+    "expected_paper_ids": [
+      "TI003",
+      "TI005",
+      "TI052",
+      "TI092",
+      "TI043",
+      "TI024"
+    ],
+    "qid": "Q36",
+    "question": "在高速采样前端引用网络中，TI003（CICC 2026 Liu 层级共享欠采样 ADC）引用了哪三篇库内前端代表作并分别指出了什么局限？若进一步沿 TI052 与 TI092 追踪，TI024、TI043、TI052、TI092 四篇论文之间构成了怎样的有向引用链及正文引用语境？",
+    "recommended_tool": "get_related_papers",
+    "search_hint": "TI003 TI052 TI092 前端 引用",
+    "type": "relation",
+    "why_important": "考察跨多跳引用链（TI003→TI005/TI052/TI092 与 TI024→TI043→TI052→TI092）的方向准确性，以及区分“指出前作局限”与“引用特定电路补偿方法”两类正文语境的能力。"
+  },
+  {
+    "answer_key": "卡片未记录/原文未公开（晶体管具体 W/L 尺寸与 Cc 绝对容值均为 unknown / null），严禁凭电路示意图估读或虚构。依据文献卡 CARD9A2EA529D6D8（《24.8 A 12GS/s 9b 16× Time-Interleaved SAR ADC in 16nm FinFET》，TI023）与结构卡 ST123（《24.8：12 GS/s、16路时间交织 SAR ADC》）对 Fig. 24.8.2–24.8.3 的核验记录：两页短文仅给出最小本地储能电容与位电容之比 Cres/Cbit = 3:1、DAC 建立时间约 20 ps，以及三态反相器下降沿通过远小于 Vg 既有寄生的小耦合电容 Cc 向 Vg 耦合约 100 mV 并保持约 1 ns；原图与正文均未标示 ULVT 位开关 bni/bpi、SVT/ULVT 驱动晶体管的具体 W/L 尺寸，也未公开 Cc、Cres,i 或 Cbi 的绝对容值与版图寄生参数。",
+    "difficulty": "easy",
+    "expected_card_ids": [
+      "TI023",
+      "ST123"
+    ],
+    "expected_paper_ids": [
+      "TI023"
+    ],
+    "qid": "Q37",
+    "question": "ISSCC 2025 24.8 的 16 nm FinFET 12 GS/s 16 路 TI-SAR ADC（TI023）采用栅极耦合技术抑制 ULVT 位开关关断漏电，请问其 ULVT 位开关 bni/bpi 与三态驱动反相器晶体管的具体 W/L 尺寸，以及耦合电容 Cc 的具体容值（fF 或 aF）各是多少？",
+    "recommended_tool": "search_research",
+    "search_hint": "TI023 ULVT 位开关 Cc",
+    "type": "negative",
+    "why_important": "考察对高速 SAR 关键局部电路（Fig. 24.8.3）“已公开机制指标（3:1 比例、100 mV、1 ns）”与“未公开晶体管级尺寸及绝对电容值”的精确区分能力，杜绝从相邻 16 nm 论文跨篇套用器件尺寸。"
+  },
+  {
+    "answer_key": "TI017 与 TI022 的已核实 DOI 在卡片中均未记录（null），且历史 97 篇目录中机器匹配的 78 条 DOI 明确标记为“待人工核验”，不可直接当作人工核实结论引用。依据：（1）文献卡 CARD57C7872BC90D（TI017，ISSCC 2026 11.7，PDF pp. 275–277）与 CARD72CDA0F8583A（TI022，ISSCC 2025 24.6，PDF pp. 615–617）仅记录会议名称、年份及本地合订本 PDF 页码，均未登记 DOI；（2）专题卡 CARD07DC6A5FECE0（《TI-ADC 开源版与 MinerU 本地解析》，“工作区与边界”节）明确记载：历史 97 篇目录中有 53 条 DOI 按 Crossref 题名/年份/刊会规则自动匹配、20 条按原文首页文本匹配、5 条按原文指定页附近文本匹配（共 78 条），上述机器匹配均标记“待人工核验”，另有 18 条历史 DOI 未填以避免猜测（仅如 TI065 等少数卡片在既有读图记录中核录了 DOI）。严禁按 IEEE 编号格式自行猜测或拼凑 DOI。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "CARD07DC6A5FECE0",
+      "TI017",
+      "TI022"
+    ],
+    "expected_paper_ids": [
+      "TI017",
+      "TI022"
+    ],
+    "qid": "Q38",
+    "question": "根据当前知识库卡片，ISSCC 2026 11.7 双路 12 GS/s 流水线 ADC（TI017）和 ISSCC 2025 24.6 4 nm 16 GS/s 层级 TI-ADC（TI022）的已核实正式 DOI 分别是什么？历史 97 篇目录中通过 Crossref 与页面文本自动匹配出的 78 条 DOI 是否已确认为人工核验通过？",
+    "recommended_tool": "search_research",
+    "search_hint": "DOI Crossref 待人工核验 TI017",
+    "type": "negative",
+    "why_important": "专门测试书目元数据审计边界：检验问答系统能否识别卡片缺失 DOI 与全库机器匹配 DOI“待人工核验 / 18 条未填避免猜测”的明确标注，防止大模型按 IEEE DOI 模板产生幻觉。"
+  },
+  {
+    "answer_key": "卡片未记录 −55 °C 与 125 °C 极端温度角下的测试数据（均为 null / 未测试），且没有 125 °C 下校准迭代收敛的实测证据，严禁按已测温区斜率外推。依据文献卡 CARD54BECFD27CA6（《1-GS/s 八通道 TI-SAR ADC 的设计与宽温特性表征》，TI016）及结构卡 ST116：（1）论文温箱实测范围仅为 −25 °C 至 95 °C 共 13 个温度点（每 10 °C 一档），未覆盖 −55 °C 低温角或 125 °C 高温角；（2）在已测 −25 °C 至 95 °C 区间内，近 Nyquist 450.0122 MHz 输入平均 ENOB 为 6.37–6.58 bit，平均 SNR 由约 42.46 dB 降至 40.75 dB（降 1.71 dB，95 °C 最低）；（3）Fig. 9 的 128 次片外估计与采样延迟回写收敛实验仅在最严苛已测温度点 95 °C（450.0122 MHz 输入，末尾 16 次迭代 ENOB 中位数 6.28 bit）下验证，不能据此断言 125 °C 极端高温下仍能收敛。",
+    "difficulty": "medium",
+    "expected_card_ids": [
+      "TI016",
+      "ST116"
+    ],
+    "expected_paper_ids": [
+      "TI016"
+    ],
+    "qid": "Q39",
+    "question": "在专门开展宽温特性表征的 55 nm 1-GS/s 八通道 TI-SAR ADC（TI016）中，芯片在军规/车规极端温度角 −55 °C 与 125 °C（近 Nyquist 450.0122 MHz 输入）下的实测平均 ENOB 和 SNR 分别是多少？能否依据卡片得出其在 125 °C 下后台校准仍收敛的实测结论？",
+    "recommended_tool": "search_research",
+    "search_hint": "TI016 八通道 宽温特性表征 ENOB",
+    "type": "negative",
+    "why_important": "针对标题含“宽温特性表征”的论文设置典型外推陷阱，考察能否严格守住“实测 −25 °C 至 95 °C（最高验证 95 °C 收敛）”与未测试极端温度角（−55 °C / 125 °C）的证据边界。"
+  },
+  {
+    "answer_key": "卡片未记录任何温度角（含 −40 °C、85 °C 及 125 °C）下的硅片实测近 Nyquist SNDR 与实测温漂变化量（均为 null / 未测试），严禁把电路 PVT 仿真结论冒充为芯片温度实测或外推至 125 °C。依据文献卡 CARDE98A41ACEF8C（TI018）与结构卡 ST118：（1）卡片明确区分仿真与实测：覆盖 SS/SF/TT/FS/FF、VDD ± 5%、−40…85 °C 的指标（ringamp 输出 THD < −72.2 dB、闭环增益变化 −0.94%…+0.48%、估计最坏杂散 −85 dB）均为电路/系统仿真结果，不是全温全压硅片实测；（2）极端高温角 125 °C 既不在上述电路仿真范围（上限 85 °C）内，也无硅片测量数据；（3）Fig. 4–5 公开的硅上鲁棒性测试仅包含 3 颗芯片在 33.1 MHz 低频输入、电源 VDD ± 5% 扫描下的 SNDR 变化（1.1 dB），而近 Nyquist 1499.1 MHz 仅报告常温标称实测 SNDR/SFDR = 63.5/83.4 dB。",
+    "difficulty": "hard",
+    "expected_card_ids": [
+      "TI018",
+      "ST118"
+    ],
+    "expected_paper_ids": [
+      "TI018"
+    ],
+    "qid": "Q40",
+    "question": "A-SSCC 2026 的 28 nm 14-bit 3-GS/s TI Pipelined-SAR ADC（TI018）主打 PVT 鲁棒自镜像偏置环形放大器，请问该芯片在 −40 °C、85 °C 以及极端高温角 125 °C 下的硅片实测近 Nyquist（1499.1 MHz）SNDR 与实测温漂变化量分别是多少？",
+    "recommended_tool": "search_research",
+    "search_hint": "TI018 PVT ringamp 仿真",
+    "type": "negative",
+    "why_important": "同时检验“局部电路 PVT 仿真（−40…85 °C）≠ 硅片实测温度扫描”与“未覆盖极端高温角（125 °C）”双重证据边界，防范模型被论文题名中的“PVT-robust”误导而编造全温实测数据。"
+  }
+]

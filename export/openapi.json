@@ -1,0 +1,291 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "TI-ADC Knowledge Base (tiadc-kb)",
+    "version": "0.9.0-preview.1",
+    "description": "只读本地知识库。先调 getRouter，再 readCard('TH01'..'TH06')，再 searchCards / queryPerformance，最后按编号 readCard。"
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8765"
+    }
+  ],
+  "paths": {
+    "/router": {
+      "get": {
+        "operationId": "getRouter",
+        "summary": "L0 路由：该读哪张综合卡、可用过滤参数",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/search": {
+      "get": {
+        "operationId": "searchCards",
+        "summary": "按关键词与分类检索知识卡（compact）",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "description": "中英文检索词，如 时偏 自相关",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "arch_family",
+            "in": "query",
+            "required": false,
+            "description": "ti_sar / ti_pipeline_sar / ti_pipeline / time_domain_adc / single_channel_building_block / calibration_theory_review",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "venue",
+            "in": "query",
+            "required": false,
+            "description": "JSSC / ISSCC / A-SSCC / CICC / VLSI_ESSCIRC / TCAS_TMTT_OJSSCS",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "research_group",
+            "in": "query",
+            "required": false,
+            "description": "课题组子串，如 张明磊、孙楠、朱樟明、伯克利",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "1-10",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/card/{card_id}": {
+      "get": {
+        "operationId": "readCard",
+        "summary": "按编号读卡：TH01..TH06 / TB01..TB16 / ST001.. / TI001.. / S001..",
+        "parameters": [
+          {
+            "name": "card_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "description": "字符偏移",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "max_chars",
+            "in": "query",
+            "required": false,
+            "description": "最多返回字符数（默认 6000）",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/performance": {
+      "get": {
+        "operationId": "queryPerformance",
+        "summary": "查整机实测性能记录（保留通道与功耗口径）",
+        "parameters": [
+          {
+            "name": "architecture",
+            "in": "query",
+            "required": false,
+            "description": "pipeline / pipeline_sar / pipeline_sar_hybrid / sar / sar_tdc / other_adc",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "signal_domain",
+            "in": "query",
+            "required": false,
+            "description": "voltage / time / voltage_time",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "evidence_kind",
+            "in": "query",
+            "required": false,
+            "description": "measured / simulation_only / unconfirmed / all",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "min_sndr_db",
+            "in": "query",
+            "required": false,
+            "description": "最低 SNDR",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "max_power_mw",
+            "in": "query",
+            "required": false,
+            "description": "最高功耗 mW",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "process_nm",
+            "in": "query",
+            "required": false,
+            "description": "工艺节点 nm",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "metric",
+            "in": "query",
+            "required": false,
+            "description": "per_channel_gsps / total_gsps",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "1-20",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/related/{paper_id}": {
+      "get": {
+        "operationId": "relatedPapers",
+        "summary": "一跳引用关系",
+        "parameters": [
+          {
+            "name": "paper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "direction",
+            "in": "query",
+            "required": false,
+            "description": "outgoing / incoming",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/status": {
+      "get": {
+        "operationId": "status",
+        "summary": "索引统计",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

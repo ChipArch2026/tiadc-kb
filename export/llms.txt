@@ -1,0 +1,64 @@
+# TI-ADC 四层渐进式知识库（芯构工具箱 tiadc-kb） — L0 路由
+
+> 把本文件放进本地大模型的系统提示或知识库首条，作为检索入口。
+
+## 检索纪律
+先读路由 -> 读 1 张 L1 综合卡 -> 用 compact 检索定位 1-3 张 L2 卡 -> 只有需要推导细节时才查 L3 全文。不要一上来连搜十几次。
+
+- 1) router（本表）
+- 2) card TH0x：拿到公式、决策树或护栏
+- 3) search(query, compact) 或 perf(...)：定位 1-3 张卡
+- 4) card <ID>：只读需要的那一张
+- 5) 仍不够时才 search_fulltext_sections(track=...) -> read_paper_section
+
+## L1 综合卡（先读这一层）
+- TH01: 四大通道失配(Offset/Gain/Skew/BW)+Jitter 的时频域闭式公式、杂散落点、R_on*C_s 低频时偏等效与 SNDR 预算手算表
+- TH02: 时偏检测与校准决策树：免时偏前端 / 相邻自相关 / 参考通道+导数 / 趋势与 V2T；模拟 VDL 与数字 FIR 的取舍
+- TH03: 1->128 GS/s 四代交织采样前端（直接自举 / Master T&H / 层级交织 / 积分采样）演进与自举开关设计要点
+- TH04: TI-Pipeline-SAR 六类级间残差放大器（OTA / 动态积分器 / RingAmp / FIA / Gm-Ratio / 时间域 TA）横评
+- TH05: 电压-时间混合与时间域交织 ADC 技术路线（含澳门大学团队 TDC-SAR -> V2T-IS -> 趋势时偏校准脉络）
+- TH06: TI-ADC 复现与 AI Checker 十条防坑护栏（循环样本过拟合、fs/4 相关盲区、互质轮转、功耗与通道口径）
+
+## L2 过滤参数
+- venue: JSSC, ISSCC, A-SSCC, CICC, VLSI_ESSCIRC, TCAS_TMTT_OJSSCS, Other_Preprint
+- arch_family: ti_sar, ti_pipeline_sar, ti_pipeline, time_domain_adc, single_channel_building_block, calibration_theory_review
+- signal_domain: voltage, time, voltage_time, digital_or_theory
+- research_group: 澳大, 张明磊, 孙楠, 清华, 朱樟明, 西电, 伯克利
+- card_ids: 论文卡用论文编号直读（TI001.. / S001..），结构卡 ST001..，博论与专著导读卡 TB01..TB16，综合卡 TH01..TH06
+- performance: 整机性能表 127 条：按 architecture / signal_domain / min_sndr_db / process_nm / max_power_mw 过滤，结果附 channel_scope 与 power_scope 口径
+
+## L3 全文赛道（需本地挂载）
+- ti_adc_core_and_calibration: TI-ADC 整机、失配频谱理论与前后台校准
+- time_domain_and_hybrid_zml: 时间域 VTC/TDC、电压-时间混合、SAR-TDC
+- high_speed_sar_and_pipeline_blocks: 高速 SAR / Pipeline / Pipelined-SAR、RingAmp / FIA、参考缓冲
+- gmid_analog_sizing_and_modeling: gm/ID 查表设计、Verilog-A 建模、ADC 验证方法
+- aic_ml_eda_automation: 模拟电路自动化与机器学习 sizing
+- high_speed_wireline_optical_power: 高速有线/光互连与配套时钟、电源电路
+- 说明: L3 全文层默认不随公开版分发（版权原因）。用户按 docs/03 挂载自有 PDF 的 MinerU 转换结果后才可用；未挂载时只能列出目录。
+
+## 常用卡片编号
+- TB01: TB01 Stepanovic 2012 伯克利博士论文 TI-SAR校准技术
+- TB02: TB02 Duan 2017 伯克利博士论文 超高速时间交织ADC与异步SAR校准
+- TB03: TB03 Settaluri 2022 伯克利博士论文 AutoCkt机器学习模拟电路自动sizing与版图寄生感知设计
+- TB04: TB04 Hakhamaneshi 2022 伯克利博士论文 模拟电路图神经网络与强化学习优化
+- TB05: TB05 Biswas 2023 伯克利博士论文 160Gbps高速线缆发射机与BAG3自动化生成
+- TB06: TB06 Zhongkai Wang 2023 伯克利博士论文 SerDes时钟发生器与BAG自动生成技术
+- TB07: TB07 Zhaokai Liu 2025 伯克利博士论文 自动与工艺可移植ADC生成框架与SAR-VCO架构
+- TB08: TB08 FitzPatrick 1998 Analog Behavioral Modeling with the Verilog A Language
+- TB09: TB09 Jiang 2015 模拟辅助数字与数字辅助模拟IC设计导读
+- TB10: TB10 Henzler 2010 慕尼黑高教专著 时间数字转换器原理与架构
+- TB11: TB11 Wenbo Liu 2010 伊利诺伊大学博士论文 SAR ADC数字校准技术
+- TB12: TB12 Jespers Murmann 2017 专著 gm过ID查表法与模拟CMOS系统化设计
+- TB13: TB13 Cadence 2019 Virtuoso ADE MATLAB Integration RAK
+- TB14: TB14 Cadence 2023 模拟ADC验证与性能评估快速上手指南 RAK
+- TB15: TB15 El Chammas 2010 斯坦福博士论文 TI-ADC时间交织失配与背景校准技术
+- TB16: TB16 Li 2017 华盛顿大学硕士论文 PCAST 自动电容阵列综合与版图生成
+- TH01: TH01 — TI-ADC 四大通道失配时频域数学模型与良率预算速查卡
+- TH02: TH02 — TI-ADC 时偏（Timing Skew）检测与校准全景决策树
+- TH03: TH03 — 高速交织采样前端与层级交织器演进树（1 GS/s → 128 GS/s）
+- TH04: TH04 — TI-Pipeline-SAR 与级间残差放大器（RA）谱系横评
+- TH05: TH05 — 电压-时间混合与时间域交织 ADC 技术路线图（张明磊教授与澳大团队脉络专篇）
+- TH06: TH06 — TI-ADC 电路复现与 AI Checker 十大工程防坑护栏（Safeguard Checklist）
+
+## 证据边界
+卡片是对公开论文的评述与事实摘录，引用时请保留卡内页码、图号、测试条件与功耗口径；卡内未写明的数值不要补猜。
